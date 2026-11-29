@@ -2,22 +2,22 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Rain showers likely after 2am. Cloudy. Low around 43, with temperatures rising to around 47 overnight. South southeast wind
-         3 to 12 mph, with gusts as high as 20 mph. Chance of precipitation is 60%.<br></div>
+         <h3>Tonight</h3>A chance of rain showers between 1am and 3am, then showers and thunderstorms. Cloudy. Low around 43, with temperatures rising
+         to around 47 overnight. South southeast wind 5 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 80%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>Showers and thunderstorms. Mostly cloudy. High near 57, with temperatures falling to around 47 in the afternoon. West wind
-         10 to 20 mph, with gusts as high as 39 mph. Chance of precipitation is 100%.<br></div>
+         <h3>Sunday</h3>Showers and thunderstorms. Cloudy. High near 57, with temperatures falling to around 47 in the afternoon. South southwest
+         wind 9 to 20 mph, with gusts as high as 31 mph. Chance of precipitation is 100%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday Night</h3>Rain showers likely before 10pm. Mostly cloudy. Low around 28, with temperatures rising to around 30 overnight. Northwest
-         wind 3 to 20 mph, with gusts as high as 38 mph. Chance of precipitation is 60%.<br></div>
+         <h3>Sunday Night</h3>A slight chance of rain showers before 7pm. Mostly cloudy. Low around 28, with temperatures rising to around 30 overnight.
+         Northwest wind 5 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 20%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Monday</h3>Sunny, with a high near 46. South southwest wind around 2 mph.<br></div>
+         <h3>Monday</h3>Sunny, with a high near 46. West southwest wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
