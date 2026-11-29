@@ -11,13 +11,13 @@
 	<type type="str">FeatureCollection</type>
 	<features type="list">
 		<item type="dict">
-			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4ac6e7b9ff999a034f592aa68d5ddc03a4c1c61f.001.1</id>
+			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.84f61fa48543ac3ab026928f0c520002b6841fd9.001.1</id>
 			<type type="str">Feature</type>
 			<geometry type="null"/>
 			<properties type="dict">
-				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4ac6e7b9ff999a034f592aa68d5ddc03a4c1c61f.001.1</key>
+				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.84f61fa48543ac3ab026928f0c520002b6841fd9.001.1</key>
 				<key name="@type" type="str">wx:Alert</key>
-				<id type="str">urn:oid:2.49.0.1.840.0.4ac6e7b9ff999a034f592aa68d5ddc03a4c1c61f.001.1</id>
+				<id type="str">urn:oid:2.49.0.1.840.0.84f61fa48543ac3ab026928f0c520002b6841fd9.001.1</id>
 				<areaDesc type="str">Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Union; Johnson; Pope; Hardin; Alexander; Pulaski; Massac; Gibson; Pike; Posey; Vanderburgh; Warrick; Spencer; Fulton; Hickman; Carlisle; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Trigg; Caldwell; Union; Webster; Hopkins; Christian; Henderson; Daviess; McLean; Muhlenberg; Todd; Perry; Bollinger; Cape Girardeau; Wayne; Carter; Ripley; Butler; Stoddard; Scott; Mississippi; New Madrid</areaDesc>
 				<geocode type="dict">
 					<SAME type="list">
@@ -201,14 +201,21 @@
 					<item type="str">https://api.weather.gov/zones/forecast/MOZ112</item>
 					<item type="str">https://api.weather.gov/zones/forecast/MOZ114</item>
 				</affectedZones>
-				<references type="list"/>
-				<sent type="str">2026-11-28T10:41:00-06:00</sent>
-				<effective type="str">2026-11-28T10:41:00-06:00</effective>
+				<references type="list">
+					<item type="dict">
+						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4ac6e7b9ff999a034f592aa68d5ddc03a4c1c61f.001.1</key>
+						<identifier type="str">urn:oid:2.49.0.1.840.0.4ac6e7b9ff999a034f592aa68d5ddc03a4c1c61f.001.1</identifier>
+						<sender type="str">w-nws.webmaster@noaa.gov</sender>
+						<sent type="str">2026-11-28T10:41:00-06:00</sent>
+					</item>
+				</references>
+				<sent type="str">2026-11-29T00:34:00-06:00</sent>
+				<effective type="str">2026-11-29T00:34:00-06:00</effective>
 				<onset type="str">2026-11-29T09:00:00-06:00</onset>
-				<expires type="str">2026-11-29T04:00:00-06:00</expires>
+				<expires type="str">2026-11-29T16:00:00-06:00</expires>
 				<ends type="str">2026-11-30T00:00:00-06:00</ends>
 				<status type="str">Actual</status>
-				<messageType type="str">Alert</messageType>
+				<messageType type="str">Update</messageType>
 				<category type="str">Met</category>
 				<severity type="str">Moderate</severity>
 				<certainty type="str">Likely</certainty>
@@ -216,21 +223,24 @@
 				<event type="str">Wind Advisory</event>
 				<sender type="str">w-nws.webmaster@noaa.gov</sender>
 				<senderName type="str">NWS Paducah KY</senderName>
-				<headline type="str">Wind Advisory issued November 28 at 10:41AM CST until November 30 at 12:00AM CST by NWS Paducah KY</headline>
-				<description type="str">* WHAT...West winds 15 to 20 mph with gusts up to 40 mph expected.
+				<headline type="str">Wind Advisory issued November 29 at 12:34AM CST until November 30 at 12:00AM CST by NWS Paducah KY</headline>
+				<description type="str">* WHAT...West winds 15 to 25 mph with gusts up to 45 mph expected.
+The strongest gusts are forecast to occur late afternoon into the
+evening following a cold frontal passage.
 
-* WHERE...Southern Illinois, southwest Indiana, western Kentucky, and
-southeast Missouri.
+* WHERE...Portions of southern Illinois, southwest Indiana, western
+Kentucky, and southeast Missouri.
 
-* WHEN...From 9 AM CST /10 AM EST/ Sunday to midnight CST /1 AM EST/
-Sunday Night.
+* WHEN...From 9 AM CST /10 AM EST/ this morning to midnight CST /1 AM
+EST/ tonight.
 
 * IMPACTS...Gusty winds will blow around unsecured objects, such as
 outdoor Christmas decorations. Tree limbs could be blown down and a
 few power outages may result.</description>
 				<instruction type="str">Winds this strong can make driving difficult, especially for high
-profile vehicles. Use extra caution. Secure outdoor objects, like
-Christmas decorations and outdoor furniture.</instruction>
+profile vehicles. Use extra caution.
+
+Secure outdoor objects.</instruction>
 				<response type="str">Execute</response>
 				<note type="null"/>
 				<parameters type="dict">
@@ -238,10 +248,10 @@ Christmas decorations and outdoor furniture.</instruction>
 						<item type="str">NPWPAH</item>
 					</AWIPSidentifier>
 					<WMOidentifier type="list">
-						<item type="str">WWUS73 KPAH 281641</item>
+						<item type="str">WWUS73 KPAH 290634</item>
 					</WMOidentifier>
 					<NWSheadline type="list">
-						<item type="str">WIND ADVISORY IN EFFECT FROM 9 AM CST /10 AM EST/ SUNDAY TO MIDNIGHT CST /1 AM EST/ SUNDAY NIGHT</item>
+						<item type="str">WIND ADVISORY REMAINS IN EFFECT FROM 9 AM CST /10 AM EST/ THIS MORNING TO MIDNIGHT CST /1 AM EST/ TONIGHT</item>
 					</NWSheadline>
 					<BLOCKCHANNEL type="list">
 						<item type="str">EAS</item>
@@ -249,7 +259,7 @@ Christmas decorations and outdoor furniture.</instruction>
 						<item type="str">CMAS</item>
 					</BLOCKCHANNEL>
 					<VTEC type="list">
-						<item type="str">/O.NEW.KPAH.WI.Y.0007.261129T1500Z-261130T0600Z/</item>
+						<item type="str">/O.CON.KPAH.WI.Y.0007.261129T1500Z-261130T0600Z/</item>
 					</VTEC>
 					<eventEndingTime type="list">
 						<item type="str">2026-11-30T00:00:00-06:00</item>
@@ -271,5 +281,5 @@ Christmas decorations and outdoor furniture.</instruction>
 		</item>
 	</features>
 	<title type="str">Current watches, warnings, and advisories for Jackson (ILZ084) IL</title>
-	<updated type="str">2026-11-29T05:35:11+00:00</updated>
+	<updated type="str">2026-11-29T06:34:52+00:00</updated>
 </all>
