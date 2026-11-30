@@ -41,8 +41,8 @@
 	<properties type="dict">
 		<units type="str">us</units>
 		<forecastGenerator type="str">BaselineForecastGenerator</forecastGenerator>
-		<generatedAt type="str">2026-11-30T01:36:03+00:00</generatedAt>
-		<updateTime type="str">2026-11-30T01:06:28+00:00</updateTime>
+		<generatedAt type="str">2026-11-30T02:36:03+00:00</generatedAt>
+		<updateTime type="str">2026-11-30T01:35:56+00:00</updateTime>
 		<validTimes type="str">2026-11-29T19:00:00+00:00/P7DT6H</validTimes>
 		<elevation type="dict">
 			<unitCode type="str">wmoUnit:m</unitCode>
@@ -52,21 +52,21 @@
 			<item type="dict">
 				<number type="int">1</number>
 				<name type="str">Tonight</name>
-				<startTime type="str">2026-11-29T19:00:00-06:00</startTime>
+				<startTime type="str">2026-11-29T20:00:00-06:00</startTime>
 				<endTime type="str">2026-11-30T06:00:00-06:00</endTime>
 				<isDaytime type="bool">False</isDaytime>
-				<temperature type="int">29</temperature>
+				<temperature type="int">28</temperature>
 				<temperatureUnit type="str">F</temperatureUnit>
 				<temperatureTrend type="null"/>
 				<probabilityOfPrecipitation type="dict">
 					<unitCode type="str">wmoUnit:percent</unitCode>
-					<value type="int">88</value>
+					<value type="int">32</value>
 				</probabilityOfPrecipitation>
-				<windSpeed type="str">5 to 21 mph</windSpeed>
+				<windSpeed type="str">5 to 20 mph</windSpeed>
 				<windDirection type="str">NW</windDirection>
-				<icon type="str">https://api.weather.gov/icons/land/night/rain,90/wind_sct?size=medium</icon>
-				<shortForecast type="str">Light Rain then Partly Cloudy</shortForecast>
-				<detailedForecast type="str">Rain before 10pm. Partly cloudy, with a low around 29. Northwest wind 5 to 21 mph, with gusts as high as 41 mph. Chance of precipitation is 90%.</detailedForecast>
+				<icon type="str">https://api.weather.gov/icons/land/night/rain,30/sct?size=medium</icon>
+				<shortForecast type="str">Chance Light Rain then Partly Cloudy</shortForecast>
+				<detailedForecast type="str">A chance of rain before 10pm. Partly cloudy. Low around 28, with temperatures rising to around 31 overnight. Northwest wind 5 to 20 mph, with gusts as high as 38 mph. Chance of precipitation is 30%.</detailedForecast>
 			</item>
 			<item type="dict">
 				<number type="int">2</number>
