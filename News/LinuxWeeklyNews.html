@@ -38,6 +38,8 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1108358/" title="See Description">[$] DNF4 and modularity slated to go away in Fedora 46</a></li>
+<li><a href="#https://lwn.net/Articles/1110588/" title="See Description">A new approach to Raspberry Pi OS releases</a></li>
 <li><a href="#https://lwn.net/Articles/1110585/" title="See Description">code.opensuse.org shutting down</a></li>
 <li><a href="#https://lwn.net/Articles/1109665/" title="See Description">Three stable kernels for Monday</a></li>
 <li><a href="#https://lwn.net/Articles/1110572/" title="See Description">Security updates for Monday</a></li>
@@ -51,11 +53,67 @@
 <li><a href="#https://lwn.net/Articles/1109650/" title="See Description">Security updates for Wednesday</a></li>
 <li><a href="#https://lwn.net/Articles/1109478/" title="See Description">Firefox 161.0 released</a></li>
 <li><a href="#https://lwn.net/Articles/1109472/" title="See Description">Security updates for Tuesday</a></li>
-<li><a href="#https://lwn.net/Articles/1109269/" title="See Description">CachyOS November 2026 release</a></li>
-<li><a href="#https://lwn.net/Articles/1109268/" title="See Description">Security updates for Monday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1108358/"></a></td></tr>
+<tr><td><div class="date"><tt>Mon, 30 Nov 2026 16:25:11 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1108358/" title="https://lwn.net/Articles/1108358/">[$] DNF4 and modularity slated to go away in Fedora 46</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>The Fedora Project <a href="https://lwn.net/Articles/969640/">switched to
+DNF5</a>, a <span class="nobreak">C++</span> rewrite of the <a
+href="https://docs.fedoraproject.org/en-US/quick-docs/dnf/">DNF package
+manager</a>, with the <a
+href="https://fedoramagazine.org/announcing-fedora-linux-41/">Fedora&#160;41</a>
+release in October&#160;2024. However, remnants of the legacy DNF4 stack remain
+in the distribution as well as throughout the tooling used to build and release
+Fedora Linux. This will require more planning and porting work before the DNF4
+components are removed for good. After a few weeks of deliberation and
+discussion, the <a href="https://docs.fedoraproject.org/en-US/fesco/">Fedora
+Engineering Steering Committee (FESCo)</a> has <a
+href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1378786">given
+the green light</a> to move forward with a <a
+href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support">change
+proposal</a> to finally remove the legacy DNF4 software stack as well as the
+support for the <a
+href="https://fedoraproject.org/wiki/FAQ/Glossary#Fedora_Modularity">modularity initiative</a>
+that allowed multiple components with different lifecycles.</p>
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1110588/"></a></td></tr>
+<tr><td><div class="date"><tt>Mon, 30 Nov 2026 15:50:36 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110588/" title="https://lwn.net/Articles/1110588/">A new approach to Raspberry Pi OS releases</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Raspberry Pi has <a
+href="https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/">announced</a>
+that it will be speeding up its release of installation images and making 
+browser installation a post-installation option due the influx of LLM-discovered
+security vulnerabilities:</p>
+
+<blockquote class="bq">
+<p>We used to update our release images whenever we had made significant changes
+— usually every few months. But from now on, the images available on our <a
+href="https://www.raspberrypi.com/software/operating-systems/">downloads
+page</a> will be updated every day. If you download an image, you can be
+confident that it contains all the latest patches and fixes released within the
+last couple of days, and is bang up to date as a result. You should obviously
+continue to update it on a regular basis, but at least you will be starting with
+something that is as secure as we can make it!</p>
+
+<p>To further reinforce this, and bearing in mind that a significant proportion
+of exploits are being found in browsers, we are no longer including either
+Chromium or Firefox in the download images. In the past, when you ran the
+first-boot wizard, you were prompted to choose which of them to make the
+default; that page now offers to install one or the other for you instead. For
+people who don't ever need to use a browser, this means that there won't be one
+on the system at all, and that hence any browser-based vulnerabilities can never
+affect them.</p>
+</blockquote>
+
+<p></p></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1110585/"></a></td></tr>
 <tr><td><div class="date"><tt>Mon, 30 Nov 2026 14:53:14 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -247,30 +305,6 @@ security fixes</a> in this release.</p>
 <div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
 </div></td></tr>
 <tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (aspell, curl, fence-agents, flatpak, flatpak-builder, freerdp, git-lfs, golang, grafana, grafana-pcp, gstreamer1-plugins-good, kernel, kernel-rt, libgsf, liblerc, mutter, netpbm, nodejs26, openssh, patch, perl-CGI, php, php:8.2, php:8.3, php:8.4, podman, python-oauthlib, python36:3.6, qt6-qtbase, rsync, ruby, ruby4.0, skopeo, sqlite, virt:rhel and virt-devel:rhel, wayland, webkit2gtk3, and xdg-desktop-portal), <b>Debian</b> (chromium, mediawiki, pymongo, and radsecproxy), <b>Fedora</b> (c-ares, clamav, libmodulemd, mimedefang, mycli, poppler, sqlite, tpm2-tss, xfsprogs, and xorg-x11-server-Xwayland), <b>Gentoo</b> (GPGME and GPL Ghostscript), <b>Oracle</b> (bind, bind9.18, cifs-utils, cockpit-files, cockpit-machines, curl, dovecot, edk2, expat, fence-agents, firefox, freerdp, gfs2-utils, grafana-pcp, java-1.8.0-openjdk, kernel, libgsf, librabbitmq, mingw-expat, netpbm, nginx, nodejs:26, openssh, perl-URI, php8.4, python-oauthlib, python3.9, qt5-qtbase, skopeo, sos, thunderbird, and xdg-desktop-portal), <b>Red Hat</b> (curl, libevent, libvirt, mariadb-connector-c, php8.4, php:8.2, python, python3, python3.11, python3.9, sssd, and thunderbird), <b>SUSE</b> (bind, cockpit, dpdk, helm, libXi, mozilla-nss, MozillaFirefox, mtools, nginx, parted, pcre2, python-M2Crypto, python-maturin, python-tornado, ruby2.5, ruby3.4, sbc, and shadow), and <b>Ubuntu</b> (libssh, linux-aws, linux-azure, linux-azure-fde, linux-gcp, linux-oracle, linux-azure, linux-azure-5.15, linux-azure-fde-5.15, linux-raspi, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-azure-5.4, linux-azure-fips, linux-azure-fde, linux-azure-fips, linux-azure-fde, linux-oracle, linux-oracle-7.0, linux-raspi, linux-realtime, linux-nvidia, linux-nvidia-6.8, linux-nvidia-lowlatency, python-oauthlib, qt6-5compat, ruby2.7, ruby2.5, ruby2.3, and tomcat10, tomcat11).
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1109269/"></a></td></tr>
-<tr><td><div class="date"><tt>Mon, 23 Nov 2026 14:21:41 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1109269/" title="https://lwn.net/Articles/1109269/">CachyOS November 2026 release</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p><a href="https://cachyos.org/">CachyOS</a>, a performance-focused
-distribution based on <a href="https://archlinux.org/">Arch Linux</a>, has
-announced its <a
-href="https://cachyos.org/blog/2611-november-release/">November&#160;2026</a>
-release. Notable changes in this release include a new recovery environment
-("cachyos-recovery") for rolling back broken systems, Easy Anti-Cheat (EAC) v2
-support for games that require EAC to run, version 2.0.0 of the CachyOS Package
-Installer, and more.</p>
-
-<p></p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1109268/"></a></td></tr>
-<tr><td><div class="date"><tt>Mon, 23 Nov 2026 14:10:48 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1109268/" title="https://lwn.net/Articles/1109268/">Security updates for Monday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (buildah, cifs-utils, cockpit-files, cockpit-machines, container-tools:rhel8, curl, expat, fence-agents, flatpak, fltk, gfs2-utils, gimp:2.8, gnome-remote-desktop, grafana, gstreamer1-plugins-bad-free, java-1.8.0-openjdk, kernel, libgsf, libpcap, librabbitmq, libreoffice, mingw-expat, nginx, nginx:1.24, nginx:1.26, openssh, php8.4, php:7.4, php:8.2, podman, python-oauthlib, qt5-qt3d, rpm, rsync, skopeo, thunderbird, unbound, vim, xdg-desktop-portal, xfsprogs, and xorg-x11-server-Xwayland), <b>Debian</b> (anope, gpgme1.0, kernel, kitty, krb5, libeot, libgd2, linux-6.12, needrestart, network-manager-iodine, postfixadmin, python-django, ruby3.1, ruby3.3, sympa, and webkit2gtk), <b>Fedora</b> (aws, clamav, dash, fontconfig, fzf, mariadb-connector-c, maturin, mingw-expat, mingw-poppler, mingw-SDL2_image, mingw-speex, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, python-jiter, python-pydantic-settings, python3.14, python3.16, radsecproxy, ruff, runc, rust-afterburn, rust-astral_async_zip, rust-clearscreen, rust-coreos-installer, rust-coreutils, rust-jiter, rust-lzma-rust2, rust-mailparse, rust-pyo3-introspection, rust-python-pkginfo, rust-serde_json, rust-zip, selenium-manager, sqlite, ty, and wireshark), <b>Mageia</b> (nginx, patch, pylint, and sympa), <b>Oracle</b> (.NET 11.0, bind, bind9.18, buildah, cockpit, containernetworking-plugins, curl, dpdk, edk2, environment-modules, expat, fence-agents, fetchmail, flatpak, fltk, freerdp, gcc-toolset-15-gcc, gimp, gimp:2.8, glib-networking, glib2, gnome-remote-desktop, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-base, gvisor-tap-vsock, ignition, ipa, jackson-core, jackson-databind, java-21-openjdk, java-25-openjdk, jq, kernel, kernel-uek, krb5, libpcap, librabbitmq, libreoffice, librsvg2, libsoup, libX11, libXi, libxml2, libXrender, libXtst, lrzsz, mysql:8.4, nginx, nginx:1.24, nginx:1.26, nodejs:22, nodejs:24, openexr, openssl, pam, php:8.4, podman, python-tornado, qt5-qt3d, qt5-qtbase, qt5-qtdeclarative, raptor2, resteasy, rpm, rsync, rsyslog, runc, skopeo, tftp, thunderbird, tomcat, unbound, vim, xfsprogs, xorg-x11-server, xorg-x11-server-Xwayland, and xz), <b>Red Hat</b> (dogtag-pki, guava, jackson-core, jackson-databind, librabbitmq, libXrender, multiple packages, and pki-deps:10.6), <b>SUSE</b> (amazon-ssm-agent, apache2, aws-c-mqtt-bin, azure-storage-azcopy, bouncycastle, buildah, busybox, chezdav, chromedriver, dcmtk, diun, epiphany, fltk-devel, ggml-devel, glib-networking, go1.26, go1.27, gvfs, helm, ImageMagick, jackson-annotations, jackson-core, jackson-databind, java-17-openjdk, java-21-openjdk, java-25-openjdk, librsvg-2-2, libsoup-3_0-0, libxfont2, libxi, mozilla-nss, mozillafirefox, mtools, nodejs24, pcre2, perl-data-dump-streamer, perl-http-body, perl-Spreadsheet-XLSX, perl-spreadsheet-xlsx, perl-YAML, php7, php8, podman, postfixadmin, python-dulwich, python-pyjwt, python-virtualenv, python313-filelock, re2c, speex, terragrunt, thunderbird, tiff, trufflehog, util-linux, valkey, versitygw, xen, zbar, and zed), and <b>Ubuntu</b> (linux-aws-6.8, linux-realtime, linux-realtime-6.8, linux-fips, linux-hwe-5.15, linux-lowlatency-hwe-5.15, linux-nvidia-tegra-5.15, linux-intel-iot-realtime, linux-nvidia-tegra, linux-oracle-5.15, linux-lowlatency, linux-nvidia, linux-realtime, linux-nvidia-tegra-igx, and linux-oracle-5.4).
 </blockquote></blockquote></div></td></tr>
 </table>
 </body>

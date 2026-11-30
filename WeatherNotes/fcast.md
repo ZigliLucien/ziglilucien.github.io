@@ -2,19 +2,19 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Today</h3>Sunny. High near 47, with temperatures falling to around 43 in the afternoon. North wind 0 to 3 mph.<br></div>
+         <h3>This Afternoon</h3>Sunny. High near 47, with temperatures falling to around 43 in the afternoon. North northeast wind around 1 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. Southeast wind around 3 mph.<br></div>
+         <h3>Tonight</h3>Partly cloudy. Low around 29, with temperatures rising to around 31 overnight. East southeast wind around 3 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday</h3>Mostly sunny. High near 54, with temperatures falling to around 50 in the afternoon. South wind 5 to 10 mph.<br></div>
+         <h3>Tuesday</h3>Mostly sunny. High near 55, with temperatures falling to around 51 in the afternoon. South wind 5 to 10 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday Night</h3>Mostly clear, with a low around 37. South wind around 6 mph.<br></div>
+         <h3>Tuesday Night</h3>Partly cloudy, with a low around 37. South southwest wind around 6 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -22,40 +22,40 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday Night</h3>Mostly cloudy, with a low around 44. South wind 5 to 8 mph.<br></div>
+         <h3>Wednesday Night</h3>Partly cloudy, with a low around 44. South wind 5 to 8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>Partly sunny, with a high near 63. South wind around 7 mph.<br></div>
+         <h3>Thursday</h3>Partly sunny, with a high near 63. South wind 5 to 8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday Night</h3>A chance of rain showers before midnight, then showers and thunderstorms. Mostly cloudy, with a low around 50. South southeast
-         wind 5 to 10 mph.<br></div>
+         <h3>Thursday Night</h3>Rain showers before midnight, then showers and thunderstorms. Mostly cloudy, with a low around 51. South southeast wind around
+         8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Friday</h3>Showers and thunderstorms likely before noon. Mostly cloudy, with a high near 69. South southwest wind around 10 mph, with
-         gusts as high as 18 mph.<br></div>
+         <h3>Friday</h3>A chance of showers and thunderstorms before noon. Mostly cloudy, with a high near 68. Southwest wind 7 to 10 mph, with gusts
+         as high as 18 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Friday Night</h3>Mostly clear, with a low around 44. West northwest wind around 7 mph.<br></div>
+         <h3>Friday Night</h3>Partly cloudy, with a low around 45. Northwest wind around 6 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday</h3>Partly sunny, with a high near 54. North wind around 6 mph.<br></div>
+         <h3>Saturday</h3>Mostly cloudy, with a high near 55. North northeast wind around 6 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday Night</h3>A slight chance of rain showers after midnight. Mostly cloudy, with a low around 39. East northeast wind around 3 mph.<br></div>
+         <h3>Saturday Night</h3>A slight chance of rain showers after midnight. Mostly cloudy, with a low around 41. East wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>A chance of rain showers. Mostly cloudy, with a high near 54. Southeast wind around 6 mph.<br></div>
+         <h3>Sunday</h3>Rain showers likely. Mostly cloudy, with a high near 55. Southeast wind 2 to 6 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday Night</h3>A slight chance of rain showers before midnight. Mostly cloudy, with a low around 40. Southwest wind around 3 mph.<br></div>
+         <h3>Sunday Night</h3>A chance of rain showers before midnight. Mostly cloudy, with a low around 41. Southwest wind around 5 mph.<br></div>
    </p>
 </div>
