@@ -2,7 +2,7 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Mostly cloudy. Low around 29, with temperatures rising to around 31 overnight. Southeast wind around 3 mph.<br></div>
+         <h3>Overnight</h3>Mostly cloudy. Low around 29, with temperatures rising to around 31 overnight. Southeast wind around 3 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -18,44 +18,43 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday Night</h3>Partly cloudy, with a low around 44. South wind 5 to 8 mph.<br></div>
+         <h3>Wednesday Night</h3>Partly cloudy, with a low around 43. South wind 5 to 8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>Partly sunny, with a high near 63. South wind 5 to 8 mph.<br></div>
+         <h3>Thursday</h3>Partly sunny, with a high near 64. South wind 5 to 10 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday Night</h3>Rain showers before midnight, then showers and thunderstorms. Mostly cloudy, with a low around 51. South southeast wind around
-         8 mph.<br></div>
+         <h3>Thursday Night</h3>Showers and thunderstorms. Mostly cloudy, with a low around 50. South wind around 9 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Friday</h3>A chance of showers and thunderstorms before noon. Mostly cloudy, with a high near 68. Southwest wind 7 to 10 mph, with gusts
-         as high as 18 mph.<br></div>
+         <h3>Friday</h3>A slight chance of rain showers before noon. Partly sunny, with a high near 70. Southwest wind 6 to 12 mph, with gusts as
+         high as 20 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Friday Night</h3>Partly cloudy, with a low around 45. Northwest wind around 6 mph.<br></div>
+         <h3>Friday Night</h3>Partly cloudy, with a low around 46. West wind 0 to 3 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday</h3>Mostly cloudy, with a high near 55. North northeast wind around 6 mph.<br></div>
+         <h3>Saturday</h3>Partly sunny, with a high near 61. Northwest wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday Night</h3>A slight chance of rain showers after midnight. Mostly cloudy, with a low around 41. East wind around 2 mph.<br></div>
+         <h3>Saturday Night</h3>A chance of rain showers. Mostly cloudy, with a low around 45. East wind 0 to 3 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>Rain showers likely. Mostly cloudy, with a high near 55. Southeast wind 2 to 6 mph.<br></div>
+         <h3>Sunday</h3>Rain showers. Mostly cloudy, with a high near 60. South southeast wind 5 to 8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday Night</h3>A chance of rain showers before midnight. Mostly cloudy, with a low around 41. Southwest wind around 5 mph.<br></div>
+         <h3>Sunday Night</h3>A chance of rain showers. Mostly cloudy, with a low around 41. West wind 6 to 9 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Monday</h3>Partly sunny, with a high near 53. Northwest wind 3 to 7 mph.<br></div>
+         <h3>Monday</h3>Partly sunny, with a high near 49. North northwest wind 6 to 10 mph.<br></div>
    </p>
 </div>
