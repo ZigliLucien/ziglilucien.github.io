@@ -38,6 +38,9 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1110270/" title="See Description">[$] Asymmetric cryptography is feeling the squeeze</a></li>
+<li><a href="#https://lwn.net/Articles/1110805/" title="See Description">Security updates for Tuesday</a></li>
+<li><a href="#https://lwn.net/Articles/1110634/" title="See Description">Final 5.x stable kernels</a></li>
 <li><a href="#https://lwn.net/Articles/1108358/" title="See Description">[$] DNF4 and modularity slated to go away in Fedora 46</a></li>
 <li><a href="#https://lwn.net/Articles/1110588/" title="See Description">A new approach to Raspberry Pi OS releases</a></li>
 <li><a href="#https://lwn.net/Articles/1110585/" title="See Description">code.opensuse.org shutting down</a></li>
@@ -50,12 +53,79 @@
 <li><a href="#https://lwn.net/Articles/1109691/" title="See Description">Dave Täht given the Jonathan B. Postel Service Award</a></li>
 <li><a href="#https://lwn.net/Articles/1103714/" title="See Description">[$] Tainting (or not) on manual driver binding</a></li>
 <li><a href="#https://lwn.net/Articles/1109662/" title="See Description">Pop!_OS 26.04 LTS released</a></li>
-<li><a href="#https://lwn.net/Articles/1109650/" title="See Description">Security updates for Wednesday</a></li>
-<li><a href="#https://lwn.net/Articles/1109478/" title="See Description">Firefox 161.0 released</a></li>
-<li><a href="#https://lwn.net/Articles/1109472/" title="See Description">Security updates for Tuesday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1110270/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 01 Dec 2026 14:03:14 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110270/" title="https://lwn.net/Articles/1110270/">[$] Asymmetric cryptography is feeling the squeeze</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>
+Asymmetric cryptography depends on having problems that are easy to solve if some
+private information is known, and hard to solve otherwise. What exactly "easy" and
+"hard" mean in this context may need some rethinking, however, following recent
+mathematical discoveries.
+Integer factorization (which
+<a href="https://en.wikipedia.org/wiki/RSA_cryptosystem">
+RSA</a> encryption relies on)
+<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000015&version=1">
+has been discovered to be easier</a> than previously thought.
+Researchers from
+<a href="https://www.zju.edu.cn/english/">
+Zhejiang University</a> may have also figured
+out how to
+<a href="https://eprint.iacr.org/2026/3020.pdf">solve the discrete-logarithm
+problem</a> (which
+<a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">
+elliptic-curve cryptography</a> relies on)
+in sub-exponential time on a classical computer.
+Finally, a
+<a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">
+separate advance</a> may
+<a href="https://cirg.org/statements/1/">
+expose theoretical flaws</a> in the most common <a href="https://lwn.net/Articles/973231/">post-quantum
+lattice-based encryption</a>.
+None of these discoveries pose
+practical risks to existing cryptosystems, but they do show that simply
+increasing key sizes will not be enough to keep cryptography safe in the long term.
+</p>
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1110805/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 01 Dec 2026 13:29:04 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110805/" title="https://lwn.net/Articles/1110805/">Security updates for Tuesday</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), <b>Debian</b> (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), <b>Fedora</b> (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), <b>Mageia</b> (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), <b>Oracle</b> (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), <b>Red Hat</b> (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), <b>SUSE</b> (bson-devel, bubblewrap, flatpak, eog, java-11-openj9, java-17-openj9, java-21-openj9, java-25-openj9, krb5, krb5-mini, libevent, libinih-devel-63, libQt6HttpServer6, libtirpc, libyang, podman, proftpd, python3-libmount, util-linux, util-linux-systemd, python313-autobahn, python313-tornado6, spice, unbound, util-linux, and xwayland), and <b>Ubuntu</b> (activemq, aom, apache-log4j2, awstats, ca-certificates, caddy, courier-authlib, cyrus-sasl2, e2guardian, eglibc, glibc, exim4, firebird3.0, fluidsynth, gdal, gdcm, golang-glog, grpc, gsasl, hyperkitty, icu, inkscape, isync, jackson-core, leptonlib, libcommons-fileupload-java, libdbi-perl, libevent, libgetdata, libowasp-esapi-java, libspring-java, libssh2, libyaml-syck-perl, lightdm, mat2, mbedtls, mutt, mydumper, nagios4, nasm, nbconvert, network-manager-iodine, node-loader-utils, node-shell-quote, ntfs-3g, octavia, openrazer, pam, php-horde-turba, phppgadmin, powerline-gitstatus, puredata, python-flask-httpauth, python-pip, python3.12, qt6-base, qt6-5compat, qtbase-opensource-src, qtsvg-opensource-src, request-tracker4, ros-actionlib, rsync, rsyslog, ruby-git, ruby-json, ruby-oauth2, ruby-saml, slang2, tcpflow, tesseract, vlc, xmlbeans, zaqar, zip, and znc).
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1110634/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 01 Dec 2026 13:25:49 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110634/" title="https://lwn.net/Articles/1110634/">Final 5.x stable kernels</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Greg Kroah-Hartman has announced the release of the <a
+href="https://lwn.net/Articles/1110635/">5.15.227</a> and <a
+href="https://lwn.net/Articles/1110636/">5.10.276</a> kernels. These are the last releases for
+the 5.15.x and 5.10.x series, they are now at their end of life. Users are
+advised to move to a newer kernel series.
+<p>
+In fact, they are <a
+href="https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=88ab2aae5c0a747cc7cc5277466a24a99368e3d1">strongly
+advised</a> to do so:
+<p>
+<blockquote class="bq">
+	For some "proof" for why no one should be using these trees anymore, as
+	of this moment in time, the last 5.15.y and 5.10.y kernel releases still
+	have the following numbers of unfixed CVEs in their tree:
+	<blockquote>
+	Total Vulnerable CVEs in 5.10.276 : 2366<br>
+	Total Vulnerable CVEs in 5.15.227 : 2264
+	</blockquote>
+	that number will only just increase now over time.
+</blockquote></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1108358/"></a></td></tr>
 <tr><td><div class="date"><tt>Mon, 30 Nov 2026 16:25:11 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -271,41 +341,6 @@ December.</p>
 an early version of its COSMIC desktop in August 2024.</p>
 
 <p></p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1109650/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 25 Nov 2026 14:06:22 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1109650/" title="https://lwn.net/Articles/1109650/">Security updates for Wednesday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (emacs, go-toolset:rhel8, xorg-x11-server-Xwayland, and yggdrasil-worker-package-manager), <b>Debian</b> (flatpak, libeot, libzstd, mapserver, rails, request-tracker5, and runc), <b>Fedora</b> (age, chromium, cri-o1.35, cri-o1.36, cri-o1.37, fluxbox, git-annex, libreswan, mariadb-connector-c, mimedefang, mycli, nextcloud, openssh, perl-Data-Dump, php-smarty4, python-pydantic, python-pydantic-core, sbsigntools, and sqlite), <b>Mageia</b> (awslc, haproxy, java-11-openjdk, java-1.8.0-openjdk, miniupnpc, perl-Imager, python3-loguru, and scapy), <b>Oracle</b> (.NET 10.0, .NET 8.0, .NET 9.0, aspell, bind, buildah, cockpit, dogtag-pki, dovecot, emacs, fence-agents, fetchmail, flatpak, freerdp, gcc-toolset-15-gcc, glib2, go-fdo-server, grafana, gstreamer1-plugins-base, gstreamer1-plugins-good, guava, ipa, librsvg2, libXi, libXrender, mysql8.4, NetworkManager, openexr, openssh, perl-CGI, python-oauthlib, rsync, ruby, tesseract, tomcat9, util-linux, xdg-dbus-proxy, and xorg-x11-server), <b>Slackware</b> (mozilla-firefox and mozilla-thunderbird), <b>SUSE</b> (alsa, aws-nitro-enclaves-cli, bson-devel, busybox, chromedriver, chromium, efivar-39, epiphany, gegl, golang-github-prometheus-prometheus, grafana, system-user-grafana, grub2, gssproxy, haproxy, hugo, java-21-openjdk, java-25-openjdk, keepassxc, libeot, libwebp, webkit2gtk3, mutt, openCryptoki, openssl-1_0_0, python-cairosvg, python-Twisted-doc, python-urllib3, python313-virtualenv, ruby3.4, screen, warewulf4, and xorg-x11-server), and <b>Ubuntu</b> (libheif, libxrender, and pcre3).
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1109478/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 24 Nov 2026 16:18:02 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1109478/" title="https://lwn.net/Articles/1109478/">Firefox 161.0 released</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p><a href="https://www.firefox.com/en-US/firefox/161.0/releasenotes/">Version
-161.0</a> of the Firefox web browser has been released. Notable changes in this
-release include the <a
-href="https://support.mozilla.org/en-US/kb/customize-keyboard-shortcuts-firefox">ability
-to assign a shortcut</a> to copy the current tab's URL, addition of a menu item
-for <a href="https://www.firefox.com/en-US/features/tab-groups/">Tab Groups</a>,
-and the <a
-href="https://connect.mozilla.org/t5/discussions/coming-in-firefox-161-choose-which-websites-always-use-the-built/td-p/147674#M60589">built-in
-VPN can be turned off or on for specific sites</a>. There are also a <a
-href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-131/">number of
-security fixes</a> in this release.</p>
-
-<p></p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1109472/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 24 Nov 2026 14:03:12 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1109472/" title="https://lwn.net/Articles/1109472/">Security updates for Tuesday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (aspell, curl, fence-agents, flatpak, flatpak-builder, freerdp, git-lfs, golang, grafana, grafana-pcp, gstreamer1-plugins-good, kernel, kernel-rt, libgsf, liblerc, mutter, netpbm, nodejs26, openssh, patch, perl-CGI, php, php:8.2, php:8.3, php:8.4, podman, python-oauthlib, python36:3.6, qt6-qtbase, rsync, ruby, ruby4.0, skopeo, sqlite, virt:rhel and virt-devel:rhel, wayland, webkit2gtk3, and xdg-desktop-portal), <b>Debian</b> (chromium, mediawiki, pymongo, and radsecproxy), <b>Fedora</b> (c-ares, clamav, libmodulemd, mimedefang, mycli, poppler, sqlite, tpm2-tss, xfsprogs, and xorg-x11-server-Xwayland), <b>Gentoo</b> (GPGME and GPL Ghostscript), <b>Oracle</b> (bind, bind9.18, cifs-utils, cockpit-files, cockpit-machines, curl, dovecot, edk2, expat, fence-agents, firefox, freerdp, gfs2-utils, grafana-pcp, java-1.8.0-openjdk, kernel, libgsf, librabbitmq, mingw-expat, netpbm, nginx, nodejs:26, openssh, perl-URI, php8.4, python-oauthlib, python3.9, qt5-qtbase, skopeo, sos, thunderbird, and xdg-desktop-portal), <b>Red Hat</b> (curl, libevent, libvirt, mariadb-connector-c, php8.4, php:8.2, python, python3, python3.11, python3.9, sssd, and thunderbird), <b>SUSE</b> (bind, cockpit, dpdk, helm, libXi, mozilla-nss, MozillaFirefox, mtools, nginx, parted, pcre2, python-M2Crypto, python-maturin, python-tornado, ruby2.5, ruby3.4, sbc, and shadow), and <b>Ubuntu</b> (libssh, linux-aws, linux-azure, linux-azure-fde, linux-gcp, linux-oracle, linux-azure, linux-azure-5.15, linux-azure-fde-5.15, linux-raspi, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-azure-5.4, linux-azure-fips, linux-azure-fde, linux-azure-fips, linux-azure-fde, linux-oracle, linux-oracle-7.0, linux-raspi, linux-realtime, linux-nvidia, linux-nvidia-6.8, linux-nvidia-lowlatency, python-oauthlib, qt6-5compat, ruby2.7, ruby2.5, ruby2.3, and tomcat10, tomcat11).
-</blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
