@@ -38,6 +38,7 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1111100/" title="See Description">Security updates for Wednesday</a></li>
 <li><a href="#https://lwn.net/Articles/1110270/" title="See Description">[$] Asymmetric cryptography is feeling the squeeze</a></li>
 <li><a href="#https://lwn.net/Articles/1110805/" title="See Description">Security updates for Tuesday</a></li>
 <li><a href="#https://lwn.net/Articles/1110634/" title="See Description">Final 5.x stable kernels</a></li>
@@ -52,10 +53,17 @@
 <li><a href="#https://lwn.net/Articles/1109990/" title="See Description">Security updates for Thursday</a></li>
 <li><a href="#https://lwn.net/Articles/1109691/" title="See Description">Dave Täht given the Jonathan B. Postel Service Award</a></li>
 <li><a href="#https://lwn.net/Articles/1103714/" title="See Description">[$] Tainting (or not) on manual driver binding</a></li>
-<li><a href="#https://lwn.net/Articles/1109662/" title="See Description">Pop!_OS 26.04 LTS released</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1111100/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 02 Dec 2026 14:05:07 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1111100/" title="https://lwn.net/Articles/1111100/">Security updates for Wednesday</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and xorg-x11-server-Xwayland), <b>Debian</b> (libheif and okular), <b>Fedora</b> (chromium, copyparty, coturn, flatpak, fluidsynth, fontconfig, java-25-openjdk, krb5, libfontenc, libgsf, libXfont2, mariadb-connector-c, mediawiki, mod_auth_openidc, nodejs-pnpm12, p11-kit, perl-Cpanel-JSON-XS, perl-Net-DNS, python-pillow, rust-crypto-primes, rust-pkcs1, rust-pkcs1_0.7, rust-rsa, rust-rsa0.9, tcpreplay, and thunderbird), <b>Red Hat</b> (golang-github-openprinting-ipp-usb, grafana, and oci-seccomp-bpf-hook), <b>SUSE</b> (alloy, ansible-14, ansible-core, libQt6Core5Compat6, open-vm-tools, poppler, python, python-grpcio, rsync, scribus, tpm2.0-tools, and xrdp), and <b>Ubuntu</b> (admesh, axis, bacula, boost1.83, burp, ca-certificates, cfitsio, chicken, commons-io, commons-vfs, condor, dropbear, duktape, expat, fort-validator, freeplane, g810-led, gajim, geographiclib, git, golang-github-gorilla-csrf, gst-plugins-good1.0, gunicorn, hdf5, hsqldb, imagemagick, ioquake3, jq, junit4, kildclient, knot, libapreq2, libetpan, libgit2, libjettison-java, libofx, libpam-tacplus, libpdfbox-java, libsmpp34, libspreadsheet-xlsx-perl, libtext-csv-xs-perl, libtorrent-rasterbar, lightdm-gtk-greeter, log4cxx, mactelnet, miniupnpd, mosquitto, network-manager-l2tp, node-bl, node-cached-path-relative, node-ini, node-send, novnc, openexr, partclone, pgagent, pgpdump, pgpool2, php-horde-mime-viewer, php-nesbot-carbon, phpunit, poco, python-bottle, python-scciclient, qbittorrent, rtpengine, ruby-excon, ruby-gon, ruby-haml, ruby-json-jwt, ruby-kaminari, ruby-nokogiri, ruby-rack-cors, ruby-tzinfo, ruby-zip, sleuthkit, sphinxsearch, sqlite3, tnef, tryton-proteus, usbguard, xmedcon, xmltooling, xtrlock, and zvbi).
+</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1110270/"></a></td></tr>
 <tr><td><div class="date"><tt>Tue, 01 Dec 2026 14:03:14 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -73,14 +81,17 @@ RSA</a> encryption relies on)
 <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000015&version=1">
 has been discovered to be easier</a> than previously thought.
 Researchers from
-<a href="https://www.zju.edu.cn/english/">
-Zhejiang University</a> may have also figured
-out how to
-<a href="https://eprint.iacr.org/2026/3020.pdf">solve the discrete-logarithm
-problem</a> (which
+the Max Planck Institute for Security and Privacy and Ruhr University Bochum
+may have also figured out how to
+<a href="https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/refs/heads/main/subexponential-ecdl.pdf">
+solve the discrete-logarithm problem</a> (which
 <a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">
 elliptic-curve cryptography</a> relies on)
 in sub-exponential time on a classical computer.
+Researchers from
+<a href="https://www.zju.edu.cn/english/">
+Zhejiang University</a> then refined that algorithm to
+<a href="https://eprint.iacr.org/2026/3020.pdf">operate deterministically</a>.
 Finally, a
 <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">
 separate advance</a> may
@@ -323,24 +334,6 @@ it also turned out to get in the way of some real use cases.  After some
 discussion, the patch has been reverted, but this situation hints at an
 area where better kernel interfaces are needed.
 </blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1109662/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 25 Nov 2026 14:34:00 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1109662/" title="https://lwn.net/Articles/1109662/">Pop!_OS 26.04 LTS released</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>System76 has <a
-href="https://system76.com/blog/post/pop_os-26-04-lts-has-landed">announced</a>
-the release of Pop!_OS&#160;26.04&#160;LTS, which is based on
-Ubuntu&#160;26.04&#160;LTS. Notable features in this release include drawing
-tablet support, automatic updates, a number of new COSMIC applications, and
-more. Updates for users on Pop!_OS&#160;24.04&#160;LTS will be enabled in
-December.</p>
-
-<p>LWN <a href="https://lwn.net/Articles/984638/">last covered</a> Pop!_OS and
-an early version of its COSMIC desktop in August 2024.</p>
-
-<p></p></blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
