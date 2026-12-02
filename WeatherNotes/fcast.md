@@ -6,15 +6,15 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday</h3>Partly sunny. High near 63, with temperatures falling to around 59 in the afternoon. South wind 5 to 9 mph.<br></div>
+         <h3>Wednesday</h3>Partly sunny. High near 63, with temperatures falling to around 59 in the afternoon. South wind 5 to 8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday Night</h3>Partly cloudy, with a low around 44. South wind 5 to 8 mph.<br></div>
+         <h3>Wednesday Night</h3>Mostly cloudy, with a low around 44. South wind around 7 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>Mostly sunny, with a high near 65. South wind 5 to 9 mph.<br></div>
+         <h3>Thursday</h3>Partly sunny, with a high near 65. South southeast wind 6 to 9 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
