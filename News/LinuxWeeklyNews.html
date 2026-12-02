@@ -38,6 +38,8 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1111126/" title="See Description">Mastodon 5.0 released</a></li>
+<li><a href="#https://lwn.net/Articles/1110591/" title="See Description">[$] Hardening system-call dispatch</a></li>
 <li><a href="#https://lwn.net/Articles/1111100/" title="See Description">Security updates for Wednesday</a></li>
 <li><a href="#https://lwn.net/Articles/1110270/" title="See Description">[$] Asymmetric cryptography is feeling the squeeze</a></li>
 <li><a href="#https://lwn.net/Articles/1110805/" title="See Description">Security updates for Tuesday</a></li>
@@ -51,11 +53,41 @@
 <li><a href="#https://lwn.net/Articles/1110302/" title="See Description">Kernel prepatch 7.4-rc5</a></li>
 <li><a href="#https://lwn.net/Articles/1110189/" title="See Description">Security updates for Friday</a></li>
 <li><a href="#https://lwn.net/Articles/1109990/" title="See Description">Security updates for Thursday</a></li>
-<li><a href="#https://lwn.net/Articles/1109691/" title="See Description">Dave Täht given the Jonathan B. Postel Service Award</a></li>
-<li><a href="#https://lwn.net/Articles/1103714/" title="See Description">[$] Tainting (or not) on manual driver binding</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1111126/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 02 Dec 2026 17:57:49 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1111126/" title="https://lwn.net/Articles/1111126/">Mastodon 5.0 released</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p><a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">Version 5.0</a>
+of the Mastodon fediverse platform has been released. Notable changes in this
+release include a number of user-interface changes, moving moderation tools into
+a single page, a performance fix that reduces the number of notifications sent
+to other servers when accounts are deleted, and more.</p>
+
+<p></p></blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1110591/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 02 Dec 2026 15:45:19 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110591/" title="https://lwn.net/Articles/1110591/">[$] Hardening system-call dispatch</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Much of the work the kernel does is in response to system calls, each of
+which is identified by a unique number.  When the kernel receives a
+system-call request, it must map that number to a specific function to call
+within the kernel.  This dispatch operation, clearly, must be carefully
+done; if dispatch goes off the rails, the integrity and security of the
+system will be lost in the ensuing wreckage.  So it is not surprising that
+attackers often focus on system-call dispatch as a way to compromise a
+system.  Much work has been done to harden this part of the kernel over the
+years; <a href="https://lwn.net/ml/all/20261102112549.714541309@infradead.org">this
+early-November patch series</a> from Peter Zijlstra is a set of small
+changes that aims to increase the security of this crucial kernel
+operation.
+</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1111100/"></a></td></tr>
 <tr><td><div class="date"><tt>Wed, 02 Dec 2026 14:05:07 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -293,46 +325,6 @@ testing.
 <div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
 </div></td></tr>
 <tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (cifs-utils, cjose, cockpit-machines, containernetworking-plugins, dhcp, edk2, firewalld, fltk, freerdp, gdm, ghostscript, grafana, kernel, librabbitmq, netpbm, nginx:1.24, nginx:1.26, openscap, openssl, php, python-botocore, qt6-qt3d, resource-agents, rsync, ruby, ruby:2.5, ruby:3.3, ruby:4.0, skopeo, spice, thunderbird, and webkit2gtk3), <b>Debian</b> (exim4, firefox-esr, librsvg, lrzsz, roundcube, shadow, and thunderbird), <b>Fedora</b> (chromium, cri-o1.35, cri-o1.36, dotnet10.0, dotnet11.0, dotnet8.0, dotnet9.0, firefox, fluidsynth, kernel, libreswan, mingw-dbus, perl-Config-General, perl-HTTP-Body, perl-libnet, perl-SQL-Abstract, poppler, radicale, sbsigntools, webkitgtk, and xorg-x11-server-Xwayland), <b>Mageia</b> (php), <b>Oracle</b> (dpdk, gcc-toolset-15-gcc, grafana, gstreamer1-plugins-bad-free, librabbitmq, mod_http2, nginx, php:7.4, php:8.3, python-oauthlib, python3.12, sqlite, tftp, xfsprogs, and xorg-x11-server-Xwayland), <b>Red Hat</b> (brotli, cjose, containernetworking-plugins, expat, firefox, kernel, mod_auth_openidc:2.3, nodejs:24, podman, ruby, ruby4.0, ruby:2.5, ruby:3.3, ruby:4.0, and thunderbird), <b>Slackware</b> (seamonkey), <b>SUSE</b> (389-ds, amazon-ssm-agent, apache2, aws-nitro-enclaves-cli, bouncycastle, bugwarden, diffutils, docker, glibc, go1.26, go1.27, google-guest-agent, google-osconfig-agent, gssproxy, gvfs, haproxy, helm, jackson-annotations, jackson-core, jackson-databind, java-17-openjdk, java-21-openjdk, java-25-openjdk, kubernetes-old, libosmocodec-devel, libQt63DAnimation6, libQt6Concurrent6, librsvg, libXfont2, libXi, mozilla-nss, MozillaFirefox, mutt, nginx, nodejs24, opensc, pcre2, perl-HTTP-Parser-XS, php8, python-CairoSVG, python-filelock, python-PyJWT, python-pymongo, python-sqlparse, python-urllib3, python-virtualenv, python313-Authlib, python313-GitPython, python313-sqlparse, qemu, ruby3.4, util-linux, webkit2gtk3, and zbar), and <b>Ubuntu</b> (alsa-lib, authd, bcel, dav1d, elfutils, expat, krb5, libhttp-tiny-perl, libpcap, network-manager, php8.5, php8.3, php8.1, php7.4, php7.2, php7.0, php5, and speex).
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1109691/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 25 Nov 2026 18:16:51 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1109691/" title="https://lwn.net/Articles/1109691/">Dave Täht given the Jonathan B. Postel Service Award</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>The Internet Society has <a
-href="https://www.internetsociety.org/blog/2026/11/postel-awardee-dave-taht-made-every-millisecond-count/">announced</a>
-that the Jonathan B. Postel Service Award has been awarded to Dave Täht for
-his many efforts to improve the Internet.
-<p>
-<blockquote class="bq">
-	Täht's legacy can be found in community hubs in Nicaragua, where he
-	worked to expand connectivity, and first discovered the urgency of
-	solving bufferbloat. It can be found in every lag-free video call
-	with a loved one. It can be found in outer space—Täht helped
-	Starlink solve its latency challenges. And it can be found in the
-	countless people he mentored and befriended over the years, who
-	will not stop until bufferbloat stops getting in the way of band
-	practice. 
-</blockquote>
-<p>
-Dave is still deeply missed by those of us who knew him; this is an award
-he richly deserved.</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1103714/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 25 Nov 2026 14:36:07 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1103714/" title="https://lwn.net/Articles/1103714/">[$] Tainting (or not) on manual driver binding</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><a href="https://lwn.net/Articles/1101211/">Early in the 7.4 merge window</a>, Greg
-Kroah-Hartman applied a <a
-href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fcbfaffee51a452cc8efcbaa3b88ec4595678424">patch</a>
-that caused the kernel to be marked as tainted whenever user space manually
-binds or unbinds a device driver to a device.  This change was meant to be
-a defense against a flood of spurious bug reports generated by fuzzers, but
-it also turned out to get in the way of some real use cases.  After some
-discussion, the patch has been reverted, but this situation hints at an
-area where better kernel interfaces are needed.
 </blockquote></blockquote></div></td></tr>
 </table>
 </body>
