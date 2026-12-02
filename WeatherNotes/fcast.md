@@ -10,13 +10,13 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>Partly sunny. High near 64, with temperatures falling to around 61 in the afternoon. South wind 6 to 10 mph, with gusts as
-         high as 18 mph.<br></div>
+         <h3>Thursday</h3>Mostly sunny. High near 64, with temperatures falling to around 61 in the afternoon. South wind 5 to 10 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday Night</h3>Rain showers likely before 9pm, then showers and thunderstorms. Cloudy, with a low around 50. South southeast wind around
-         10 mph. Chance of precipitation is 100%.<br></div>
+         <h3>Thursday Night</h3>A slight chance of showers and thunderstorms before 7pm, then a chance of showers and thunderstorms between 7pm and 8pm, then
+         a slight chance of showers and thunderstorms between 8pm and 9pm, then showers and thunderstorms. Cloudy, with a low around
+         50. South southeast wind 7 to 10 mph. Chance of precipitation is 100%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
