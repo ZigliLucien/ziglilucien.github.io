@@ -2,8 +2,8 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>This Afternoon</h3>A slight chance of rain showers after 5pm. Partly sunny. High near 63, with temperatures falling to around 60 in the afternoon.
-         South wind around 12 mph. Chance of precipitation is 20%.<br></div>
+         <h3>This Afternoon</h3>A slight chance of rain showers after 5pm. Mostly cloudy. High near 63, with temperatures falling to around 58 in the afternoon.
+         South wind 10 to 14 mph. Chance of precipitation is 20%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
