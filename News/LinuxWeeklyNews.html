@@ -38,6 +38,8 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1111121/" title="See Description">[$] A step toward scatterlist removal</a></li>
+<li><a href="#https://lwn.net/Articles/1111598/" title="See Description">Security updates for Friday</a></li>
 <li><a href="#https://lwn.net/Articles/1111447/" title="See Description">NixOS 26.11 released</a></li>
 <li><a href="#https://lwn.net/Articles/1109473/" title="See Description">[$] Publii: a headless CMS for static web sites</a></li>
 <li><a href="#https://lwn.net/Articles/1111407/" title="See Description">Security updates for Thursday</a></li>
@@ -51,11 +53,38 @@
 <li><a href="#https://lwn.net/Articles/1108358/" title="See Description">[$] DNF4 and modularity slated to go away in Fedora 46</a></li>
 <li><a href="#https://lwn.net/Articles/1110588/" title="See Description">A new approach to Raspberry Pi OS releases</a></li>
 <li><a href="#https://lwn.net/Articles/1110585/" title="See Description">code.opensuse.org shutting down</a></li>
-<li><a href="#https://lwn.net/Articles/1109665/" title="See Description">Three stable kernels for Monday</a></li>
-<li><a href="#https://lwn.net/Articles/1110572/" title="See Description">Security updates for Monday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1111121/"></a></td></tr>
+<tr><td><div class="date"><tt>Fri, 04 Dec 2026 14:51:46 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1111121/" title="https://lwn.net/Articles/1111121/">[$] A step toward scatterlist removal</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>In order to obtain reasonable performance, devices on a system must be able
+to perform <span class="nobreak">I/O</span> directly to and from system
+memory, without involving the CPU.  Controlling these DMA transfers
+requires a fair amount of infrastructure within the kernel.  One of the
+oldest pieces of this infrastructure is the "scatterlist", which describes
+an <span class="nobreak">I/O</span> transfer in the address spaces seen by
+both the CPU and the device in question.  Scatterlists have been showing
+their age for some time, and various parts of the kernel have been moving
+away from them.  <a
+href="https://lwn.net/ml/all/20261201-dmabuf_shared_buf_v1_xe_rc5-v1-0-b672717c7fc9@nvidia.com">This
+patch series</a> from Alistair Popple is an attempt to move the <a
+href="https://docs.kernel.org/driver-api/dma-buf.html">dma-buf
+subsystem</a> away from scatterlists, but it is meant to have wider
+applicability.
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1111598/"></a></td></tr>
+<tr><td><div class="date"><tt>Fri, 04 Dec 2026 14:15:12 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1111598/" title="https://lwn.net/Articles/1111598/">Security updates for Friday</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), <b>Debian</b> (chromium, freeradius, libvisio, mercurial, openssl, and tiff), <b>Fedora</b> (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), <b>Mageia</b> (nodejs, perl-Dancer2, and spice), <b>Oracle</b> (.NET 10.0, gcc, glibc, and nodejs22), <b>Slackware</b> (ffmpeg and xz), <b>SUSE</b> (libbd_btrfs-devel, libnetpbm-devel, nova, open-vm-tools, perl-CGI, perl-Email-Sender, perl-HTTP-Body, perl-Net-IDN-Encode, perl-SQL-Abstract, pluto, polaris, python-Django, and xrdp), and <b>Ubuntu</b> (aodh, cimg, gdm3, gegl, gstreamer1.0, hplip, ipsec-tools, kamailio, kedpm, libbson-xs-perl, libexif, libfile-find-rule-perl, libgd-perl, libgphoto2, libhtml-parser-perl, libjdom1-java, libjson-xs-perl, libmaxminddb, libpgjava, libxml-parser-perl, lynis, mapserver, modules, mongo-c-driver, mujs, nasm, nbd, openh264, opensaml, optipng, orthanc, perl, php-horde-crypt, php-horde-data, php-horde-form, php-horde-image, php-horde-imp, pymatgen, python-reportlab, rsyslog, ruby-oj, samba, scrollz, shibboleth-sp, smb4k, sqlite3, starlette, tcpdf, tiff, twitter-bootstrap3, w3m, and yubikey-val).
+</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1111447/"></a></td></tr>
 <tr><td><div class="date"><tt>Thu, 03 Dec 2026 23:50:04 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -294,26 +323,6 @@ href="https://code.opensuse.org/">code.opensuse.org</a> forge system has
 gone out, with an effective date of December&#160;7.  "<q>It has long been
 in violation of our policy, and is likely already of limited usefulness to
 the community due to stability and security issues.</q>"</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1109665/"></a></td></tr>
-<tr><td><div class="date"><tt>Mon, 30 Nov 2026 13:59:27 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1109665/" title="https://lwn.net/Articles/1109665/">Three stable kernels for Monday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>Greg Kroah-Hartman has released the <a href="https://lwn.net/Articles/1110573/">7.3.7</a>,
-<a href="https://lwn.net/Articles/1110574/">6.18.66</a>, and <a
-href="https://lwn.net/Articles/1110575/">6.12.120</a> stable kernels. Each has more than 800
-patches throughout the tree; users are advised to upgrade.</p>
-
-<p></p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1110572/"></a></td></tr>
-<tr><td><div class="date"><tt>Mon, 30 Nov 2026 13:45:03 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110572/" title="https://lwn.net/Articles/1110572/">Security updates for Monday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>Debian</b> (chromium, cifs-utils, cups, dnsdist, ironic, libdbi-perl, libde265, libzstd, patch, postfixadmin, rails, request-tracker5, roundcube, ruby-rmagick, symfony, and zlib), <b>Fedora</b> (assimp, bcftools, caddy, clamav, cri-o1.37, criu, erlang-cowboy, flatpak, ghostscript, htslib, java-21-openjdk, java-21-openjdk-portable, java-latest-openjdk, jfrog-cli, kernel, krb5, lego, linux-firmware, mingw-gcc, node-exporter, openbao, opkssh, ov, python-aiohttp, python-uv-build, python3.14, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-heapless, rust-postcard, rust-postcard-derive, rust-tar-codec, rust-tar-framing, samtools, thunderbird, tpm2-tss, uv, webkitgtk, wireshark, wpa_supplicant, and xfsprogs), <b>Mageia</b> (clamav, libarchive, libsolv, and wlroots), <b>Oracle</b> (.NET 11.0, bind, buildah, c-ares, cifs-utils, cjose, cockpit, cockpit-files, cockpit-image-builder, cockpit-machines, container-tools:ol8, crun, curl, delve, dhcp, edk2, expat, firefox, firewalld, fltk, gcc-toolset-15-gcc, gdm, ghostscript, git-lfs, gnome-remote-desktop, go-toolset:ol8, golang, grafana, grafana-pcp, gstreamer1-plugins-bad-free, guava, jq, kernel, kernel-uek, liblerc, librabbitmq, librsvg2, libsoup, libxml2, lrzsz, mariadb10.11, mariadb:11.8, mysql8.4, mysql:8.4, nginx:1.24, nginx:1.26, nodejs26, openscap, pcp, pcre2, perl-URI, php, php:8.2, podman, python36:3.6, qt6-qt3d, rpm, rsync, ruby4.0, ruby:2.5, ruby:3.3, ruby:4.0, skopeo, vim, and webkit2gtk3), <b>Red Hat</b> (buildah, buildah, conmon, container-selinux, containernetworking-plugins, containers-common, criu, crun, fuse-overlayfs, oci-seccomp-bpf-hook, podman, runc, skopeo, and slirp4netns, buildah, conmon, container-selinux, containernetworking-plugins, containers-common, crun, fuse-overlayfs, gvisor-tap-vsock, oci-seccomp-bpf-hook, podman, runc, skopeo, and slirp4netns, buildah, conmon, container-selinux, containers-common, criu, fuse-overlayfs, gvisor-tap-vsock, oci-seccomp-bpf-hook, podman, skopeo, and slirp4netns, buildah, conmon, containernetworking-plugins, containers-common, fuse-overlayfs, gvisor-tap-vsock, oci-seccomp-bpf-hook, podman, runc, skopeo, and slirp4netns, container-tools:rhel8, git-lfs, glibc, go-toolset:rhel8, kernel, podman, qt5-qtbase, skopeo, and tomcat), and <b>SUSE</b> (agama-web-ui, amazon-cloudwatch-agent, amazon-ssm-agent, ant, bind, chromedriver, cockpit-370, diffutils, dnsmasq, ffmpeg-8, ffmpeg-9-libavcodec-devel, firefox, ghostscript, git-bug, google-osconfig-agent, haproxy, ImageMagick, java-11-openjdk, libansilove-devel, libsixel-bash-completion, libtesseract5, libxml2, python-libxml2, mariadb, mdbook, netty-tcnative, pcre2, perl-DBI, perl-ExtUtils-Typemaps-Default, perl-Plack-Middleware-ReverseProxy, pi-coding-agent, prometheus-ha_cluster_exporter, python-PyJWT, python-sqlparse, python3, python313, python313-imagecodecs, python313-markdown2, python313-mistune, python313-opentelemetry-api, python39, rpm, rustup, schismtracker-20261102, tftp, thunderbird, util-linux, and xen).
-</blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
