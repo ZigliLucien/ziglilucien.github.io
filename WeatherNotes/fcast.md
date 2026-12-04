@@ -2,21 +2,16 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>A chance of showers and thunderstorms. Cloudy. Low around 53, with temperatures rising to around 58 overnight. West southwest
-         wind around 9 mph, with gusts as high as 18 mph. Chance of precipitation is 50%.<br></div>
+         <h3>Today</h3>A chance of rain showers before 10am. Partly sunny. High near 71, with temperatures falling to around 67 in the afternoon.
+         South southwest wind 5 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 40%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Friday</h3>A slight chance of rain showers before 7am. Partly sunny. High near 71, with temperatures falling to around 67 in the afternoon.
-         Southwest wind 9 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 20%.<br></div>
+         <h3>Tonight</h3>Partly cloudy, with a low around 49. West southwest wind 0 to 7 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Friday Night</h3>Partly cloudy, with a low around 49. West southwest wind 0 to 7 mph.<br></div>
-   </p>
-   <p>
-      <div style="font-size:120%">
-         <h3>Saturday</h3>Mostly cloudy, with a high near 65. South southeast wind around 2 mph.<br></div>
+         <h3>Saturday</h3>Mostly cloudy. High near 65, with temperatures falling to around 61 in the afternoon. South southeast wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -31,7 +26,7 @@
    <p>
       <div style="font-size:120%">
          <h3>Sunday Night</h3>A slight chance of rain showers before midnight. Partly cloudy, with a low around 43. West wind around 12 mph, with gusts
-         as high as 22 mph.<br></div>
+         as high as 22 mph. Chance of precipitation is 20%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -60,5 +55,9 @@
    <p>
       <div style="font-size:120%">
          <h3>Thursday</h3>Partly sunny, with a high near 48. West southwest wind 1 to 6 mph.<br></div>
+   </p>
+   <p>
+      <div style="font-size:120%">
+         <h3>Thursday Night</h3>Partly cloudy, with a low around 30. West southwest wind around 2 mph.<br></div>
    </p>
 </div>
