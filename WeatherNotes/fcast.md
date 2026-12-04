@@ -2,8 +2,8 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Today</h3>Mostly sunny. High near 71, with temperatures falling to around 67 in the afternoon. Southwest wind around 12 mph, with gusts
-         as high as 21 mph.<br></div>
+         <h3>This Afternoon</h3>Mostly sunny. High near 71, with temperatures falling to around 67 in the afternoon. South southwest wind around 12 mph, with
+         gusts as high as 21 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -42,7 +42,7 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday Night</h3>Partly cloudy, with a low around 28. Wind around 0 mph.<br></div>
+         <h3>Tuesday Night</h3>Mostly clear, with a low around 28. Wind around 0 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -50,14 +50,14 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday Night</h3>Partly cloudy, with a low around 31. West southwest wind around 2 mph.<br></div>
+         <h3>Wednesday Night</h3>A slight chance of rain showers after midnight. Partly cloudy, with a low around 31. West southwest wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>Mostly sunny, with a high near 51. West southwest wind 2 to 8 mph.<br></div>
+         <h3>Thursday</h3>Partly sunny, with a high near 51. West southwest wind 2 to 8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday Night</h3>Partly cloudy, with a low around 31. West wind around 3 mph.<br></div>
+         <h3>Thursday Night</h3>Partly cloudy, with a low around 31. West wind around 5 mph.<br></div>
    </p>
 </div>
