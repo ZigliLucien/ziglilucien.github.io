@@ -2,8 +2,7 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Today</h3>Areas of fog before 9am. Mostly cloudy. High near 63, with temperatures falling to around 60 in the afternoon. West southwest
-         wind around 2 mph.<br></div>
+         <h3>Today</h3>Mostly cloudy. High near 63, with temperatures falling to around 60 in the afternoon. West southwest wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
