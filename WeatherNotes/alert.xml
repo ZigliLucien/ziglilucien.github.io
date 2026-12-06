@@ -1,10 +1,194 @@
 <?xml version="1.0" ?>
 <all>
-	<key name="@context" type="dict">
-		<key name="@version" type="str">1.1</key>
+	<key name="@context" type="list">
+		<item type="str">https://geojson.org/geojson-ld/geojson-context.jsonld</item>
+		<item type="dict">
+			<key name="@version" type="str">1.1</key>
+			<wx type="str">https://api.weather.gov/ontology#</wx>
+			<key name="@vocab" type="str">https://api.weather.gov/ontology#</key>
+		</item>
 	</key>
 	<type type="str">FeatureCollection</type>
-	<features type="list"/>
+	<features type="list">
+		<item type="dict">
+			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3390ff29dfa81220a6abf86d43d0b63a110af9d6.001.1</id>
+			<type type="str">Feature</type>
+			<geometry type="dict">
+				<type type="str">Polygon</type>
+				<coordinates type="list">
+					<item type="list">
+						<item type="list">
+							<item type="float">-90.62</item>
+							<item type="float">37.14</item>
+						</item>
+						<item type="list">
+							<item type="float">-90.43</item>
+							<item type="float">37.32</item>
+						</item>
+						<item type="list">
+							<item type="float">-90.15</item>
+							<item type="float">37.31</item>
+						</item>
+						<item type="list">
+							<item type="float">-90.14</item>
+							<item type="float">37.58</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.88</item>
+							<item type="float">37.83</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.71</item>
+							<item type="float">37.82</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.67</item>
+							<item type="float">37.8</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.68</item>
+							<item type="float">37.82</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.33</item>
+							<item type="float">37.81</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.5</item>
+							<item type="float">37.57</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.52</item>
+							<item type="float">37.57</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.55</item>
+							<item type="float">37.5</item>
+						</item>
+						<item type="list">
+							<item type="float">-89.86</item>
+							<item type="float">37.13</item>
+						</item>
+						<item type="list">
+							<item type="float">-90.62</item>
+							<item type="float">37.14</item>
+						</item>
+					</item>
+				</coordinates>
+			</geometry>
+			<properties type="dict">
+				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3390ff29dfa81220a6abf86d43d0b63a110af9d6.001.1</key>
+				<key name="@type" type="str">wx:Alert</key>
+				<id type="str">urn:oid:2.49.0.1.840.0.3390ff29dfa81220a6abf86d43d0b63a110af9d6.001.1</id>
+				<areaDesc type="str">Jackson; Perry; Bollinger; Cape Girardeau; Wayne</areaDesc>
+				<geocode type="dict">
+					<SAME type="list">
+						<item type="str">017077</item>
+						<item type="str">029157</item>
+						<item type="str">029017</item>
+						<item type="str">029031</item>
+						<item type="str">029223</item>
+					</SAME>
+					<UGC type="list">
+						<item type="str">ILZ084</item>
+						<item type="str">MOZ076</item>
+						<item type="str">MOZ086</item>
+						<item type="str">MOZ087</item>
+						<item type="str">MOZ100</item>
+					</UGC>
+				</geocode>
+				<affectedZones type="list">
+					<item type="str">https://api.weather.gov/zones/forecast/ILZ084</item>
+					<item type="str">https://api.weather.gov/zones/forecast/MOZ076</item>
+					<item type="str">https://api.weather.gov/zones/forecast/MOZ086</item>
+					<item type="str">https://api.weather.gov/zones/forecast/MOZ087</item>
+					<item type="str">https://api.weather.gov/zones/forecast/MOZ100</item>
+				</affectedZones>
+				<references type="list"/>
+				<sent type="str">2026-12-06T16:29:00-06:00</sent>
+				<effective type="str">2026-12-06T16:29:00-06:00</effective>
+				<onset type="str">2026-12-06T16:29:00-06:00</onset>
+				<expires type="str">2026-12-06T17:00:00-06:00</expires>
+				<ends type="null"/>
+				<status type="str">Actual</status>
+				<messageType type="str">Alert</messageType>
+				<category type="str">Met</category>
+				<severity type="str">Moderate</severity>
+				<certainty type="str">Observed</certainty>
+				<urgency type="str">Expected</urgency>
+				<event type="str">Special Weather Statement</event>
+				<sender type="str">w-nws.webmaster@noaa.gov</sender>
+				<senderName type="str">NWS Paducah KY</senderName>
+				<headline type="str">Special Weather Statement issued December 6 at 4:29PM CST by NWS Paducah KY</headline>
+				<description type="str">At 429 PM CST, Doppler radar was tracking a line of strong
+thunderstorms extending from over Perryville to near Lodi, or
+extending from over Perryville to 8 miles northeast of Greenville,
+moving east at 30 mph.
+
+HAZARD...Wind gusts up to 40 mph and nickel size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Gusty winds could knock down tree limbs and blow around
+unsecured objects. Minor damage to outdoor objects is
+possible.
+
+Locations impacted include...
+Jackson, Perryville, Murphysboro, Marble Hill, Bollinger Mill State
+Historic Site, Grand Tower, Altenburg, Patton, Millersville, Daisy,
+Alliance, Burfordville, Leopold, Grassy, Cascade, Lodi, Frohna, Oak
+Ridge, Gorham and Sedgewickville.
+
+This includes the following State Parks...
+Kinkaid Lake State Fish and Wildlife Area and Lake Murphysboro State
+Park.</description>
+				<instruction type="str">Monitor the weather situation closely and be alert for threatening
+weather conditions.</instruction>
+				<response type="str">Execute</response>
+				<note type="null"/>
+				<parameters type="dict">
+					<AWIPSidentifier type="list">
+						<item type="str">SPSPAH</item>
+					</AWIPSidentifier>
+					<WMOidentifier type="list">
+						<item type="str">WWUS83 KPAH 062229</item>
+					</WMOidentifier>
+					<NWSheadline type="list">
+						<item type="str">A LINE OF STRONG THUNDERSTORMS WILL IMPACT BOLLINGER...PERRY... SOUTHWESTERN JACKSON...WESTERN CAPE GIRARDEAU AND NORTHEASTERN WAYNE COUNTIES UNTIL 5 PM CST</item>
+					</NWSheadline>
+					<eventMotionDescription type="list">
+						<item type="str">2026-12-06T22:28:00-00:00...storm...266DEG...26KT...37.73,-89.84 37.47,-90.08 37.22,-90.38</item>
+					</eventMotionDescription>
+					<maxWindGust type="list">
+						<item type="str">40 MPH</item>
+					</maxWindGust>
+					<maxHailSize type="list">
+						<item type="str">0.88</item>
+					</maxHailSize>
+					<BLOCKCHANNEL type="list">
+						<item type="str">EAS</item>
+						<item type="str">NWEM</item>
+						<item type="str">CMAS</item>
+					</BLOCKCHANNEL>
+					<EAS-ORG type="list">
+						<item type="str">WXR</item>
+					</EAS-ORG>
+				</parameters>
+				<scope type="str">Public</scope>
+				<code type="str">IPAWSv1.0</code>
+				<language type="str">en-US</language>
+				<web type="str">http://www.weather.gov</web>
+				<eventCode type="dict">
+					<SAME type="list">
+						<item type="str">SPS</item>
+					</SAME>
+					<NationalWeatherService type="list">
+						<item type="str">SPS</item>
+					</NationalWeatherService>
+				</eventCode>
+			</properties>
+		</item>
+	</features>
 	<title type="str">Current watches, warnings, and advisories for Jackson (ILZ084) IL</title>
-	<updated type="str">2026-12-06T21:35:33+00:00</updated>
+	<updated type="str">2026-12-06T22:35:36+00:00</updated>
 </all>
