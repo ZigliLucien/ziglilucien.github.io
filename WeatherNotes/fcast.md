@@ -2,23 +2,19 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>This Afternoon</h3>Cloudy. High near 61, with temperatures falling to around 57 in the afternoon. South southwest wind around 2 mph.<br></div>
+         <h3>Tonight</h3>Showers and thunderstorms likely between 8pm and midnight, then showers and thunderstorms. Cloudy. Low around 54, with temperatures
+         rising to around 61 overnight. East southeast wind 1 to 13 mph, with gusts as high as 21 mph. Chance of precipitation is 100%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>A chance of rain showers before 9pm, then showers and thunderstorms. Cloudy. Low around 54, with temperatures rising to around
-         61 overnight. East southeast wind 1 to 13 mph, with gusts as high as 21 mph. Chance of precipitation is 100%.<br></div>
+         <h3>Sunday</h3>Showers and thunderstorms before 9am, then a chance of showers and thunderstorms between 9am and 4pm, then a chance of showers
+         and thunderstorms. Partly sunny. High near 72, with temperatures falling to around 67 in the afternoon. South southwest wind
+         around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>Showers and thunderstorms before noon, then a slight chance of showers and thunderstorms between 3pm and 4pm, then a chance
-         of showers and thunderstorms. Partly sunny. High near 72, with temperatures falling to around 67 in the afternoon. South southwest
-         wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%.<br></div>
-   </p>
-   <p>
-      <div style="font-size:120%">
-         <h3>Sunday Night</h3>A chance of rain showers before 9pm. Mostly cloudy, with a low around 36. West northwest wind 10 to 17 mph, with gusts as
-         high as 33 mph. Chance of precipitation is 50%.<br></div>
+         <h3>Sunday Night</h3>A chance of rain showers before 9pm. Mostly cloudy. Low around 36, with temperatures rising to around 39 overnight. West northwest
+         wind 10 to 17 mph, with gusts as high as 33 mph. Chance of precipitation is 50%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -59,5 +55,9 @@
    <p>
       <div style="font-size:120%">
          <h3>Friday Night</h3>Clear, with a low around 35. South wind 9 to 14 mph, with gusts as high as 21 mph.<br></div>
+   </p>
+   <p>
+      <div style="font-size:120%">
+         <h3>Saturday</h3>Sunny, with a high near 54. South southwest wind 9 to 16 mph, with gusts as high as 24 mph.<br></div>
    </p>
 </div>
