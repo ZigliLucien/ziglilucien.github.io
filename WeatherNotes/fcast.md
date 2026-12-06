@@ -2,23 +2,19 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Showers and thunderstorms. Cloudy. Low around 52, with temperatures rising to around 60 overnight. Southeast wind around 9
-         mph, with gusts as high as 22 mph. Chance of precipitation is 90%.<br></div>
-   </p>
-   <p>
-      <div style="font-size:120%">
-         <h3>Sunday</h3>Showers and thunderstorms before 11am, then a chance of showers and thunderstorms. Partly sunny. High near 72, with temperatures
+         <h3>Today</h3>Showers and thunderstorms before 11am, then a chance of showers and thunderstorms. Partly sunny. High near 72, with temperatures
          falling to around 60 in the afternoon. South southwest wind 12 to 16 mph, with gusts as high as 25 mph. Chance of precipitation
          is 100%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday Night</h3>A chance of rain showers before 8pm. Mostly cloudy. Low around 33, with temperatures rising to around 36 overnight. Northwest
+         <h3>Tonight</h3>A chance of rain showers before 8pm. Mostly cloudy. Low around 33, with temperatures rising to around 36 overnight. Northwest
          wind around 15 mph, with gusts as high as 26 mph. Chance of precipitation is 40%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Monday</h3>Mostly sunny, with a high near 47. North northwest wind 3 to 12 mph, with gusts as high as 18 mph.<br></div>
+         <h3>Monday</h3>Mostly sunny. High near 47, with temperatures falling to around 42 in the afternoon. North northwest wind 3 to 12 mph, with
+         gusts as high as 18 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -59,5 +55,9 @@
    <p>
       <div style="font-size:120%">
          <h3>Saturday</h3>Sunny, with a high near 56. South southwest wind 7 to 14 mph, with gusts as high as 22 mph.<br></div>
+   </p>
+   <p>
+      <div style="font-size:120%">
+         <h3>Saturday Night</h3>A chance of rain showers. Mostly cloudy, with a low around 33. West wind around 5 mph.<br></div>
    </p>
 </div>
