@@ -41,9 +41,9 @@
 	<properties type="dict">
 		<units type="str">us</units>
 		<forecastGenerator type="str">BaselineForecastGenerator</forecastGenerator>
-		<generatedAt type="str">2026-12-08T22:36:02+00:00</generatedAt>
-		<updateTime type="str">2026-12-08T21:46:22+00:00</updateTime>
-		<validTimes type="str">2026-12-08T15:00:00+00:00/P7DT10H</validTimes>
+		<generatedAt type="str">2026-12-08T23:36:03+00:00</generatedAt>
+		<updateTime type="str">2026-12-08T23:16:03+00:00</updateTime>
+		<validTimes type="str">2026-12-08T17:00:00+00:00/P7DT8H</validTimes>
 		<elevation type="dict">
 			<unitCode type="str">wmoUnit:m</unitCode>
 			<value type="float">152.0952</value>
@@ -52,7 +52,7 @@
 			<item type="dict">
 				<number type="int">1</number>
 				<name type="str">This Afternoon</name>
-				<startTime type="str">2026-12-08T16:00:00-06:00</startTime>
+				<startTime type="str">2026-12-08T17:00:00-06:00</startTime>
 				<endTime type="str">2026-12-08T18:00:00-06:00</endTime>
 				<isDaytime type="bool">True</isDaytime>
 				<temperature type="int">53</temperature>
@@ -62,11 +62,11 @@
 					<unitCode type="str">wmoUnit:percent</unitCode>
 					<value type="int">0</value>
 				</probabilityOfPrecipitation>
-				<windSpeed type="str">1 mph</windSpeed>
-				<windDirection type="str">SSE</windDirection>
-				<icon type="str">https://api.weather.gov/icons/land/day/sct?size=medium</icon>
-				<shortForecast type="str">Mostly Sunny</shortForecast>
-				<detailedForecast type="str">Mostly sunny. High near 53, with temperatures falling to around 45 in the afternoon. South southeast wind around 1 mph.</detailedForecast>
+				<windSpeed type="str">0 mph</windSpeed>
+				<windDirection type="str"/>
+				<icon type="str">https://api.weather.gov/icons/land/day/few?size=medium</icon>
+				<shortForecast type="str">Sunny</shortForecast>
+				<detailedForecast type="str">Sunny. High near 53, with temperatures falling to around 45 in the afternoon. Wind around 0 mph.</detailedForecast>
 			</item>
 			<item type="dict">
 				<number type="int">2</number>
@@ -83,9 +83,9 @@
 				</probabilityOfPrecipitation>
 				<windSpeed type="str">1 mph</windSpeed>
 				<windDirection type="str">W</windDirection>
-				<icon type="str">https://api.weather.gov/icons/land/night/few?size=medium</icon>
-				<shortForecast type="str">Mostly Clear</shortForecast>
-				<detailedForecast type="str">Mostly clear. Low around 27, with temperatures rising to around 30 overnight. West wind around 1 mph.</detailedForecast>
+				<icon type="str">https://api.weather.gov/icons/land/night/sct?size=medium</icon>
+				<shortForecast type="str">Partly Cloudy</shortForecast>
+				<detailedForecast type="str">Partly cloudy. Low around 27, with temperatures rising to around 30 overnight. West wind around 1 mph.</detailedForecast>
 			</item>
 			<item type="dict">
 				<number type="int">3</number>
@@ -102,9 +102,9 @@
 				</probabilityOfPrecipitation>
 				<windSpeed type="str">0 to 6 mph</windSpeed>
 				<windDirection type="str">SW</windDirection>
-				<icon type="str">https://api.weather.gov/icons/land/day/few?size=medium</icon>
-				<shortForecast type="str">Sunny</shortForecast>
-				<detailedForecast type="str">Sunny. High near 53, with temperatures falling to around 48 in the afternoon. Southwest wind 0 to 6 mph.</detailedForecast>
+				<icon type="str">https://api.weather.gov/icons/land/day/sct?size=medium</icon>
+				<shortForecast type="str">Mostly Sunny</shortForecast>
+				<detailedForecast type="str">Mostly sunny. High near 53, with temperatures falling to around 48 in the afternoon. Southwest wind 0 to 6 mph.</detailedForecast>
 			</item>
 			<item type="dict">
 				<number type="int">4</number>
