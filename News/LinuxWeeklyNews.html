@@ -38,6 +38,7 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1112323/" title="See Description">Firefox 162.0 released</a></li>
 <li><a href="#https://lwn.net/Articles/1108845/" title="See Description">[$] Debian APT may obsolete some repository configurations in 2027</a></li>
 <li><a href="#https://lwn.net/Articles/1112290/" title="See Description">Bluefin "Dakotaraptor" beta release</a></li>
 <li><a href="#https://lwn.net/Articles/1112286/" title="See Description">Security updates for Tuesday</a></li>
@@ -52,10 +53,20 @@
 <li><a href="#https://lwn.net/Articles/1111407/" title="See Description">Security updates for Thursday</a></li>
 <li><a href="#https://lwn.net/Articles/1108400/" title="See Description">[$] LWN.net Weekly Edition for December 3, 2026</a></li>
 <li><a href="#https://lwn.net/Articles/1111126/" title="See Description">Mastodon 5.0 released</a></li>
-<li><a href="#https://lwn.net/Articles/1110591/" title="See Description">[$] Hardening system-call dispatch</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1112323/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 08 Dec 2026 19:13:12 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112323/" title="https://lwn.net/Articles/1112323/">Firefox 162.0 released</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>
+<a href="https://www.firefox.com/en-US/firefox/162.0/releasenotes/">Version 162.0</a> of the Firefox web browser has been released, along with
+<a href="https://www.firefox.com/firefox/153.9.0/releasenotes/">corresponding</a> ESR
+<a href="https://www.firefox.com/firefox/115.47.0/releasenotes/">versions</a>. Interesting changes include the ability to support streaming uploads, declarative push notifications, and the <tt>--start-maximized</tt> command-line flag, which does what it sounds like it does. Copying the current tab's URL via keyboard shortcut will now automatically strip tracking parameters, as well.
+</p></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1108845/"></a></td></tr>
 <tr><td><div class="date"><tt>Tue, 08 Dec 2026 15:00:11 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -267,25 +278,6 @@ a single page, a performance fix that reduces the number of notifications sent
 to other servers when accounts are deleted, and more.</p>
 
 <p></p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1110591/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 02 Dec 2026 15:45:19 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110591/" title="https://lwn.net/Articles/1110591/">[$] Hardening system-call dispatch</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Much of the work the kernel does is in response to system calls, each of
-which is identified by a unique number.  When the kernel receives a
-system-call request, it must map that number to a specific function to call
-within the kernel.  This dispatch operation, clearly, must be carefully
-done; if dispatch goes off the rails, the integrity and security of the
-system will be lost in the ensuing wreckage.  So it is not surprising that
-attackers often focus on system-call dispatch as a way to compromise a
-system.  Much work has been done to harden this part of the kernel over the
-years; <a href="https://lwn.net/ml/all/20261102112549.714541309@infradead.org">this
-early-November patch series</a> from Peter Zijlstra is a set of small
-changes that aims to increase the security of this crucial kernel
-operation.
-</blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
