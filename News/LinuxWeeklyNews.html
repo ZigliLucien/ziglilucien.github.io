@@ -38,6 +38,9 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1108845/" title="See Description">[$] Debian APT may obsolete some repository configurations in 2027</a></li>
+<li><a href="#https://lwn.net/Articles/1112290/" title="See Description">Bluefin "Dakotaraptor" beta release</a></li>
+<li><a href="#https://lwn.net/Articles/1112286/" title="See Description">Security updates for Tuesday</a></li>
 <li><a href="#https://lwn.net/Articles/1107815/" title="See Description">[$] A native API for Linux configuration: varlink + systemd</a></li>
 <li><a href="#https://lwn.net/Articles/1112004/" title="See Description">Security updates for Monday</a></li>
 <li><a href="#https://lwn.net/Articles/1111669/" title="See Description">Kernel prepatch 7.4-rc6</a></li>
@@ -50,12 +53,59 @@
 <li><a href="#https://lwn.net/Articles/1108400/" title="See Description">[$] LWN.net Weekly Edition for December 3, 2026</a></li>
 <li><a href="#https://lwn.net/Articles/1111126/" title="See Description">Mastodon 5.0 released</a></li>
 <li><a href="#https://lwn.net/Articles/1110591/" title="See Description">[$] Hardening system-call dispatch</a></li>
-<li><a href="#https://lwn.net/Articles/1111100/" title="See Description">Security updates for Wednesday</a></li>
-<li><a href="#https://lwn.net/Articles/1110270/" title="See Description">[$] Asymmetric cryptography is feeling the squeeze</a></li>
-<li><a href="#https://lwn.net/Articles/1110805/" title="See Description">Security updates for Tuesday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1108845/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 08 Dec 2026 15:00:11 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1108845/" title="https://lwn.net/Articles/1108845/">[$] Debian APT may obsolete some repository configurations in 2027</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>A <a
+href="https://security-tracker.debian.org/tracker/CVE-2026-109518">critical
+security flaw</a> (CVE-2026-109518) was recently discovered in Debian's <a
+href="https://salsa.debian.org/apt-team/apt#apt">Advanced Package Tool</a>
+(APT) that could have allowed the installation of an attacker-controlled
+package, resulting in remote-code execution. While that was <a
+href="https://lwn.net/Articles/1105225/">quickly patched</a>, the
+vulnerability has prompted APT maintainer, Julian Andres Klode, to
+start removing some of APT's support for "<q>legacy repository
+formats</q>". He has <a
+href="https://lwn.net/ml/all/av7_w0YhAlMjzbjL%40jak-t14-g3/">sent a
+notice</a> to Debian's announcement list for developers stating that,
+beginning in&#160;2027, support for some legacy formats may be removed from stable
+versions of Debian. As a result, Debian users&mdash;and owners of Debian package
+repositories&mdash;may need to make some changes to ensure that updates go
+smoothly.</p>
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1112290/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 08 Dec 2026 14:59:35 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112290/" title="https://lwn.net/Articles/1112290/">Bluefin "Dakotaraptor" beta release</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>LWN <a href="https://lwn.net/Articles/954059/">looked at the Bluefin distribution</a>
+three years ago; since then, the project has decided to drop the Fedora
+base and build its distribution from scratch.  The result has now been <a
+href="https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/">released
+in beta form</a>:
+<p>
+<blockquote class="bq">
+	We believe we can deliver a high-quality desktop using standard
+	Apache and CNCF projects without the need for intermediary legacy
+	distribution tooling. Bluefin should be able to stand on its own
+	feet and push the edge of modern desktop Linux. In order to do this
+	we must use the best tools.
+</blockquote></blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1112286/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 08 Dec 2026 14:28:19 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112286/" title="https://lwn.net/Articles/1112286/">Security updates for Tuesday</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (firefox, glib2, haproxy, ipa, iscsi-initiator-utils, mariadb:10.11, mariadb:11.8, nodejs:22, qt5-qtbase, spice, thunderbird, tigervnc, and zstd), <b>Debian</b> (aegisub, corosync-qdevice, libcgi-pm-perl, strongswan, and wpa), <b>Fedora</b> (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, kdelibs, kdelibs3, kernel, libcupsfilters, libppd, libreoffice, libtalloc, libtevent, lprint, netatalk, pappl, pappl-retrofit, paps, perl-CGI-PSGI, perl-Data-Dump, perl-Net-CUPS, pgadmin4, plasma-print-manager, printer-driver-brlaser, ptouch-driver, python-cups, python-jupytext, qpdfview, qt5-qtbase, qt6-qtbase, remmina, rust-openpgp-cert-d, samba, scribus, splix, system-config-printer, tigervnc, wine, x2goclient, and xpdf), <b>Mageia</b> (ark, samba, screen, and xdg-desktop-portal), <b>Slackware</b> (wpa_supplicant), and <b>Ubuntu</b> (7zip, apache-log4j1.2, batik, binutils, bluez, bouncycastle, cinder, cpp-httplib, cracklib2, dbus, designate, dnspython, dompurify.js, eog, epiphany-browser, erlang, evolution-data-server, exim4, expat, faad2, fastnetmon, firejail, flex, fort-validator, freeradius, fuse, gdisk, gdm3, git-lfs, gnuplot5, golang-go.crypto, gosa, gsoap, harfbuzz, horizon, http-parser, imagemagick, jetty8, kdenlive, krb5, krita, leptonlib, libapache2-mod-perl2, libarchive, libbson-xs-perl, libcpanel-json-xs-perl, libdbi-perl, libextractor, libgsf, libmtp, libphp-adodb, libplist, libpodofo, libraw, libsdl2, libsdl2-image, libu2f-host, libvncserver, lrzsz, mysql-8.0, mysql-8.4, mysql-9.7, nagios3, ncurses, net-tools, neutron, nfs-utils, node-dompurify, nss, okular, openjpeg2, opensc, pam-mysql, pandoc, parted, pcre2, php-horde, php-horde-core, php-horde-text-filter, php-mongodb, php-phpseclib3, php-twig, phpbb3, phpseclib, poetry, poppler, postfixadmin, postgresql-14, postgresql-16, postgresql-18, python-ansi2html, python-authlib, python-pymysql, python3.10, qtbase-opensource-src, qt6-base, qt6-5compat, rdflib, resiprocate, ruby-graphql, ruby-mini-magick, scrollz, shadow, shibboleth-sp2, slurm-llnl, smarty3, sogo, spice-vdagent, sslh, swift, sympa, systemd, transfig, transmission, trapperkeeper-authorization-clojure, tryton-server, upx-ucl, usbmuxd, varnish, viewvc, waitress, wolfssl, wpa, zfs-linux, and zlib).
+</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1107815/"></a></td></tr>
 <tr><td><div class="date"><tt>Mon, 07 Dec 2026 17:36:05 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -235,61 +285,6 @@ years; <a href="https://lwn.net/ml/all/20261102112549.714541309@infradead.org">t
 early-November patch series</a> from Peter Zijlstra is a set of small
 changes that aims to increase the security of this crucial kernel
 operation.
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1111100/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 02 Dec 2026 14:05:07 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1111100/" title="https://lwn.net/Articles/1111100/">Security updates for Wednesday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and xorg-x11-server-Xwayland), <b>Debian</b> (libheif and okular), <b>Fedora</b> (chromium, copyparty, coturn, flatpak, fluidsynth, fontconfig, java-25-openjdk, krb5, libfontenc, libgsf, libXfont2, mariadb-connector-c, mediawiki, mod_auth_openidc, nodejs-pnpm12, p11-kit, perl-Cpanel-JSON-XS, perl-Net-DNS, python-pillow, rust-crypto-primes, rust-pkcs1, rust-pkcs1_0.7, rust-rsa, rust-rsa0.9, tcpreplay, and thunderbird), <b>Red Hat</b> (golang-github-openprinting-ipp-usb, grafana, and oci-seccomp-bpf-hook), <b>SUSE</b> (alloy, ansible-14, ansible-core, libQt6Core5Compat6, open-vm-tools, poppler, python, python-grpcio, rsync, scribus, tpm2.0-tools, and xrdp), and <b>Ubuntu</b> (admesh, axis, bacula, boost1.83, burp, ca-certificates, cfitsio, chicken, commons-io, commons-vfs, condor, dropbear, duktape, expat, fort-validator, freeplane, g810-led, gajim, geographiclib, git, golang-github-gorilla-csrf, gst-plugins-good1.0, gunicorn, hdf5, hsqldb, imagemagick, ioquake3, jq, junit4, kildclient, knot, libapreq2, libetpan, libgit2, libjettison-java, libofx, libpam-tacplus, libpdfbox-java, libsmpp34, libspreadsheet-xlsx-perl, libtext-csv-xs-perl, libtorrent-rasterbar, lightdm-gtk-greeter, log4cxx, mactelnet, miniupnpd, mosquitto, network-manager-l2tp, node-bl, node-cached-path-relative, node-ini, node-send, novnc, openexr, partclone, pgagent, pgpdump, pgpool2, php-horde-mime-viewer, php-nesbot-carbon, phpunit, poco, python-bottle, python-scciclient, qbittorrent, rtpengine, ruby-excon, ruby-gon, ruby-haml, ruby-json-jwt, ruby-kaminari, ruby-nokogiri, ruby-rack-cors, ruby-tzinfo, ruby-zip, sleuthkit, sphinxsearch, sqlite3, tnef, tryton-proteus, usbguard, xmedcon, xmltooling, xtrlock, and zvbi).
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1110270/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 01 Dec 2026 14:03:14 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110270/" title="https://lwn.net/Articles/1110270/">[$] Asymmetric cryptography is feeling the squeeze</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>
-Asymmetric cryptography depends on having problems that are easy to solve if some
-private information is known, and hard to solve otherwise. What exactly "easy" and
-"hard" mean in this context may need some rethinking, however, following recent
-mathematical discoveries.
-Integer factorization (which
-<a href="https://en.wikipedia.org/wiki/RSA_cryptosystem">
-RSA</a> encryption relies on)
-<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000015&version=1">
-has been discovered to be easier</a> than previously thought.
-Researchers from
-the Max Planck Institute for Security and Privacy and Ruhr University Bochum
-may have also figured out how to
-<a href="https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/refs/heads/main/subexponential-ecdl.pdf">
-solve the discrete-logarithm problem</a> (which
-<a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">
-elliptic-curve cryptography</a> relies on)
-in sub-exponential time on a classical computer.
-Researchers from
-<a href="https://www.zju.edu.cn/english/">
-Zhejiang University</a> then refined that algorithm to
-<a href="https://eprint.iacr.org/2026/3020.pdf">operate deterministically</a>.
-Finally, a
-<a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">
-separate advance</a> may
-<a href="https://cirg.org/statements/1/">
-expose theoretical flaws</a> in the most common <a href="https://lwn.net/Articles/973231/">post-quantum
-lattice-based encryption</a>.
-None of these discoveries pose
-practical risks to existing cryptosystems, but they do show that simply
-increasing key sizes will not be enough to keep cryptography safe in the long term.
-</p>
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1110805/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 01 Dec 2026 13:29:04 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110805/" title="https://lwn.net/Articles/1110805/">Security updates for Tuesday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), <b>Debian</b> (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), <b>Fedora</b> (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), <b>Mageia</b> (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), <b>Oracle</b> (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), <b>Red Hat</b> (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), <b>SUSE</b> (bson-devel, bubblewrap, flatpak, eog, java-11-openj9, java-17-openj9, java-21-openj9, java-25-openj9, krb5, krb5-mini, libevent, libinih-devel-63, libQt6HttpServer6, libtirpc, libyang, podman, proftpd, python3-libmount, util-linux, util-linux-systemd, python313-autobahn, python313-tornado6, spice, unbound, util-linux, and xwayland), and <b>Ubuntu</b> (activemq, aom, apache-log4j2, awstats, ca-certificates, caddy, courier-authlib, cyrus-sasl2, e2guardian, eglibc, glibc, exim4, firebird3.0, fluidsynth, gdal, gdcm, golang-glog, grpc, gsasl, hyperkitty, icu, inkscape, isync, jackson-core, leptonlib, libcommons-fileupload-java, libdbi-perl, libevent, libgetdata, libowasp-esapi-java, libspring-java, libssh2, libyaml-syck-perl, lightdm, mat2, mbedtls, mutt, mydumper, nagios4, nasm, nbconvert, network-manager-iodine, node-loader-utils, node-shell-quote, ntfs-3g, octavia, openrazer, pam, php-horde-turba, phppgadmin, powerline-gitstatus, puredata, python-flask-httpauth, python-pip, python3.12, qt6-base, qt6-5compat, qtbase-opensource-src, qtsvg-opensource-src, request-tracker4, ros-actionlib, rsync, rsyslog, ruby-git, ruby-json, ruby-oauth2, ruby-saml, slang2, tcpflow, tesseract, vlc, xmlbeans, zaqar, zip, and znc).
 </blockquote></blockquote></div></td></tr>
 </table>
 </body>
