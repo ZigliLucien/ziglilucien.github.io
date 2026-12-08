@@ -41,9 +41,9 @@
 	<properties type="dict">
 		<units type="str">us</units>
 		<forecastGenerator type="str">BaselineForecastGenerator</forecastGenerator>
-		<generatedAt type="str">2026-12-08T03:36:03+00:00</generatedAt>
-		<updateTime type="str">2026-12-08T02:46:23+00:00</updateTime>
-		<validTimes type="str">2026-12-07T20:00:00+00:00/P7DT5H</validTimes>
+		<generatedAt type="str">2026-12-08T05:36:02+00:00</generatedAt>
+		<updateTime type="str">2026-12-08T05:11:13+00:00</updateTime>
+		<validTimes type="str">2026-12-07T23:00:00+00:00/P7DT2H</validTimes>
 		<elevation type="dict">
 			<unitCode type="str">wmoUnit:m</unitCode>
 			<value type="float">152.0952</value>
@@ -52,7 +52,7 @@
 			<item type="dict">
 				<number type="int">1</number>
 				<name type="str">Tonight</name>
-				<startTime type="str">2026-12-07T21:00:00-06:00</startTime>
+				<startTime type="str">2026-12-07T23:00:00-06:00</startTime>
 				<endTime type="str">2026-12-08T06:00:00-06:00</endTime>
 				<isDaytime type="bool">False</isDaytime>
 				<temperature type="int">25</temperature>
@@ -81,11 +81,11 @@
 					<unitCode type="str">wmoUnit:percent</unitCode>
 					<value type="int">0</value>
 				</probabilityOfPrecipitation>
-				<windSpeed type="str">2 mph</windSpeed>
-				<windDirection type="str">WNW</windDirection>
-				<icon type="str">https://api.weather.gov/icons/land/day/fog/few?size=medium</icon>
-				<shortForecast type="str">Patchy Fog then Sunny</shortForecast>
-				<detailedForecast type="str">Patchy fog before 9am. Sunny. High near 53, with temperatures falling to around 47 in the afternoon. West northwest wind around 2 mph.</detailedForecast>
+				<windSpeed type="str">0 to 3 mph</windSpeed>
+				<windDirection type="str">WSW</windDirection>
+				<icon type="str">https://api.weather.gov/icons/land/day/fog/sct?size=medium</icon>
+				<shortForecast type="str">Patchy Fog then Mostly Sunny</shortForecast>
+				<detailedForecast type="str">Patchy fog before 9am. Mostly sunny. High near 53, with temperatures falling to around 47 in the afternoon. West southwest wind 0 to 3 mph.</detailedForecast>
 			</item>
 			<item type="dict">
 				<number type="int">3</number>
@@ -100,11 +100,11 @@
 					<unitCode type="str">wmoUnit:percent</unitCode>
 					<value type="int">0</value>
 				</probabilityOfPrecipitation>
-				<windSpeed type="str">0 mph</windSpeed>
-				<windDirection type="str"/>
+				<windSpeed type="str">1 mph</windSpeed>
+				<windDirection type="str">SW</windDirection>
 				<icon type="str">https://api.weather.gov/icons/land/night/few?size=medium</icon>
 				<shortForecast type="str">Mostly Clear</shortForecast>
-				<detailedForecast type="str">Mostly clear. Low around 27, with temperatures rising to around 30 overnight. Wind around 0 mph.</detailedForecast>
+				<detailedForecast type="str">Mostly clear. Low around 27, with temperatures rising to around 30 overnight. Southwest wind around 1 mph.</detailedForecast>
 			</item>
 			<item type="dict">
 				<number type="int">4</number>
@@ -120,10 +120,10 @@
 					<value type="int">1</value>
 				</probabilityOfPrecipitation>
 				<windSpeed type="str">0 to 3 mph</windSpeed>
-				<windDirection type="str">WSW</windDirection>
-				<icon type="str">https://api.weather.gov/icons/land/day/bkn?size=medium</icon>
-				<shortForecast type="str">Partly Sunny</shortForecast>
-				<detailedForecast type="str">Partly sunny, with a high near 52. West southwest wind 0 to 3 mph.</detailedForecast>
+				<windDirection type="str">SW</windDirection>
+				<icon type="str">https://api.weather.gov/icons/land/day/sct?size=medium</icon>
+				<shortForecast type="str">Mostly Sunny</shortForecast>
+				<detailedForecast type="str">Mostly sunny, with a high near 52. Southwest wind 0 to 3 mph.</detailedForecast>
 			</item>
 			<item type="dict">
 				<number type="int">5</number>
