@@ -2,8 +2,8 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>This Afternoon</h3>A chance of freezing rain before 3pm. Mostly cloudy, with a high near 45. Northwest wind 9 to 14 mph, with gusts as high as
-         25 mph. Chance of precipitation is 30%. Little or no ice accumulation expected.<br></div>
+         <h3>This Afternoon</h3>Mostly cloudy, with a high near 45. Northwest wind around 14 mph, with gusts as high as 25 mph. Little or no ice accumulation
+         expected.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
