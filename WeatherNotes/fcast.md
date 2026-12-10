@@ -6,13 +6,13 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>A chance of rain showers between 9am and 4pm. Mostly cloudy. High near 46, with temperatures falling to around 44 in the afternoon.
-         West wind 5 to 16 mph, with gusts as high as 26 mph. Chance of precipitation is 50%.<br></div>
+         <h3>Thursday</h3>Rain showers likely between 9am and 4pm. Partly sunny. High near 46, with temperatures falling to around 44 in the afternoon.
+         West wind 5 to 17 mph, with gusts as high as 26 mph. Chance of precipitation is 60%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday Night</h3>Partly cloudy. Low around 26, with temperatures rising to around 28 overnight. West northwest wind 1 to 10 mph, with gusts
-         as high as 18 mph.<br></div>
+         <h3>Thursday Night</h3>Mostly clear. Low around 26, with temperatures rising to around 28 overnight. West northwest wind 1 to 12 mph, with gusts
+         as high as 20 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
