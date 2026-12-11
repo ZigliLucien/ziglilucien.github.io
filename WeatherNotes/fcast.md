@@ -35,7 +35,7 @@
    <p>
       <div style="font-size:120%">
          <h3>Monday</h3>Rain and snow showers likely. Mostly cloudy, with a high near 40. North northwest wind around 13 mph, with gusts as high as
-         22 mph. Little or no snow accumulation expected.<br></div>
+         22 mph. New snow accumulation of less than half an inch possible.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
