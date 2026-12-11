@@ -38,6 +38,8 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1113190/" title="See Description">Fedora Elections open until January 7</a></li>
+<li><a href="#https://lwn.net/Articles/1112689/" title="See Description">[$] Better response time on heterogeneous systems</a></li>
 <li><a href="#https://lwn.net/Articles/1113166/" title="See Description">A critical Home Assistant bug</a></li>
 <li><a href="#https://lwn.net/Articles/1112900/" title="See Description">OpenWRT changes its security policy</a></li>
 <li><a href="#https://lwn.net/Articles/1113163/" title="See Description">Security updates for Friday</a></li>
@@ -51,11 +53,41 @@
 <li><a href="#https://lwn.net/Articles/1112290/" title="See Description">Bluefin "Dakotaraptor" beta release</a></li>
 <li><a href="#https://lwn.net/Articles/1112286/" title="See Description">Security updates for Tuesday</a></li>
 <li><a href="#https://lwn.net/Articles/1107815/" title="See Description">[$] A native API for Linux configuration: varlink + systemd</a></li>
-<li><a href="#https://lwn.net/Articles/1112004/" title="See Description">Security updates for Monday</a></li>
-<li><a href="#https://lwn.net/Articles/1111669/" title="See Description">Kernel prepatch 7.4-rc6</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1113190/"></a></td></tr>
+<tr><td><div class="date"><tt>Fri, 11 Dec 2026 17:21:45 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1113190/" title="https://lwn.net/Articles/1113190/">Fedora Elections open until January 7</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>
+The Fedora steering council (FESCo) elections for Fedora 45 are
+<a href="https://communityblog.fedoraproject.org/f45-fesco-election-interviews-and-voting-is-live/">officially open</a>. That announcement links to interviews with all nine candidates; they are competing for four open seats. People who have contributed to the Fedora project have until January 7 to 
+<a href="https://elections.fedoraproject.org/about/f45%20fesco%20election">
+cast their votes</a>.
+</p></blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1112689/"></a></td></tr>
+<tr><td><div class="date"><tt>Fri, 11 Dec 2026 15:04:35 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112689/" title="https://lwn.net/Articles/1112689/">[$] Better response time on heterogeneous systems</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>The Linux CPU scheduler is the result of the work of developers over
+decades, always trying to ensure that the right processes receive the CPU
+time they need without delay.  The <a href="https://lwn.net/Articles/224865/">rotating
+staircase deadline scheduler</a> attempt by Con Kolivas, the <a
+href="https://lwn.net/Articles/230574/">completely fair scheduler</a>, the <a
+href="https://lwn.net/Articles/925371/">EEVDF scheduler</a>, and the <a
+href="https://lwn.net/Articles/922405/">extensible scheduler class</a> all have focus on
+picking the correct task to run.  But <i>how</i> a task runs is also
+important for responsiveness, especially on today's complex CPUs.  <a
+href="https://lwn.net/ml/all/20261126051429.14091-1-qyousef@layalina.io">This series from
+Qais Yousef</a> is aimed at ensuring that latency-sensitive tasks not only
+run quickly, but that they run on the correct CPU, operating at at the
+right frequency as well.
+</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1113166/"></a></td></tr>
 <tr><td><div class="date"><tt>Fri, 11 Dec 2026 14:45:49 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -259,38 +291,6 @@ is effectively being replaced in systemd; existing D-Bus functionality is
 being maintained, but new features are likely to be varlink-only.  Overall,
 he believes that more projects should be considering a move to varlink.
 </blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1112004/"></a></td></tr>
-<tr><td><div class="date"><tt>Mon, 07 Dec 2026 14:27:24 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112004/" title="https://lwn.net/Articles/1112004/">Security updates for Monday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (389-ds-base, dnsmasq, fence-agents, firefox, freeradius, glib2, ipa, kernel, mariadb:10.11, mstflint, perl-HTTP-Date, postgresql-odbc, postgresql18, postgresql:16, python3, and thunderbird), <b>Debian</b> (chromium, corosync-qdevice, ffmpeg, freerdp2, kernel, libde265, libheif, opensc, openvpn, prosody, rtpengine, and shibboleth-sp), <b>Fedora</b> (c-icap, curl, delve, dnsmasq, erlang, gimp, gopass, gopass-hibp, gopass-jsonapi, kernel, libdxfrw, librecad, mariadb12.3, mercurial, mingw-gcc, mingw-python-pip, mingw-zstd, mod_perl, mongo-c-driver, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, ngircd, openvpn, php-pecl-mongodb2, pipx, python-discovery, python-pytest-env, python-python-sbom, rust-actix-http, rust-aws-lc-rs, rust-aws-lc-sys, rust-hyper-rustls, rust-rcgen, rust-reqwest, rust-rustls, rust-rustls-native-certs, rust-rustls-webpki, rust-tokio-rustls, rust-x509-parser, and tnef), <b>Mageia</b> (afflib, dnsmasq, dolphin, drakx-installer-images, kernel, kmod-nvidia-current-wopengpu, kmod-xtables-addons, gnutls, libreoffice, nginx, okular, open-iscsi, packages, python-cryptography, python-django, python-nltk, python-sqlparse, and speex), <b>Oracle</b> (389-ds-base, 389-ds:1.4, awscli2, buildah, clevis, dnsmasq, fence-agents, freeradius, gcc, gimp, gimp:2.8, haproxy, ImageMagick, ipa, kernel, nodejs:22, nodejs:24, nodejs:26, perl-HTTP-Date, perl-Net-DNS, php, postgresql-odbc, postgresql18, postgresql:12, postgresql:15, python-markdown, python3, python3.12, rsyslog, tigervnc, and tomcat), <b>Slackware</b> (kernel), <b>SUSE</b> (alloy, alsa, amazon-ecs-init, amazon-ssm-agent, ansible-lint, apache-commons-codec, apache2-mod_perl, binutils, busybox, chromium, chromium, gn, crubit, cockpit, containerd, cpp16, curl, efivar, emacs, fuse-overlayfs, gcc16, gdb, ghostscript, git, git-annex, google-extension-manager, google-guest-agent, google-guest-agent, google-osconfig-agent, govulncheck-vulndb, gpsd, grafana, grub2, hauler, headroom, jsch, kernel, laszip-devel, libass, libfontenc, libmediainfo, libmodplug, libmupdf28_6, libnfs, libpng16, librsvg, libslirp, libsndfile-devel, libsolv, libzypp, zypper, libstrophe, libxml2, libxtst, mtools, neomutt, nfs-utils, nodejs24, nvidia-open-driver-g06-signed, openai-codex, openvpn, parted, patch, pcre2, perl-dbi, perl-io-socket-ssl, perl-Mail-Sendmail, perl-Math-Clipper, perl-net-dns, perl-net-server, perl-text-csv_xs, poppler, postfix, postgresql, postgresql18, postgresql14, postgresql15, postgresql16, postgresql17, psqlODBC, python-certifi, python-dnspython, python-gitpython, python-mocket, python-oauthlib, python-pillow, python-pyasn1, python-setuptools, python-twisted, python-uv, python3, python313, python313-configobj, python313-graphql-core, python313-mcp, python313-mistune, python313-pyasn1, python316, rust-keylime, salt, skopeo, spice, sqlite3, sssd, syft, tomcat, tomcat10, tomcat11, unbound, velociraptor, vsftpd, wicked, xwayland, and zvbi), and <b>Ubuntu</b> (cyrus-imapd, gupnp, htmlunit, libavif, libconfig-inifiles-perl, libuev, libwebp, nettle, nsis, python-eventlet, radsecproxy, redis, ruby-loofah, scilab, and swauth).
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1111669/"></a></td></tr>
-<tr><td><div class="date"><tt>Mon, 07 Dec 2026 00:22:57 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1111669/" title="https://lwn.net/Articles/1111669/">Kernel prepatch 7.4-rc6</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>The <a href="https://lwn.net/Articles/1111668/">7.4-rc6</a> kernel prepatch is out for
-testing.  Linus said that things are beginning to settle, and is
-encouraging maintainers to get their 7.5 pull requests ready early:
-<p>
-<blockquote class="bq">
-	Put another way: the next merge window will be a very leisurely one
-	and I expect to drag my feet because I have family around and other
-	things to do. But that does *not* mean that pull requests could
-	then be late.
-<p>
-	Quite the reverse: I would want everybody else to get their pull
-	requests lined up early, so that all the other maintainers can also
-	go into holiday food coma hibernation mode.
-<p>
-	Let's make the holiday season quiet and calm for everybody. Line
-	everything up *before* xmas. Send me your pull request for 7.5, and
-	then just close up shop.
-</blockquote></blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
