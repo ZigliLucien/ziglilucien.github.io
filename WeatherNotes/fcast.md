@@ -3,12 +3,12 @@
    <p>
       <div style="font-size:120%">
          <h3>Today</h3>Partly sunny. High near 57, with temperatures falling to around 55 in the afternoon. South wind around 18 mph, with gusts
-         as high as 37 mph.<br></div>
+         as high as 35 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Rain showers. Mostly cloudy. Low around 39, with temperatures rising to around 42 overnight. West southwest wind 7 to 14 mph,
-         with gusts as high as 23 mph. Chance of precipitation is 100%.<br></div>
+         <h3>Tonight</h3>Rain showers. Mostly cloudy. Low around 37, with temperatures rising to around 42 overnight. West southwest wind 7 to 15 mph,
+         with gusts as high as 26 mph. Chance of precipitation is 100%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
