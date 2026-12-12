@@ -2,22 +2,18 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Mostly clear, with a low around 47. South wind around 15 mph, with gusts as high as 24 mph.<br></div>
-   </p>
-   <p>
-      <div style="font-size:120%">
-         <h3>Saturday</h3>Partly sunny. High near 57, with temperatures falling to around 55 in the afternoon. South wind around 18 mph, with gusts
+         <h3>Today</h3>Partly sunny. High near 57, with temperatures falling to around 55 in the afternoon. South wind around 18 mph, with gusts
          as high as 37 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday Night</h3>Rain showers. Mostly cloudy. Low around 39, with temperatures rising to around 42 overnight. West southwest wind 7 to 14 mph,
+         <h3>Tonight</h3>Rain showers. Mostly cloudy. Low around 39, with temperatures rising to around 42 overnight. West southwest wind 7 to 14 mph,
          with gusts as high as 23 mph. Chance of precipitation is 100%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>Rain showers likely after 10am. Mostly cloudy, with a high near 48. North northeast wind around 9 mph. Chance of precipitation
-         is 60%.<br></div>
+         <h3>Sunday</h3>Rain showers likely after 10am. Mostly cloudy. High near 48, with temperatures falling to around 46 in the afternoon. North
+         northeast wind around 9 mph. Chance of precipitation is 60%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -32,8 +28,8 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Monday Night</h3>A chance of snow showers before midnight. Mostly cloudy, with a low around 22. West northwest wind 2 to 12 mph. Little or
-         no snow accumulation expected.<br></div>
+         <h3>Monday Night</h3>A chance of snow showers before midnight. Mostly cloudy, with a low around 22. West northwest wind 2 to 12 mph. Chance of
+         precipitation is 30%. Little or no snow accumulation expected.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -63,5 +59,9 @@
    <p>
       <div style="font-size:120%">
          <h3>Friday</h3>Mostly sunny, with a high near 43. West southwest wind 1 to 5 mph.<br></div>
+   </p>
+   <p>
+      <div style="font-size:120%">
+         <h3>Friday Night</h3>Partly cloudy, with a low around 26. South wind around 1 mph.<br></div>
    </p>
 </div>
