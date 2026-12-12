@@ -3,7 +3,7 @@
    <p>
       <div style="font-size:120%">
          <h3>This Afternoon</h3>A chance of rain showers. Mostly cloudy. High near 58, with temperatures falling to around 56 in the afternoon. South wind
-         17 to 21 mph, with gusts as high as 35 mph. Chance of precipitation is 30%.<br></div>
+         around 18 mph, with gusts as high as 31 mph. Chance of precipitation is 30%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
