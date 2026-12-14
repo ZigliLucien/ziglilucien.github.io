@@ -3,7 +3,7 @@
    <p>
       <div style="font-size:120%">
          <h3>Today</h3>Rain showers before 3pm, then rain and snow showers. Cloudy. High near 37, with temperatures falling to around 33 in the afternoon.
-         North wind 15 to 18 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New snow accumulation of less than
+         North wind around 17 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New snow accumulation of less than
          half an inch possible.<br></div>
    </p>
    <p>
