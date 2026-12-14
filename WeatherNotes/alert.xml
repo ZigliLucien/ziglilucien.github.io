@@ -11,13 +11,13 @@
 	<type type="str">FeatureCollection</type>
 	<features type="list">
 		<item type="dict">
-			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.528a1f3efa4dc6bdd85e66701b1f5a2d258117b5.001.1</id>
+			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ccf15f3552442516bda003d59bac1d26123e98ba.001.1</id>
 			<type type="str">Feature</type>
 			<geometry type="null"/>
 			<properties type="dict">
-				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.528a1f3efa4dc6bdd85e66701b1f5a2d258117b5.001.1</key>
+				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ccf15f3552442516bda003d59bac1d26123e98ba.001.1</key>
 				<key name="@type" type="str">wx:Alert</key>
-				<id type="str">urn:oid:2.49.0.1.840.0.528a1f3efa4dc6bdd85e66701b1f5a2d258117b5.001.1</id>
+				<id type="str">urn:oid:2.49.0.1.840.0.ccf15f3552442516bda003d59bac1d26123e98ba.001.1</id>
 				<areaDesc type="str">Jefferson; Perry; Jackson; Perry; Bollinger; Cape Girardeau; Wayne; Carter</areaDesc>
 				<geocode type="dict">
 					<SAME type="list">
@@ -53,16 +53,16 @@
 				</affectedZones>
 				<references type="list">
 					<item type="dict">
-						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91413fc7bf52ef13c4040c1a2acfc5f857845cb0.001.1</key>
-						<identifier type="str">urn:oid:2.49.0.1.840.0.91413fc7bf52ef13c4040c1a2acfc5f857845cb0.001.1</identifier>
+						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.528a1f3efa4dc6bdd85e66701b1f5a2d258117b5.001.1</key>
+						<identifier type="str">urn:oid:2.49.0.1.840.0.528a1f3efa4dc6bdd85e66701b1f5a2d258117b5.001.1</identifier>
 						<sender type="str">w-nws.webmaster@noaa.gov</sender>
-						<sent type="str">2026-12-13T20:57:00-06:00</sent>
+						<sent type="str">2026-12-14T02:28:00-06:00</sent>
 					</item>
 				</references>
-				<sent type="str">2026-12-14T02:28:00-06:00</sent>
-				<effective type="str">2026-12-14T02:28:00-06:00</effective>
-				<onset type="str">2026-12-14T10:00:00-06:00</onset>
-				<expires type="str">2026-12-14T12:00:00-06:00</expires>
+				<sent type="str">2026-12-14T11:46:00-06:00</sent>
+				<effective type="str">2026-12-14T11:46:00-06:00</effective>
+				<onset type="str">2026-12-14T11:46:00-06:00</onset>
+				<expires type="str">2026-12-14T20:00:00-06:00</expires>
 				<ends type="str">2026-12-14T20:00:00-06:00</ends>
 				<status type="str">Actual</status>
 				<messageType type="str">Update</messageType>
@@ -73,24 +73,20 @@
 				<event type="str">Winter Weather Advisory</event>
 				<sender type="str">w-nws.webmaster@noaa.gov</sender>
 				<senderName type="str">NWS Paducah KY</senderName>
-				<headline type="str">Winter Weather Advisory issued December 14 at 2:28AM CST until December 14 at 8:00PM CST by NWS Paducah KY</headline>
-				<description type="str">* WHAT...Snow is expected with total snow accumulations of 1 to 2
-inches. Isolated amounts up to 3 inches are possible.
+				<headline type="str">Winter Weather Advisory issued December 14 at 11:46AM CST until December 14 at 8:00PM CST by NWS Paducah KY</headline>
+				<description type="str">* WHAT...Rain will transition to snow with 1 to 2 inch accumulations
+expected. Isolated higher amounts remain possible.
 
-* WHERE...Portions of southern Illinois to the west of a Carbondale
-to Mt Vernon line, and portions of southeast Missouri north and
-west of a line from Ellsinore to Jackson and Perryville.
+* WHERE...Portions of southern Illinois and southeast Missouri,
+mainly along and north and west of a Mount Vernon, IL to Elsinore,
+MO line.
 
-* WHEN...From 10 AM this morning to 8 PM CST this evening.
+* WHEN...Until 8 PM CST this evening.
 
-* IMPACTS...Plan on slippery road conditions, especially after dark.
-The hazardous conditions will impact the Monday evening commute.
-
-* ADDITIONAL DETAILS...During the day accumulations will mostly be on
-elevated and grassy surfaces, but heavier snow bands could create a
-slushy accumulation on untreated roads. Slick travel conditions
-will likely develop as the sun sets, and could linger through the
-night, eventually impacting the Tuesday morning commute.</description>
+* IMPACTS...Plan on slippery road conditions, especially after
+nightfall. The hazardous conditions will impact the evening
+commute, and there is black ice potential overnight even after the
+precipitation ends as temperatures nose-dive into the 20s.</description>
 				<instruction type="str">Slow down and use caution while traveling. The latest road conditions
 can be obtained by visiting www.weather.gov/pah/roads</instruction>
 				<response type="str">Execute</response>
@@ -100,10 +96,10 @@ can be obtained by visiting www.weather.gov/pah/roads</instruction>
 						<item type="str">WSWPAH</item>
 					</AWIPSidentifier>
 					<WMOidentifier type="list">
-						<item type="str">WWUS43 KPAH 140828</item>
+						<item type="str">WWUS43 KPAH 141746</item>
 					</WMOidentifier>
 					<NWSheadline type="list">
-						<item type="str">WINTER WEATHER ADVISORY REMAINS IN EFFECT FROM 10 AM THIS MORNING TO 8 PM CST THIS EVENING</item>
+						<item type="str">WINTER WEATHER ADVISORY REMAINS IN EFFECT UNTIL 8 PM CST THIS EVENING</item>
 					</NWSheadline>
 					<BLOCKCHANNEL type="list">
 						<item type="str">EAS</item>
@@ -111,11 +107,14 @@ can be obtained by visiting www.weather.gov/pah/roads</instruction>
 						<item type="str">CMAS</item>
 					</BLOCKCHANNEL>
 					<VTEC type="list">
-						<item type="str">/O.CON.KPAH.WW.Y.0003.261214T1600Z-261215T0200Z/</item>
+						<item type="str">/O.CON.KPAH.WW.Y.0003.000000T0000Z-261215T0200Z/</item>
 					</VTEC>
 					<eventEndingTime type="list">
 						<item type="str">2026-12-14T20:00:00-06:00</item>
 					</eventEndingTime>
+					<expiredReferences type="list">
+						<item type="str">w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.91413fc7bf52ef13c4040c1a2acfc5f857845cb0.001.1,2026-12-13T20:57:00-06:00</item>
+					</expiredReferences>
 				</parameters>
 				<scope type="str">Public</scope>
 				<code type="str">IPAWSv1.0</code>
@@ -133,5 +132,5 @@ can be obtained by visiting www.weather.gov/pah/roads</instruction>
 		</item>
 	</features>
 	<title type="str">Current watches, warnings, and advisories for Jackson (ILZ084) IL</title>
-	<updated type="str">2026-12-14T17:33:40+00:00</updated>
+	<updated type="str">2026-12-14T18:35:57+00:00</updated>
 </all>
