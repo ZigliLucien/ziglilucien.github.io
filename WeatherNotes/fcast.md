@@ -2,22 +2,22 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Today</h3>Rain showers before 3pm, then rain and snow showers. Cloudy. High near 37, with temperatures falling to around 33 in the afternoon.
-         North wind around 17 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New snow accumulation of less than
-         half an inch possible.<br></div>
+         <h3>Today</h3>A chance of rain showers before noon, then rain showers likely and a slight chance of sleet between noon and 2pm, then sleet
+         and rain and snow showers. Cloudy. High near 37, with temperatures falling to around 33 in the afternoon. North wind around
+         17 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New snow accumulation of less than half an inch possible.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Snow showers likely before 8pm. Mostly cloudy, with a low around 23. West northwest wind 2 to 15 mph, with gusts as high as
-         24 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.<br></div>
+         <h3>Tonight</h3>A chance of snow showers before 7pm. Mostly cloudy, with a low around 23. West northwest wind 1 to 15 mph, with gusts as high
+         as 24 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday</h3>Mostly sunny. High near 36, with temperatures falling to around 33 in the afternoon. West northwest wind 3 to 8 mph.<br></div>
+         <h3>Tuesday</h3>Mostly sunny. High near 36, with temperatures falling to around 33 in the afternoon. West northwest wind 1 to 8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday Night</h3>Mostly clear, with a low around 18. Southwest wind around 2 mph.<br></div>
+         <h3>Tuesday Night</h3>Mostly clear, with a low around 18. West southwest wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
