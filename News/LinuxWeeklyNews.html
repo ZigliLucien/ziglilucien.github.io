@@ -38,6 +38,9 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1114185/" title="See Description">Local privilege escalation via AccountsService and shadow-utils</a></li>
+<li><a href="#https://lwn.net/Articles/1112695/" title="See Description">[$] Cancellation support in BPF</a></li>
+<li><a href="#https://lwn.net/Articles/1114183/" title="See Description">Security updates for Tuesday</a></li>
 <li><a href="#https://lwn.net/Articles/1112708/" title="See Description">[$] openSUSE governance referendum 2026</a></li>
 <li><a href="#https://lwn.net/Articles/1113853/" title="See Description">Five stable kernels for Monday</a></li>
 <li><a href="#https://lwn.net/Articles/1113837/" title="See Description">An overview of Fedora Release Engineering</a></li>
@@ -50,12 +53,61 @@
 <li><a href="#https://lwn.net/Articles/1113163/" title="See Description">Security updates for Friday</a></li>
 <li><a href="#https://lwn.net/Articles/1111617/" title="See Description">[$] Progress in the slow removal of high memory</a></li>
 <li><a href="#https://lwn.net/Articles/1112853/" title="See Description">Security updates for Thursday</a></li>
-<li><a href="#https://lwn.net/Articles/1111140/" title="See Description">[$] LWN.net Weekly Edition for December 10, 2026</a></li>
-<li><a href="#https://lwn.net/Articles/1110599/" title="See Description">[$] More debate around the hierarchical bandwidth server</a></li>
-<li><a href="#https://lwn.net/Articles/1112672/" title="See Description">Security updates for Wednesday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1114185/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 15 Dec 2026 14:56:23 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114185/" title="https://lwn.net/Articles/1114185/">Local privilege escalation via AccountsService and shadow-utils</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Alejandro Colomar has <a
+href="https://lists.sr.ht/~hallyn/shadow/%3CayEjuFdYT7j0_IQ_@devuan%3E">announced</a>
+a local-privilege escalation (LPE) vulnerability in <a
+href="https://github.com/shadow-maint/shadow#shadow-utils">shadow-utils</a> when
+used with the <a
+href="https://wiki.freedesktop.org/Software/AccountsService/">AccountsService</a>
+D-Bus service.</p>
+
+<blockquote class="bq">
+<p>I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1,
+4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1.  Upgrade immediately if
+you're using AccountsService (quite likely, these days), and consider
+upgrading soon if you're not.</p>
+
+<p>The bug that enables this LPE is decades old, so you can assume your
+version of shadow-utils is vulnerable.</p>
+</blockquote></blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1112695/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 15 Dec 2026 14:50:44 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112695/" title="https://lwn.net/Articles/1112695/">[$] Cancellation support in BPF</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>
+BPF programs can exit abnormally for many reasons: a loop that
+runs too long, a
+recursive function that uses too much stack, or an explicit call to
+<a href="https://lwn.net/Articles/938435/">
+<tt>bpf_throw()</tt></a>. Until now, those eventualities have all been
+implemented in different ways. Now, Kumar Kartikeya Dwivedi has shared
+<a href="https://lwn.net/ml/all/cover.1796099737.git.memxor@gmail.com/">
+a patch set</a> that implements a uniform way for BPF programs to be canceled
+mid-execution. This mechanism includes a way for the kernel to automatically
+release resources held by BPF programs, opening the possibility of such programs
+being canceled in more circumstances than is currently possible, but also
+introduces a security restriction on how such programs can be loaded.
+</p>
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1114183/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 15 Dec 2026 14:18:49 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114183/" title="https://lwn.net/Articles/1114183/">Security updates for Tuesday</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (dbus, grafana, and python-dns), <b>Debian</b> (gst-plugins-bad1.0 and network-manager-sstp), <b>Fedora</b> (abrt, baresip, freeipa, libre, libtevent, mariadb-connector-odbc, mediawiki, mingw-expat, mingw-glib2, mingw-LibRaw, mingw-python3, postgresql16-postgis, postgresql17-postgis, postgresql18-postgis, python-lxml-html-clean, python-pycryptodomex, rclone, rust-app-store-connect, rust-apple-flat-package, rust-apple-xar, rust-cpio-archive, rust-cryptographic-message-syntax, rust-x509-certificate, samba, and xen), <b>Mageia</b> (fltk, fontconfig, freeradius, kernel-linus, mtools, nodejs, perl-Crypt-PasswdMD5, python-certifi, python-urllib3, qtox, rpcbind, tomcat, and wireshark), <b>Oracle</b> (aspell, dbus, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, kernel, mariadb:10.11, podman, python-urllib3, ruby:2.5, and unbound), <b>Red Hat</b> (dbus, dovecot, expat, freeradius, freerdp, gawk, gcc, ghostscript, gnupg2, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, json-glib, kernel, libfontenc, mariadb:10.11, openssh, osbuild-composer, podman, postgresql:15, postgresql:18, python-dns, python-urllib3, redis:6, rpm, sqlite, unbound, and xorg-x11-server), <b>Slackware</b> (krb5), <b>SUSE</b> (alloy, apache2-mod_perl, AppStream, azure-storage-azcopy, busybox, clamav, cloud-init, cockpit, containerd, corosync, crun, cryptsetup, cups, cyrus-sasl, dhcp, diffutils, dpdk, efivar, eog, expat, firefox, gcc13, gdm, gegl, glib-networking, gnutls, google-osconfig-agent, grub2, haproxy, hivex, ImageMagick, iperf, libblockdev, libeot, libgpg-error, libheif, libical, libraw, libselinux, libslirp, libsolv, libzypp, zypper, libvisio, libxml2, libyang, nfs-utils, nodejs20, open-iscsi, open-vm-tools, openssl-3, patch, perl-Net-Server, policycoreutils, poppler, popt, postgresql-jdbc, psqlODBC, python, python-configobj, python-Django, python-dulwich, python-grpcio, python-oauthlib, python-Pillow, python-pyasn1, python-urwid, python3, python3-base, python3-doc, python310, python311, python313, python36, rsyslog, samba, sssd, systemd, terraform-provider-susepubliccloud, tiff, tomcat, xdg-desktop-portal, zchunk, zstd, and zvbi), and <b>Ubuntu</b> (binutils, cloud-init, game-music-emu, gcc-11, gcc-12, libva, mbedtls, nginx, opencv, puppet, rust-coreutils, uriparser, and wavpack).
+</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1112708/"></a></td></tr>
 <tr><td><div class="date"><tt>Mon, 14 Dec 2026 17:02:34 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -258,51 +310,6 @@ the pace of this work is about to pick up somewhat.
 <div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
 </div></td></tr>
 <tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd), <b>Debian</b> (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird), <b>Fedora</b> (bpfman, curl, erlang-cowlib, exim, janus, perl-Email-Address-XS, pipx, and rust-sequoia-openpgp), <b>Mageia</b> (apache-mod_perl, fuse-overlayfs, librelp, libtirpc, libvisio, packages, and tpm2-tss), <b>Slackware</b> (httpd), <b>SUSE</b> (alsa, amazon-ssm-agent, cosign, fltk, gcc16, glibc, gnutls, libass, libnfs, libslirp, libxml2, libXtst, netpbm, nfs-utils, openssh, openssh-askpass-gnome, pcre2, perl-MIME-tools, postgresql15, postgresql16, python-aiohttp, python-brotlipy, python-scp, systemd, and zchunk), and <b>Ubuntu</b> (barbican, cups, dcmtk, expat, freecad, glance, graphicsmagick, haproxy, icinga2, jbig2dec, knot-resolver, lasso, libdata-entropy-perl, libheif, libmodbus, libx11, libxi, libzypp, lrzip, mesa, mono, mpg123, nagvis, node-babel7, node-tar, nova, openvswitch, php-horde-kronolith, policykit-1, pure-ftpd, python-asyncssh, python-httplib2, sqlalchemy, sudo, taglib, and tar).
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1111140/"></a></td></tr>
-<tr><td><div class="date"><tt>Thu, 10 Dec 2026 00:10:15 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1111140/" title="https://lwn.net/Articles/1111140/">[$] LWN.net Weekly Edition for December 10, 2026</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Inside this week's LWN.net Weekly Edition:
-        <p>
-        <ul>
-<li> <a href="https://lwn.net/Articles/1111140/">Front</a>: Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii.
-            <li> <a href="https://lwn.net/Articles/1111142/">Briefs</a>: Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ...
-            <li> <a href="https://lwn.net/Articles/1111143/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
-            </ul>
-
-        </blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1110599/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 09 Dec 2026 14:53:50 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1110599/" title="https://lwn.net/Articles/1110599/">[$] More debate around the hierarchical bandwidth server</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>
-The Linux kernel has supported realtime process scheduling since 1995,
-but it has not been easy to configure realtime processes correctly. The existing
-settings, while functional, make it possible to destabilize a system and add
-undue complexity to the scheduler code. The
-<a href="https://lwn.net/Articles/1024757/">
-hierarchical constant bandwidth server</a> is designed to address that problem.
-The patch series was posted by Yuri Andriaccio, although it contains work from
-Luca Abeni as well, and is now in its
-<a href="https://lwn.net/ml/all/20261109163616.195264-1-yurand2000@gmail.com/">
-seventh revision</a>. It has prompted a lengthy discussion about what the
-user-visible interface for the bandwidth server should look like. There is a
-tradeoff to make between precise control and intuitive clarity; the
-scheduling developers seem to have decided on the former.
-</p>
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1112672/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 09 Dec 2026 14:31:53 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112672/" title="https://lwn.net/Articles/1112672/">Security updates for Wednesday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>Debian</b> (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux), <b>Fedora</b> (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, jfrog-cli, kdelibs, kdelibs3, libcupsfilters, libppd, libreoffice, libtevent, lprint, netatalk, nodejs22, nodejs26, open-vm-tools, pappl, pappl-retrofit, paps, perl-JSON-PP, perl-Net-CUPS, plasma-print-manager, printer-driver-brlaser, prosody, ptouch-driver, python-aiohttp, python-cups, python-pycryptodomex, python-pysequoia, qpdfview, qt5-qtbase, qt6-qtbase, remmina, rust-sequoia-keystore-server, rust-sequoia-policy-config, rust-sequoia-sop, rust-sequoia-sqv, samba, scribus, splix, sstp-client, sudo-rs, system-config-printer, unrealircd, wine, x2goclient, and xpdf), <b>Oracle</b> (bind, gcc, glib2, haproxy, iscsi-initiator-utils, json-glib, kernel, mstflint, openssl, osbuild-composer, qt5-qtbase, spice, tigervnc, valkey, and zstd), <b>Slackware</b> (cups, mozilla-firefox, and mozilla-thunderbird), <b>SUSE</b> (alloy, alsa, amazon-ecs-init, axis, binutils, cockpit, cosign, cpp14, crun, curl, cyrus-sasl, diffutils, distribution-registry, dpdk, efivar, emacs, expat, fetchmail, fltk, freeipmi, fuse-overlayfs, gcc13, gcc14, gcc7, ggml-devel, gnutls, google-osconfig-agent, gpsd, guava, kernel, kernel-devel, krb5, krb5-mini, lemon, libgit2, libmodplug, libpff-devel-20261030, libphdi-devel-20260902, libQt6WebSockets6, libslirp, libsolv, libzypp, zypper, libsoup2, libXtst, openssh, openvpn, parted, patch, perl-DBI, perl-HTTP-Headers-ActionPack, perl-Text-CSV_XS, perl-text-csv_xs, perl-YAML, pgvector, phodav, poppler, postgresql16, postgresql17, postgresql18, python-anyio, python-dnspython, python-M2Crypto, python-m2crypto, python-oauthlib, python-Pillow, python-pyasn1, python-scp, python-tornado6, python-urllib3_1, python3, python313, python3-dulwich, rpcbind, rustup, sqlite3, squid, sssd, strongswan, systemd, tomcat, tomcat10, tomcat11, unbound, velociraptor, vexctl, virtiofsd, vsftpd, and wpa_supplicant), and <b>Ubuntu</b> (389-ds-base, ansible, botan1.10, calibre, clamav, condor, crmsh, dbus, docker.io, drupal7, edk2, exempi, gdcm, glib2.0, glibc, gpsd, gst-plugins-bad1.0, gst-plugins-base1.0, gst-plugins-ugly1.0, guile-2.0, gvfs, heimdal, hsqldb1.8.0, icu, jasper, keystone, kitty, libapache2-mod-auth-openidc, libav, libreswan, libsndfile, libsodium, libvirt, libvisio, libvorbis, libvpx, libxpm, libxvmc, manila, mrxvt, nautilus, open-build-service, open-iscsi, openssh, orthanc, php-horde-trean, php8.5, popt, potrace, proftpd-dfsg, prosody, pymongo, python-html-sanitizer, rdesktop, redmine, rust-sudo-rs, rxvt, salt, sssd, suricata, swftools, syslog-ng, tcpdump, tightvnc, tinyxml2, twisted, undertow, and zziplib).
 </blockquote></blockquote></div></td></tr>
 </table>
 </body>
