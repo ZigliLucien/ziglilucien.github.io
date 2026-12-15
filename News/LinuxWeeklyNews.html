@@ -38,6 +38,7 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1114207/" title="See Description">Kdenlive 26.12 released</a></li>
 <li><a href="#https://lwn.net/Articles/1114185/" title="See Description">Local privilege escalation via AccountsService and shadow-utils</a></li>
 <li><a href="#https://lwn.net/Articles/1112695/" title="See Description">[$] Cancellation support in BPF</a></li>
 <li><a href="#https://lwn.net/Articles/1114183/" title="See Description">Security updates for Tuesday</a></li>
@@ -52,10 +53,41 @@
 <li><a href="#https://lwn.net/Articles/1112900/" title="See Description">OpenWrt changes its security policy</a></li>
 <li><a href="#https://lwn.net/Articles/1113163/" title="See Description">Security updates for Friday</a></li>
 <li><a href="#https://lwn.net/Articles/1111617/" title="See Description">[$] Progress in the slow removal of high memory</a></li>
-<li><a href="#https://lwn.net/Articles/1112853/" title="See Description">Security updates for Thursday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1114207/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 15 Dec 2026 19:11:27 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114207/" title="https://lwn.net/Articles/1114207/">Kdenlive 26.12 released</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p><a href="https://kdenlive.org/news/releases/26.12.0/">Version 26.12</a> of
+the <a href="https://kdenlive.org/">Kdenlive</a> video editor has been released.</p>
+
+<blockquote class="bq">
+<p>Continuing the focus on stability, which has become a tradition in 2026, the
+team fixed 32 crashes and many bugs. This release comes with a lot of
+under-the-hood work, including code refactoring covering action management,
+project and file handling, audio processing, and monitor overlays as well as
+improvements to performance and resource usage optimizations. Special attention
+has been given to timeline reliability addressing many edge case scenarios in
+clip grouping, mixes, ripple editing, clip insertion, clip resizing, subtitles,
+and undo/redo. These all prevent incorrect clip positioning, broken group
+relationships, inconsistent mixes, and other issues when combining many timeline
+operations. Many new contributors joined in the recent months, thanks to
+everyone who made this release possible.</p>
+
+<p>26.12.0 also contains fixes for two security issues that were reported and fixed
+by Acts 1631. These vulnerabilites were both happening when opening malicious
+project files, leading to possible data loss or arbitrary code execution.</p>
+</blockquote>
+
+<p>See the <a
+href="https://kdenlive.org/news/releases/26.12.0/#full-changelog">changelog</a>
+for a full summary of all that's new in this release.</p>
+
+<p></p></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1114185/"></a></td></tr>
 <tr><td><div class="date"><tt>Tue, 15 Dec 2026 14:56:23 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -302,14 +334,6 @@ aspect of the kernel's design that reflects an earlier era; on current
 systems, it adds considerable complexity without bringing any benefits.
 Removing high memory will be a multi-year task, but it would appear that
 the pace of this work is about to pick up somewhat.
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1112853/"></a></td></tr>
-<tr><td><div class="date"><tt>Thu, 10 Dec 2026 14:17:13 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112853/" title="https://lwn.net/Articles/1112853/">Security updates for Thursday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd), <b>Debian</b> (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird), <b>Fedora</b> (bpfman, curl, erlang-cowlib, exim, janus, perl-Email-Address-XS, pipx, and rust-sequoia-openpgp), <b>Mageia</b> (apache-mod_perl, fuse-overlayfs, librelp, libtirpc, libvisio, packages, and tpm2-tss), <b>Slackware</b> (httpd), <b>SUSE</b> (alsa, amazon-ssm-agent, cosign, fltk, gcc16, glibc, gnutls, libass, libnfs, libslirp, libxml2, libXtst, netpbm, nfs-utils, openssh, openssh-askpass-gnome, pcre2, perl-MIME-tools, postgresql15, postgresql16, python-aiohttp, python-brotlipy, python-scp, systemd, and zchunk), and <b>Ubuntu</b> (barbican, cups, dcmtk, expat, freecad, glance, graphicsmagick, haproxy, icinga2, jbig2dec, knot-resolver, lasso, libdata-entropy-perl, libheif, libmodbus, libx11, libxi, libzypp, lrzip, mesa, mono, mpg123, nagvis, node-babel7, node-tar, nova, openvswitch, php-horde-kronolith, policykit-1, pure-ftpd, python-asyncssh, python-httplib2, sqlalchemy, sudo, taglib, and tar).
 </blockquote></blockquote></div></td></tr>
 </table>
 </body>
