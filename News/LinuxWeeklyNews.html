@@ -38,6 +38,8 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1112333/" title="See Description">[$] Late-bound argument defaults for Python</a></li>
+<li><a href="#https://lwn.net/Articles/1114418/" title="See Description">A Gentle Introduction to Xenomai (Sigma Star)</a></li>
 <li><a href="#https://lwn.net/Articles/1114412/" title="See Description">Security updates for Wednesday</a></li>
 <li><a href="#https://lwn.net/Articles/1114207/" title="See Description">Kdenlive 26.12 released</a></li>
 <li><a href="#https://lwn.net/Articles/1114185/" title="See Description">Local privilege escalation via AccountsService and shadow-utils</a></li>
@@ -51,11 +53,50 @@
 <li><a href="#https://lwn.net/Articles/1113190/" title="See Description">Fedora Elections open until January 7</a></li>
 <li><a href="#https://lwn.net/Articles/1112689/" title="See Description">[$] Better response time on heterogeneous systems</a></li>
 <li><a href="#https://lwn.net/Articles/1113166/" title="See Description">A critical Home Assistant bug</a></li>
-<li><a href="#https://lwn.net/Articles/1112900/" title="See Description">OpenWrt changes its security policy</a></li>
-<li><a href="#https://lwn.net/Articles/1113163/" title="See Description">Security updates for Friday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1112333/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 16 Dec 2026 15:53:02 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112333/" title="https://lwn.net/Articles/1112333/">[$] Late-bound argument defaults for Python</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Argument defaults for Python functions are calculated when the function is
+defined, which can lead to some unexpected behavior at times.  Five years
+ago, Chris Angelico <a href="https://lwn.net/Articles/875441/">proposed</a> a way to
+generate those default values at run time, when the function is called, in
+<a href="https://peps.python.org/pep-0671/">PEP&#160;671</a> ("Syntax for
+late-bound function argument defaults").  There was a lot of discussion at
+the time, along with <a href="https://lwn.net/Articles/904777/">efforts</a> to turn it
+into a more general <a href="https://lwn.net/Articles/904900/">deferred-computation</a>
+scheme, which seemed to derail the PEP.  Now, Angelico is back
+with an updated PEP that he <a
+href="https://discuss.python.org/t/pep-671-syntax-for-late-bound-function-argument-defaults/110297">posted
+for discussion</a> at the end of November.
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1114418/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 16 Dec 2026 15:07:32 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114418/" title="https://lwn.net/Articles/1114418/">A Gentle Introduction to Xenomai (Sigma Star)</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>The Sigma Star blog is carrying <a
+href="https://sigma-star.at/blog/2026/12/xenomai-intro/">an article by
+Richard Weinberger</a> about the Xenomai realtime system.
+<p>
+<blockquote class="bq">
+	Xenomai doesn't try to make Linux a realtime kernel. It tames Linux
+	instead. From an application's point of view, it still feels like
+	programming for Linux.
+<p>
+	Xenomai places its own realtime kernel, called Cobalt, inside the
+	Linux kernel and lets it run side by side with Linux.
+<p>
+	Both kernels share the same hardware, so somebody has to decide who
+	gets to handle an interrupt first. That's the job of the interrupt
+	pipeline. It's what makes realtime happen on a Xenomai system.
+</blockquote></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1114412/"></a></td></tr>
 <tr><td><div class="date"><tt>Wed, 16 Dec 2026 13:59:48 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -290,43 +331,6 @@ if needed.
 Note that an update does <i>not</i> appear to be available for sites that
 were installed with the <a href="https://lwn.net/Articles/1022252/">deprecated</a> "core"
 or "supervised" methods.</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1112900/"></a></td></tr>
-<tr><td><div class="date"><tt>Fri, 11 Dec 2026 14:06:23 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112900/" title="https://lwn.net/Articles/1112900/">OpenWrt changes its security policy</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>
-The 
-<a href="https://openwrt.org/">
-OpenWrt project</a> has 
-<a href="https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html">
-announced</a> that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like
-<a href="https://www.freexian.com/lts/debian/">Debian's long-term support service</a> with actual funding.
-</p>
-
-<blockquote class="bq">
-<p>
-Maintaining older releases requires significant effort. OpenWrt release 
-management is handled by a small group of volunteers in their spare time.
-</p>
-<p>
-By reducing the number of supported releases, we can focus our limited 
-resources on properly maintaining current versions.
-</p>
-<p>
-We want to be transparent about these limitations rather than create a 
-false sense of security by promising support we cannot reliably provide.
-</p>
-</blockquote></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1113163/"></a></td></tr>
-<tr><td><div class="date"><tt>Fri, 11 Dec 2026 14:06:15 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1113163/" title="https://lwn.net/Articles/1113163/">Security updates for Friday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis), <b>Debian</b> (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server), <b>Fedora</b> (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, hostapd, nuclei, python-ezdxf, rust-sequoia-cert-store, rust-sequoia-chameleon-gnupg, rust-sequoia-git, rust-sequoia-net, rust-sequoia-octopus-librnp, rust-sequoia-sq, rust-sequoia-wot, rust-sqz, spoofdpi, and thunderbird), <b>Mageia</b> (libalsa2, libmodplug, libsndfile, packages, perl-Catalyst-Plugin-Authentication, perl-CGI, perl-Convert-ASN1, perl-Crypt-DSA, perl-Crypt-JWT, perl-Crypt-OpenSSL-X509, perl-Crypt-PBKDF2, perl-CryptX, perl-Furl, perl-HTML-FormHandler, perl-HTTP-Body, perl-HTTP-Parser-XS, perl-HTTP-Tiny, perl-libnet, perl-MIME-tools, perl-Net-IDN-Encode, perl-Plack, perl-Spreadsheet-XLSX, perl-SQL-Abstract, perl-Starlet, perl-Starman, python-lastversion, Sereal-Decoder, and xfsprogs), <b>SUSE</b> (ansible-core, apache-commons-codec, AppStream, appstream, bcel, bind, binutils, chromedriver, chromium, chromium, gn, crubit, cifs-utils, containerd, cpp13, cpp15, cyrus-imapd, cyrus-sasl, dpdk, efivar, emacs, etcd, evolution, fetchmail, firefox, flatpak, freeipmi, gcc13, gcc16, ghostscript, gimp, git, gnome-shell, gnutls, google-osconfig-agent, govulncheck-vulndb, grafana, GraphicsMagick, guava, hauler, ImageMagick, jline3, jsch, kernel, krb5, libass, libfontenc, libpng16, libreoffice, librsvg, libslirp, libsolv, libzypp, zypper, libsoup, libx11, libxml2, libxpm, libyang, mbedtls, mtools, nfs-utils, nodejs24, open-iscsi, openCryptoki, openjph, openvpn, packagekit, patch, perl-IO-Socket-SSL, perl-io-socket-ssl, perl-Net-DNS, perl-net-dns, perl-net-server, pgvector, policycoreutils, postgresql, postgresql18, postgresql14, postgresql15, postgresql16, postgresql17, psqlodbc, python-dnspython, python-GitPython, python-gitpython, python-hpack, python-jwcrypto, python-mocket, python-oauthlib, python-pillow, python-pyasn1, python-pymongo, python-setuptools, python-soupsieve, python-sqlparse, python-twisted, python-urllib3_1, python-uv, python310, python313-Django4, python313-pybars3, rabbitmq-server, rclone, re2c, rpcbind, rsyslog, salt, sccache, sdbootutil, skopeo, speex, sqlite3, sqlmap, squid, sssd, strongswan, stunnel, swtpm, velociraptor, vsftpd, wicked, wpa_supplicant, xwayland, zbar, zchunk, and zvbi), and <b>Ubuntu</b> (apache2, clamav, corosync, cron, cups, djvulibre, dojo, imagemagick, jq, kernel, libapache2-mod-auth-mellon, libnet-dns-perl, libnfs, libsamplerate, libtasn1-6, libupnp, libwmf, libxi, libxstream-java, libzstd, linux, linux-aws, linux-aws-5.15, linux-aws-fips, linux-azure, linux-azure-5.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-5.15, linux-gcp-fips, linux-gke, linux-gkeop, linux-hwe-5.15, linux-ibm, linux-ibm-5.15, linux-kvm, linux-lowlatency, linux-lowlatency-hwe-5.15, linux-nvidia-tegra, linux-oracle, linux-oracle-5.15, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-azure-fips, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-raspi, linux-raspi-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-6.8, linux-aws-fips, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-6.8, linux-gcp-fips, linux-gke, linux-gkeop, linux-ibm, linux-ibm-6.8, linux-oracle, linux-oracle-6.8, linux, linux-aws, linux-aws-7.0, linux-azure, linux-azure-fde, linux-azure-fde-7.0, linux-gcp, linux-gcp-7.0, linux-gke, linux-ibm, linux-oem-7.0, linux-oracle-7.0, linux, linux-aws, linux-aws-fips, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-azure, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, linux-azure-fde, linux-lowlatency, linux-nvidia, linux-nvidia, linux-nvidia-7.0, linux-nvidia-bos, linux-nvidia, linux-nvidia-lowlatency, linux-nvidia-6.8, linux-nvidia-tegra, linux-nvidia-tegra-5.15, linux-nvidia-tegra-igx, mbedtls, nextcloud-desktop, openvpn, paramiko, patch, php-horde-gollem, putty, rsyslog, strongswan, telegram-desktop, udisks2, and xrdp).
-</blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
