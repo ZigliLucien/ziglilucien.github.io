@@ -3,7 +3,7 @@
    <p>
       <div style="font-size:120%">
          <h3>Today</h3>A chance of rain showers before 11am. Mostly cloudy. High near 41, with temperatures falling to around 37 in the afternoon.
-         West wind 5 to 13 mph, with gusts as high as 22 mph.<br></div>
+         West northwest wind 6 to 13 mph, with gusts as high as 22 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
