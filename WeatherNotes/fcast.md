@@ -2,7 +2,7 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Rain showers. Cloudy, with a low around 36. South southeast wind around 5 mph. Chance of precipitation is 80%.<br></div>
+         <h3>Overnight</h3>A chance of rain showers. Cloudy, with a low around 36. South southeast wind around 5 mph. Chance of precipitation is 40%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
