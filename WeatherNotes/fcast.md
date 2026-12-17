@@ -2,9 +2,8 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Today</h3>A slight chance of rain showers before 7am, then a chance of rain and snow showers between 7am and 11am. Mostly cloudy. High
-         near 41, with temperatures falling to around 37 in the afternoon. West wind 1 to 13 mph, with gusts as high as 22 mph. Chance
-         of precipitation is 20%.<br></div>
+         <h3>Today</h3>A chance of rain showers before 11am. Mostly cloudy. High near 41, with temperatures falling to around 37 in the afternoon.
+         West wind 5 to 13 mph, with gusts as high as 22 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
