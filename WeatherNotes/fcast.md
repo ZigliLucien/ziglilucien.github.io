@@ -2,8 +2,8 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Today</h3>Mostly cloudy. High near 42, with temperatures falling to around 39 in the afternoon. West northwest wind 6 to 13 mph, with
-         gusts as high as 22 mph.<br></div>
+         <h3>This Afternoon</h3>Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. Northwest wind 6 to 13 mph, with gusts
+         as high as 22 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -43,7 +43,7 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday</h3>Rain showers likely. Partly sunny, with a high near 60. South wind around 20 mph, with gusts as high as 31 mph.<br></div>
+         <h3>Tuesday</h3>A chance of rain showers. Partly sunny, with a high near 60. South wind around 20 mph, with gusts as high as 31 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -55,7 +55,7 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday Night</h3>A chance of rain and snow showers. Mostly cloudy, with a low around 25. West northwest wind 9 to 15 mph, with gusts as high
-         as 23 mph. New snow accumulation of less than half an inch possible.<br></div>
+         <h3>Wednesday Night</h3>A slight chance of rain showers before 9pm, then a slight chance of rain and snow showers between 9pm and midnight. Mostly
+         cloudy, with a low around 25. West northwest wind 9 to 15 mph, with gusts as high as 23 mph.<br></div>
    </p>
 </div>
