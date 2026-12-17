@@ -7,8 +7,8 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>Mostly cloudy. High near 41, with temperatures falling to around 38 in the afternoon. West wind 2 to 13 mph, with gusts as
-         high as 21 mph.<br></div>
+         <h3>Thursday</h3>Mostly cloudy. High near 41, with temperatures falling to around 38 in the afternoon. West wind 1 to 13 mph, with gusts as
+         high as 22 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
