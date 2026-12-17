@@ -2,8 +2,8 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>This Afternoon</h3>Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. Northwest wind 6 to 13 mph, with gusts
-         as high as 22 mph.<br></div>
+         <h3>This Afternoon</h3>Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. Northwest wind around 7 mph, with gusts
+         as high as 21 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
