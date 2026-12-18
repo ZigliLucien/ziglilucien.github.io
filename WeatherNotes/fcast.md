@@ -2,11 +2,11 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Mostly clear, with a low around 25. West northwest wind around 1 mph.<br></div>
+         <h3>Tonight</h3>Mostly clear, with a low around 25. Wind around 0 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Friday</h3>Partly sunny. High near 42, with temperatures falling to around 37 in the afternoon. North wind around 2 mph.<br></div>
+         <h3>Friday</h3>Mostly cloudy. High near 42, with temperatures falling to around 37 in the afternoon. North wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
