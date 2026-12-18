@@ -2,7 +2,7 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Mostly clear, with a low around 26. Northwest wind 0 to 3 mph.<br></div>
+         <h3>Tonight</h3>Mostly clear, with a low around 25. West northwest wind around 1 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
