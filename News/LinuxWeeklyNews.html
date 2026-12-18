@@ -38,6 +38,7 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1115151/" title="See Description">Nocera: BlueZ news 2026</a></li>
 <li><a href="#https://lwn.net/Articles/1113183/" title="See Description">[$] Git prepares for its 3.0 release</a></li>
 <li><a href="#https://lwn.net/Articles/1115134/" title="See Description">Linux Mint 27 released</a></li>
 <li><a href="#https://lwn.net/Articles/1115133/" title="See Description">Security updates for Friday</a></li>
@@ -52,10 +53,52 @@
 <li><a href="#https://lwn.net/Articles/1114207/" title="See Description">Kdenlive 26.12 released</a></li>
 <li><a href="#https://lwn.net/Articles/1114185/" title="See Description">Local privilege escalation via AccountsService and shadow-utils</a></li>
 <li><a href="#https://lwn.net/Articles/1112695/" title="See Description">[$] Cancellation support in BPF</a></li>
-<li><a href="#https://lwn.net/Articles/1114183/" title="See Description">Security updates for Tuesday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1115151/"></a></td></tr>
+<tr><td><div class="date"><tt>Fri, 18 Dec 2026 19:36:24 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115151/" title="https://lwn.net/Articles/1115151/">Nocera: BlueZ news 2026</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Bastien Nocera has written a <a
+href="https://www.hadess.net/2026/11/bluez-news-2026.html">blog post</a> about
+some of the things he's been working on for the <a
+href="https://bluez.github.io/">BlueZ</a> Linux Bluetooth stack, as well as
+what's next. He notes the trouble the project has had with the old .org domain
+for the BlueZ project, working to move to the <a
+href="https://mesonbuild.com/">Meson build system</a>, documentation
+improvements, and looking to integrate Rust code. He also hopes to expand the
+"<q>inner maintainer circle</q>" of the project:</p>
+
+<blockquote class="bq">
+<p>If your company is a member of the Bluetooth SIG and you have a vested
+interest in bluez, make yourself known on the <a
+href="https://join.slack.com/t/bluezorg/shared_invite/zt-opurnyz7-QbHRp5mxxezDcQSQrHFybw">BlueZ
+Slack</a>. We're also looking to start a separate meeting and discussion channel
+on that same Slack space for core contributors from the community regardless of
+company affiliation or employment status.</p>
+
+<p>The second one would be to try and modernise our development practices. We've
+had a lot of problems either getting contributions in the first place (setting
+up git-send-email is a bit of a chore, especially if you thought the project's
+presence on GitHub meant you could contribute there) or following-up past the
+first patch submission. It's not uncommon for maintainers to clean up
+contributions before integrating them, but the e-mail review queue makes it more
+difficult to resurface interesting contributions that just need a tiny push
+versus patchsets that require extensive work.</p>
+
+<p>It's not impossible that we switch bluez (just the user-space side) to a
+forge, likely GitHub because of our use of its security advisory handling. We
+might be able to switch to <a
+href="https://gitlab.freedesktop.org/">Freedesktop.org's gitlab instance</a>,
+bringing us closer to related projects like PipeWire, but we would need a
+long-term sponsor for the CI pipeline machines, so don't hesitate to reach out
+if it's something your company would be interested in providing.</p>
+</blockquote>
+
+<p></p></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1113183/"></a></td></tr>
 <tr><td><div class="date"><tt>Fri, 18 Dec 2026 14:53:37 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -304,14 +347,6 @@ release resources held by BPF programs, opening the possibility of such programs
 being canceled in more circumstances than is currently possible, but also
 introduces a security restriction on how such programs can be loaded.
 </p>
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1114183/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 15 Dec 2026 14:18:49 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114183/" title="https://lwn.net/Articles/1114183/">Security updates for Tuesday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (dbus, grafana, and python-dns), <b>Debian</b> (gst-plugins-bad1.0 and network-manager-sstp), <b>Fedora</b> (abrt, baresip, freeipa, libre, libtevent, mariadb-connector-odbc, mediawiki, mingw-expat, mingw-glib2, mingw-LibRaw, mingw-python3, postgresql16-postgis, postgresql17-postgis, postgresql18-postgis, python-lxml-html-clean, python-pycryptodomex, rclone, rust-app-store-connect, rust-apple-flat-package, rust-apple-xar, rust-cpio-archive, rust-cryptographic-message-syntax, rust-x509-certificate, samba, and xen), <b>Mageia</b> (fltk, fontconfig, freeradius, kernel-linus, mtools, nodejs, perl-Crypt-PasswdMD5, python-certifi, python-urllib3, qtox, rpcbind, tomcat, and wireshark), <b>Oracle</b> (aspell, dbus, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, kernel, mariadb:10.11, podman, python-urllib3, ruby:2.5, and unbound), <b>Red Hat</b> (dbus, dovecot, expat, freeradius, freerdp, gawk, gcc, ghostscript, gnupg2, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, json-glib, kernel, libfontenc, mariadb:10.11, openssh, osbuild-composer, podman, postgresql:15, postgresql:18, python-dns, python-urllib3, redis:6, rpm, sqlite, unbound, and xorg-x11-server), <b>Slackware</b> (krb5), <b>SUSE</b> (alloy, apache2-mod_perl, AppStream, azure-storage-azcopy, busybox, clamav, cloud-init, cockpit, containerd, corosync, crun, cryptsetup, cups, cyrus-sasl, dhcp, diffutils, dpdk, efivar, eog, expat, firefox, gcc13, gdm, gegl, glib-networking, gnutls, google-osconfig-agent, grub2, haproxy, hivex, ImageMagick, iperf, libblockdev, libeot, libgpg-error, libheif, libical, libraw, libselinux, libslirp, libsolv, libzypp, zypper, libvisio, libxml2, libyang, nfs-utils, nodejs20, open-iscsi, open-vm-tools, openssl-3, patch, perl-Net-Server, policycoreutils, poppler, popt, postgresql-jdbc, psqlODBC, python, python-configobj, python-Django, python-dulwich, python-grpcio, python-oauthlib, python-Pillow, python-pyasn1, python-urwid, python3, python3-base, python3-doc, python310, python311, python313, python36, rsyslog, samba, sssd, systemd, terraform-provider-susepubliccloud, tiff, tomcat, xdg-desktop-portal, zchunk, zstd, and zvbi), and <b>Ubuntu</b> (binutils, cloud-init, game-music-emu, gcc-11, gcc-12, libva, mbedtls, nginx, opencv, puppet, rust-coreutils, uriparser, and wavpack).
 </blockquote></blockquote></div></td></tr>
 </table>
 </body>
