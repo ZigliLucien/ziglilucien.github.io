@@ -2,20 +2,17 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Mostly clear, with a low around 26. South southwest wind around 1 mph.<br></div>
-   </p>
-   <p>
-      <div style="font-size:120%">
-         <h3>Saturday</h3>Sunny. High near 46, with temperatures falling to around 44 in the afternoon. South southwest wind 1 to 12 mph, with gusts
+         <h3>Today</h3>Sunny. High near 46, with temperatures falling to around 44 in the afternoon. South southwest wind 1 to 12 mph, with gusts
          as high as 24 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday Night</h3>Mostly clear, with a low around 34. South southwest wind around 9 mph.<br></div>
+         <h3>Tonight</h3>Mostly clear, with a low around 34. South southwest wind around 9 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>Sunny, with a high near 55. South southwest wind around 12 mph, with gusts as high as 21 mph.<br></div>
+         <h3>Sunday</h3>Sunny. High near 55, with temperatures falling to around 52 in the afternoon. South southwest wind around 12 mph, with gusts
+         as high as 21 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -58,5 +55,9 @@
    <p>
       <div style="font-size:120%">
          <h3>Christmas Day</h3>Sunny, with a high near 38. West southwest wind 5 to 9 mph.<br></div>
+   </p>
+   <p>
+      <div style="font-size:120%">
+         <h3>Friday Night</h3>Mostly clear, with a low around 23. Southwest wind around 3 mph.<br></div>
    </p>
 </div>
