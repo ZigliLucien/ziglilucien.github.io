@@ -38,6 +38,7 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1115194/" title="See Description">Stable kernel for Sunday with one fix</a></li>
 <li><a href="#https://lwn.net/Articles/1115166/" title="See Description">Stable kernels for Saturday</a></li>
 <li><a href="#https://lwn.net/Articles/1115151/" title="See Description">Nocera: BlueZ news 2026</a></li>
 <li><a href="#https://lwn.net/Articles/1113183/" title="See Description">[$] Git prepares for its 3.0 release</a></li>
@@ -52,10 +53,21 @@
 <li><a href="#https://lwn.net/Articles/1114418/" title="See Description">A Gentle Introduction to Xenomai (Sigma Star)</a></li>
 <li><a href="#https://lwn.net/Articles/1114412/" title="See Description">Security updates for Wednesday</a></li>
 <li><a href="#https://lwn.net/Articles/1114207/" title="See Description">Kdenlive 26.12 released</a></li>
-<li><a href="#https://lwn.net/Articles/1114185/" title="See Description">Local privilege escalation via AccountsService and shadow-utils</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1115194/"></a></td></tr>
+<tr><td><div class="date"><tt>Sun, 20 Dec 2026 17:40:20 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115194/" title="https://lwn.net/Articles/1115194/">Stable kernel for Sunday with one fix</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Greg Kroah-Hartman has announced the release of the <a
+href="https://lwn.net/Articles/1115192/">6.18.70</a> stable kernel update. This update <a
+href="https://lwn.net/ml/all/2026122017-jackal-earwig-87f1@gregkh/">reverts two
+commits</a> that were found to <a
+href="https://lwn.net/ml/all/ayfMlkuF8_AEwBTu@fysh.org/">cause problems with
+ping</a>. Affected users should upgrade.</p></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1115166/"></a></td></tr>
 <tr><td><div class="date"><tt>Sat, 19 Dec 2026 20:00:46 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -318,29 +330,6 @@ href="https://kdenlive.org/news/releases/26.12.0/#full-changelog">changelog</a>
 for a full summary of all that's new in this release.</p>
 
 <p></p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1114185/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 15 Dec 2026 14:56:23 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114185/" title="https://lwn.net/Articles/1114185/">Local privilege escalation via AccountsService and shadow-utils</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>Alejandro Colomar has <a
-href="https://lists.sr.ht/~hallyn/shadow/%3CayEjuFdYT7j0_IQ_@devuan%3E">announced</a>
-a local-privilege escalation (LPE) vulnerability in <a
-href="https://github.com/shadow-maint/shadow#shadow-utils">shadow-utils</a> when
-used with the <a
-href="https://wiki.freedesktop.org/Software/AccountsService/">AccountsService</a>
-D-Bus service.</p>
-
-<blockquote class="bq">
-<p>I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1,
-4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1.  Upgrade immediately if
-you're using AccountsService (quite likely, these days), and consider
-upgrading soon if you're not.</p>
-
-<p>The bug that enables this LPE is decades old, so you can assume your
-version of shadow-utils is vulnerable.</p>
-</blockquote></blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
