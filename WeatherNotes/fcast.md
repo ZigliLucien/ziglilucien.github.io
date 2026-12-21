@@ -2,21 +2,17 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Mostly clear. Low around 37, with temperatures rising to around 39 overnight. Southwest wind around 3 mph.<br></div>
+         <h3>Today</h3>Sunny. High near 58, with temperatures falling to around 55 in the afternoon. South southwest wind 2 to 9 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Monday</h3>Sunny. High near 58, with temperatures falling to around 55 in the afternoon. South southwest wind 2 to 9 mph.<br></div>
-   </p>
-   <p>
-      <div style="font-size:120%">
-         <h3>Monday Night</h3>Partly cloudy. Low around 47, with temperatures rising to around 49 overnight. South wind 8 to 13 mph, with gusts as high
+         <h3>Tonight</h3>Partly cloudy. Low around 47, with temperatures rising to around 49 overnight. South wind 8 to 13 mph, with gusts as high
          as 23 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday</h3>A chance of rain showers after 4pm. Partly sunny, with a high near 61. South wind around 15 mph, with gusts as high as 25
-         mph. Chance of precipitation is 50%.<br></div>
+         <h3>Tuesday</h3>A chance of rain showers after 4pm. Partly sunny. High near 61, with temperatures falling to around 59 in the afternoon. South
+         wind around 15 mph, with gusts as high as 25 mph. Chance of precipitation is 50%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -31,7 +27,7 @@
    <p>
       <div style="font-size:120%">
          <h3>Wednesday Night</h3>A slight chance of rain showers before 9pm, then a slight chance of snow showers between 9pm and midnight. Mostly cloudy,
-         with a low around 26. West wind 12 to 18 mph, with gusts as high as 32 mph.<br></div>
+         with a low around 26. West wind 12 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 20%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -60,5 +56,9 @@
    <p>
       <div style="font-size:120%">
          <h3>Sunday</h3>Sunny, with a high near 45. Northwest wind 2 to 6 mph.<br></div>
+   </p>
+   <p>
+      <div style="font-size:120%">
+         <h3>Sunday Night</h3>Mostly clear, with a low around 28. West northwest wind around 2 mph.<br></div>
    </p>
 </div>
