@@ -38,6 +38,7 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1115143/" title="See Description">The 7.4 kernel has been released</a></li>
 <li><a href="#https://lwn.net/Articles/1115194/" title="See Description">Stable kernel for Sunday with one fix</a></li>
 <li><a href="#https://lwn.net/Articles/1115166/" title="See Description">Stable kernels for Saturday</a></li>
 <li><a href="#https://lwn.net/Articles/1115151/" title="See Description">Nocera: BlueZ news 2026</a></li>
@@ -52,10 +53,40 @@
 <li><a href="#https://lwn.net/Articles/1112333/" title="See Description">[$] Late-bound argument defaults for Python</a></li>
 <li><a href="#https://lwn.net/Articles/1114418/" title="See Description">A Gentle Introduction to Xenomai (Sigma Star)</a></li>
 <li><a href="#https://lwn.net/Articles/1114412/" title="See Description">Security updates for Wednesday</a></li>
-<li><a href="#https://lwn.net/Articles/1114207/" title="See Description">Kdenlive 26.12 released</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1115143/"></a></td></tr>
+<tr><td><div class="date"><tt>Sun, 20 Dec 2026 21:16:49 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115143/" title="https://lwn.net/Articles/1115143/">The 7.4 kernel has been released</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Linus has <a href="https://lwn.net/Articles/1115195/">released the 7.4 kernel</a>.
+"<q>Ok, a pretty big final week to cap off a big release</q>".  This
+release was a record breaker on many fronts; it brought in nearly 24,000
+non-merge changesets from nearly 3,500 contributors, over 1,000 of whom
+were first-time contributors.
+<p>
+Significant changes in this release include:
+a couple of new <a
+href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c73c0e243836d5dfd1c617f73b6003b1ad40b2d1"><tt>close_range()</tt>
+options</a>,
+support for <a href="https://lwn.net/Articles/994322/">lazy preemption</a> and <a
+href="https://lwn.net/Articles/953438/">proxy execution</a> in sched-ext
+schedulers,
+the <a href="https://lwn.net/Articles/1090381/">steal-time-based governor</a> for
+virtual-machine scheduling,
+<a href="https://lwn.net/Articles/1076121/">improved loop verification</a> for BPF
+programs,
+the <a
+href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=819d5963879630cde5811b14f29514e7ea457229">TCP
+ROCCET</a> congestion-control algorithm,
+and a vast number of fixes.  See the LWN merge-window summaries 
+(<a href="https://lwn.net/Articles/1101211/">part&#160;1</a>, <a
+href="https://lwn.net/Articles/1102739/">part&#160;2</a>) and <a
+href="https://kernelnewbies.org/Linux_7.4">the KernelNewbies 7.4 page</a>
+for details.</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1115194/"></a></td></tr>
 <tr><td><div class="date"><tt>Sun, 20 Dec 2026 17:40:20 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -298,38 +329,6 @@ Richard Weinberger</a> about the Xenomai realtime system.
 </div></td></tr>
 <tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3), <b>Debian</b> (bluez, linux-6.12, shadow, and wpa), <b>Fedora</b> (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs), <b>Oracle</b> (bluez, dbus, expat, git-lfs, gnupg2, grafana, gstreamer1-plugins-good, kernel, podman, python-dns, rpm, thunderbird, and unbound), <b>Red Hat</b> (git-lfs, go-fdo-client, go-fdo-server, host-metering, ignition, nodejs:22, nodejs:24, nodejs:26, osbuild-composer, and sqlite), <b>Slackware</b> (shadow), <b>SUSE</b> (apache2, apache2-mod_auth_mellon, AppStream, binutils, c-ares, ccache, clamav, cockpit, containerd, cups, curl, efivar, expat, ffmpeg-7, fltk, frr, gcc16, gdm, git, glib-networking, glibc, go1.26, go1.27, google-guest-agent, google-extension-manager, protoc-gen- go-grpc, protoc-gen-go, gpgme, grub2, gssproxy, helm, hivex, ImageMagick, krb5, libblockdev, libgpg-error, libical, libjxl, libraw, librelp, libsemanage, libslirp, libsolv, libzypp, zypper, libsoup, libtirpc, libXfont2, libxml2, libyang, net-snmp, nfs-utils, nginx, nodejs22, ongres-scram, ongres-stringprep, postgresql-jdbc, openCryptoki, openssl-3, patch, perl-Convert-ASN1, policycoreutils, poppler, postgresql-jdbc, python-configobj, python-dnspython, python-oauthlib, python-pyasn1, python-pymongo, python-ruff, python-scp, python-setuptools, raptor, rpm, samba, sccache, shadow, skopeo, sqlite3, sssd, sudo, thunderbird, tomcat10, tomcat11, tree-sitter, vexctl, and zstd), and <b>Ubuntu</b> (axis, bzip2, dpkg, gdcm, hplip, libbpf, lua5.1, openrefine, pango1.0, patch, perl, python-certbot, sudo, unrar-nonfree, uriparser, varnish, wget, and xdg-dbus-proxy).
 </blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1114207/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 15 Dec 2026 19:11:27 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114207/" title="https://lwn.net/Articles/1114207/">Kdenlive 26.12 released</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p><a href="https://kdenlive.org/news/releases/26.12.0/">Version 26.12</a> of
-the <a href="https://kdenlive.org/">Kdenlive</a> video editor has been released.</p>
-
-<blockquote class="bq">
-<p>Continuing the focus on stability, which has become a tradition in 2026, the
-team fixed 32 crashes and many bugs. This release comes with a lot of
-under-the-hood work, including code refactoring covering action management,
-project and file handling, audio processing, and monitor overlays as well as
-improvements to performance and resource usage optimizations. Special attention
-has been given to timeline reliability addressing many edge case scenarios in
-clip grouping, mixes, ripple editing, clip insertion, clip resizing, subtitles,
-and undo/redo. These all prevent incorrect clip positioning, broken group
-relationships, inconsistent mixes, and other issues when combining many timeline
-operations. Many new contributors joined in the recent months, thanks to
-everyone who made this release possible.</p>
-
-<p>26.12.0 also contains fixes for two security issues that were reported and fixed
-by Acts 1631. These vulnerabilites were both happening when opening malicious
-project files, leading to possible data loss or arbitrary code execution.</p>
-</blockquote>
-
-<p>See the <a
-href="https://kdenlive.org/news/releases/26.12.0/#full-changelog">changelog</a>
-for a full summary of all that's new in this release.</p>
-
-<p></p></blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
