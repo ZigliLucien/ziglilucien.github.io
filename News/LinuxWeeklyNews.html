@@ -38,6 +38,8 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1115634/" title="See Description">OpenWrt 25.12.7 fixes critical vulnerability</a></li>
+<li><a href="#https://lwn.net/Articles/1115628/" title="See Description">Git 2.98.0 released</a></li>
 <li><a href="#https://lwn.net/Articles/1114209/" title="See Description">[$] Some 7.4 kernel development statistics</a></li>
 <li><a href="#https://lwn.net/Articles/1115620/" title="See Description">Darktable 5.8.0 released</a></li>
 <li><a href="#https://lwn.net/Articles/1115619/" title="See Description">Security updates for Monday</a></li>
@@ -51,11 +53,43 @@
 <li><a href="#https://lwn.net/Articles/1114741/" title="See Description">Systemd v263 released</a></li>
 <li><a href="#https://lwn.net/Articles/1112005/" title="See Description">[$] The trouble with FUSE mounts in user namespaces</a></li>
 <li><a href="#https://lwn.net/Articles/1114733/" title="See Description">X.Org Xservers 26.1.0 released</a></li>
-<li><a href="#https://lwn.net/Articles/1114731/" title="See Description">Security updates for Thursday</a></li>
-<li><a href="#https://lwn.net/Articles/1112856/" title="See Description">[$] LWN.net Weekly Edition for December 17, 2026</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1115634/"></a></td></tr>
+<tr><td><div class="date"><tt>Mon, 21 Dec 2026 19:48:17 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115634/" title="https://lwn.net/Articles/1115634/">OpenWrt 25.12.7 fixes critical vulnerability</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p><a
+href="https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000092.html">Version
+25.12.7</a> of the OpenWrt router distribution has been released. This release
+addresses a number of security problems, including a flaw in the <a href="https://openwrt.org/docs/guide-user/services/webserver/http.uhttpd">uHTTPd</a> web server
+that would allow anyone who can reach the web interface to run commands as root
+without authentication. OpenWrt's default firewall settings block access to
+uHTTPd from the WAN, but any attacker with access to the LAN or another network
+allowed to reach the web interface could run commands as root. There are also
+fixes for vulnerabilities in several other components; see the release notes for
+a full list. Updating is strongly recommended.</p></blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1115628/"></a></td></tr>
+<tr><td><div class="date"><tt>Mon, 21 Dec 2026 18:07:43 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115628/" title="https://lwn.net/Articles/1115628/">Git 2.98.0 released</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Git maintainer Junio Hamano has <a
+href="https://lwn.net/ml/all/xmqqa4lya7or.fsf%40gitster.g/">announced</a>
+Git&#160;2.98.0, which includes contributions from 161 people&mdash;83 of whom are
+first-time contributors. A few of the notable changes include the addition of a
+<tt>squash</tt> subcommand for <tt>git&#160;history</tt>, a new <a
+href="https://git-scm.com/docs/gittutorial">Git tutorial</a> written by <a
+href="https://jvns.ca/">Julia Evans</a>, more consistent command-line
+interfaces, and more. See the announcement for full details.</p>
+
+<p>Astute readers may have noticed the version bump from Git&#160;2.56.x to
+2.98.0; the project is <a href="https://lwn.net/Articles/1113183/">preparing for
+the long-awaited&#160;3.0 release</a> in 2027.</p></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1114209/"></a></td></tr>
 <tr><td><div class="date"><tt>Mon, 21 Dec 2026 15:19:30 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -298,29 +332,6 @@ Xwayland</a> include defaulting to the output resolution in rootful fullscreen
 mode, support for the Wayland system-bell protocol, and more.</p>
 
 <p></p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1114731/"></a></td></tr>
-<tr><td><div class="date"><tt>Thu, 17 Dec 2026 14:07:47 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114731/" title="https://lwn.net/Articles/1114731/">Security updates for Thursday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (389-ds-base, cifs-utils, dbus, evince, expat, fontforge, freerdp, gnupg2, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, image-builder, iperf3, kernel, kernel-rt, libreswan, mod_md, mod_security, oci-delta, patch, podman, python-dns, redis:6, rpm, thunderbird, unbound, webkit2gtk3, and xorg-x11-server-Xwayland), <b>Debian</b> (ark, kernel, puppetserver, samba, shadow, and strongswan), <b>Fedora</b> (antiword, compat-gpgme124, dnf5, dnsdist, dokuwiki, httpd, libcdio, libtpms, mariadb-connector-c, NetworkManager-ssh, perl-Error, perl-libnet, polkit, python-soupsieve, python3-docs, python3.14, python3.15, and sgx-pccs), <b>Mageia</b> (admesh, apache, curl, efivar, erlang, freerdp, gdal, libreoffice, mingw-dbus, openexr, packages, python-orjson, sbc, schismtracker, sqlite3, weechat, and xz), <b>Oracle</b> (.NET 11.0, 389-ds-base, cockpit-appstream, emacs, expat, fontforge, freerdp, git-lfs, glib2, glibc, golang, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, iperf3, kernel, maven:3.8, mod_md, mod_security, patch, php:8.4, python-dns, redis:6, redis:7, rsyslog, thunderbird, and webkit2gtk3), <b>Red Hat</b> (vim), <b>SUSE</b> (amazon-ecs-init, apache2-mod_auth_mellon, c-ares, containerized-data-importer1.65, containerized-data-importer1.66, cyrus-sasl, dhcp, dnsmasq, expat, firefox, fluidsynth, gcc15, gegl, glib-networking, gpgme, gradle, gradle-bootstrap, grafana, headscale, helm, jfrog-cli, krb5, kubernetes, libgpg-error, libheif, libical, libmupdf28_6, libnetpbm-devel, librecad, librelp, libselinux, libsemanage, libsoup, libstoragemgmt, libtirpc, libvirt, libvisio, mariadb104, net-snmp, nm-configurator, nodejs22, openssh, packagekit, patool, perl-Data-Dump-Streamer, perl-Net-DNS, policycoreutils, poppler, postgresql14, postgresql15, protoc-gen-go-grpc, python-anyio, python-configobj, python-httpx, sdbootutil, sssd, tiff, util-linux, and zstd), and <b>Ubuntu</b> (avahi, commons-text, deepdiff, elfutils, fast-cpp-csv-parser, fex, gdk-pixbuf, gstreamer1.0, jpeg-xl, kernel, libgd2, libgeotiff, libhtml-gumbo-perl, libpgobject-util-dbadmin-perl, libtoxcore, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, lua-bitop, mawk, neatvnc, node-deep-extend, node-ejs, node-extend, node-getobject, node-growl, node-macaddress, node-mixin-deep, password-store, pkgconf, pydicom, pydrive2, python-idna, python-kafka, python-kdcproxy, python-keystonemiddleware, python-matrix-nio, python-pip, python-semver, python-sh, python-wcmatch, python3.12, recon-ng, redis, rmysql, rope, rrdtool, rsync, ruby-asciidoctor-include-ext, ruby-commonmarker, setuptools, shadow, sssd, tintin++, tomb, tomcat9, tomcat10, tomcat11, uglifyjs, and vim).
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1112856/"></a></td></tr>
-<tr><td><div class="date"><tt>Thu, 17 Dec 2026 00:15:32 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1112856/" title="https://lwn.net/Articles/1112856/">[$] LWN.net Weekly Edition for December 17, 2026</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Inside this week's LWN.net Weekly Edition:
-        <p>
-        <ul>
-<li> <a href="https://lwn.net/Articles/1112856/">Front</a>: openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems.
-            <li> <a href="https://lwn.net/Articles/1112858/">Briefs</a>: shadow-utils security; Home Assistant security; OpenWrt security policy; Xenomai explanation; Fedora elections; Kdenlive 26.12; Quote; ...
-            <li> <a href="https://lwn.net/Articles/1112859/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
-            </ul>
-
-        </blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
