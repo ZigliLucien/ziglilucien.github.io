@@ -2,8 +2,8 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Today</h3>Partly sunny. High near 61, with temperatures falling to around 59 in the afternoon. South wind 10 to 15 mph, with gusts as
-         high as 26 mph.<br></div>
+         <h3>Today</h3>Partly sunny. High near 61, with temperatures falling to around 59 in the afternoon. South wind around 15 mph, with gusts
+         as high as 26 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
