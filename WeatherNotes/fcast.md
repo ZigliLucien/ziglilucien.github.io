@@ -3,18 +3,18 @@
    <p>
       <div style="font-size:120%">
          <h3>Today</h3>Showers and thunderstorms before 2pm. Mostly cloudy. High near 64, with temperatures falling to around 51 in the afternoon.
-         South southwest wind 3 to 18 mph, with gusts as high as 31 mph. Chance of precipitation is 90%.<br></div>
+         Southwest wind 7 to 18 mph, with gusts as high as 31 mph. Chance of precipitation is 90%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
          <h3>Tonight</h3>A slight chance of rain showers before 7pm, then a chance of snow showers. Mostly cloudy. Low around 26, with temperatures
-         rising to around 28 overnight. West wind 10 to 17 mph, with gusts as high as 31 mph. Chance of precipitation is 20%. Little
+         rising to around 28 overnight. West wind 10 to 17 mph, with gusts as high as 30 mph. Chance of precipitation is 30%. Little
          or no snow accumulation expected.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>A slight chance of snow showers before 3pm. Partly sunny, with a high near 34. West southwest wind 9 to 14 mph, with gusts
-         as high as 23 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.<br></div>
+         <h3>Thursday</h3>Mostly cloudy, with a high near 34. West wind 9 to 14 mph, with gusts as high as 23 mph. Chance of precipitation is 20%. New
+         snow accumulation of less than half an inch possible.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
