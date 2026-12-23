@@ -38,6 +38,10 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1115141/" title="See Description">[$] 25 years of iterables and iterators in Python</a></li>
+<li><a href="#https://lwn.net/Articles/1116171/" title="See Description">Larson: How does your timezone affect CVE dwell times?</a></li>
+<li><a href="#https://lwn.net/Articles/1116170/" title="See Description">Security updates for Wednesday</a></li>
+<li><a href="#https://lwn.net/Articles/1115828/" title="See Description">Two stable kernels to spread holiday cheer</a></li>
 <li><a href="#https://lwn.net/Articles/1115798/" title="See Description">Unpatched vulnerability affecting Forgejo instances</a></li>
 <li><a href="#https://lwn.net/Articles/1115788/" title="See Description">Zotero 11 released</a></li>
 <li><a href="#https://lwn.net/Articles/1114205/" title="See Description">[$] Finding human contributors in the age of LLMs</a></li>
@@ -49,13 +53,72 @@
 <li><a href="#https://lwn.net/Articles/1114209/" title="See Description">[$] Some 7.4 kernel development statistics</a></li>
 <li><a href="#https://lwn.net/Articles/1115620/" title="See Description">Darktable 5.8.0 released</a></li>
 <li><a href="#https://lwn.net/Articles/1115619/" title="See Description">Security updates for Monday</a></li>
-<li><a href="#https://lwn.net/Articles/1115143/" title="See Description">The 7.4 kernel has been released</a></li>
-<li><a href="#https://lwn.net/Articles/1115194/" title="See Description">Stable kernel for Sunday with one fix</a></li>
-<li><a href="#https://lwn.net/Articles/1115166/" title="See Description">Stable kernels for Saturday</a></li>
-<li><a href="#https://lwn.net/Articles/1115151/" title="See Description">Nocera: BlueZ news 2026</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1115141/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 23 Dec 2026 14:38:37 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115141/" title="https://lwn.net/Articles/1115141/">[$] 25 years of iterables and iterators in Python</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>In Python, <tt>for</tt> loops, list comprehensions, tuple unpacking, and <a href="https://docs.python.org/3/reference/expressions.html#iterable-unpacking">iterable unpacking with <tt>*</tt></a> all rely on the iterator protocol.
+And yet, introductory Python courses rarely teach it.
+This is a testament to the iterator protocol's success: for the most part, Python users can happily use <tt>for</tt> loops without needing to understand the iterators that power them.
+The protocol shipped with <a href="https://lwn.net/2002/0103/a/python-2.2.php3">Python
+2.2</a> in December 2001, and its design helps explain the prevalence of looping helpers, such as <a href="https://docs.python.org/3/library/functions.html#enumerate"><tt>enumerate()</tt></a> and <a href="https://docs.python.org/3/library/functions.html#reversed"><tt>reversed()</tt></a>, in Python.
+The iterator protocol's design also involved tradeoffs, some of which still surprise Python programmers today.
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1116171/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 23 Dec 2026 14:37:56 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1116171/" title="https://lwn.net/Articles/1116171/">Larson: How does your timezone affect CVE dwell times?</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Seth Larson, security developer-in-residence for the Python Software
+Foundation, has written an <a
+href="https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times">interesting
+blog post</a> looking at the "dwell times" for vulnerabilities&mdash;the time
+between the publication of a CVE and the start of the next work period in a time
+zone.</p>
+
+<blockquote class="bq">
+<p><strong>Don't publish vulnerabilities on Friday or Saturday</strong>, they represent
+the highest discrepancy between timezones. Especially not Friday: some regions
+will get time to work before the weekend, and other timezones will have already
+started their weekend.</p>
+
+<p><strong>Do publish vulnerabilities on Monday, Tuesday, Wednesday, and
+Thursday</strong>. "<a href="https://en.wikipedia.org/wiki/Patch_Tuesday">Patch
+Tuesday</a>" is optimal for a reason, these days have lower discrepancies
+between timezones.</p>
+</blockquote>
+
+<p>It may or may not be possible to follow Larson's advice for any given
+vulnerability, but it may be helpful to consider the timing for users around the
+world.</p>
+
+<p></p></blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1116170/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 23 Dec 2026 14:11:12 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1116170/" title="https://lwn.net/Articles/1116170/">Security updates for Wednesday</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd), <b>Debian</b> (crash, djangorestframework, lemonldap-ng, linux-6.12, network-manager-sstp, and python-eventlet), <b>Fedora</b> (0install, alt-ergo, apron, brltty, coccinelle, dotnet10.0, dotnet11.0, firefox, flocq, frama-c, freetennis, gappalib-coq, guestfs-tools, haxe, hevea, hivex, kalzium, kf5-sonnet, lem, libguestfs, libnbd, libopenmpt, linux-sgx, nbdkit, not-ocamlfind, ocaml, ocaml-afl-persistent, ocaml-alcotest, ocaml-astring, ocaml-atd, ocaml-augeas, ocaml-b0, ocaml-base, ocaml-base64, ocaml-benchmark, ocaml-bin-prot, ocaml-biniou, ocaml-bisect-ppx, ocaml-bos, ocaml-bstr, ocaml-bytesrw, ocaml-cairo, ocaml-calendar, ocaml-camlbz2, ocaml-camlidl, ocaml-camlimages, ocaml-camlp-streams, ocaml-camlp5, ocaml-camlp5-buildscripts, ocaml-camlpdf, ocaml-camomile, ocaml-capitalization, ocaml-checkseum, ocaml-cinaps, ocaml-cmdliner, ocaml-compiler-libs-janestreet, ocaml-cpdf, ocaml-cppo, ocaml-crowbar, ocaml-cryptokit, ocaml-csexp, ocaml-csv, ocaml-ctypes, ocaml-cudf, ocaml-curl, ocaml-curses, ocaml-dbus, ocaml-decompress, ocaml-domain-name, ocaml-dose3, ocaml-dune, ocaml-easy-format, ocaml-expat, ocaml-extlib, ocaml-facile, ocaml-fieldslib, ocaml-fileutils, ocaml-findlib, ocaml-fmt, ocaml-fpath, ocaml-gen, ocaml-gettext, ocaml-graphics, ocaml-gsl, ocaml-integers, ocaml-intrinsics-kernel, ocaml-jane-street-headers, ocaml-jsonm, ocaml-jst-config, ocaml-lablgl, ocaml-lablgtk, ocaml-lablgtk3, ocaml-labltk, ocaml-lacaml, ocaml-lambda-term, ocaml-libvirt, ocaml-linenoise, ocaml-logs, ocaml-luv, ocaml-lwt, ocaml-mccs, ocaml-mdx, ocaml-menhir, ocaml-merlin, ocaml-mew, ocaml-mew-vi, ocaml-mlgmpidl, ocaml-mlmpfr, ocaml-monolith, ocaml-mtime, ocaml-mysql, ocaml-num, ocaml-obuild, ocaml-ocamlbuild, ocaml-ocamlgraph, ocaml-ocamlnet, ocaml-ocp-indent, ocaml-ocplib-endian, ocaml-ocplib-simplex, ocaml-omake, ocaml-omd, ocaml-opam-0install-cudf, ocaml-opam-file-format, ocaml-optint, ocaml-ounit, ocaml-out-channel-redirect, ocaml-parmap, ocaml-parsexp, ocaml-patch, ocaml-pcre2, ocaml-perl4caml, ocaml-postgresql, ocaml-pp, ocaml-pprint, ocaml-ppx-assert, ocaml-ppx-base, ocaml-ppx-bench, ocaml-ppx-bin-prot, ocaml-ppx-cold, ocaml-ppx-compare, ocaml-ppx-custom-printf, ocaml-ppx-derivers, ocaml-ppx-deriving, ocaml-ppx-deriving-yaml, ocaml-ppx-deriving-yojson, ocaml-ppx-enumerate, ocaml-ppx-expect, ocaml-ppx-fields-conv, ocaml-ppx-globalize, ocaml-ppx-hash, ocaml-ppx-here, ocaml-ppx-inline-test, ocaml-ppx-let, ocaml-ppx-optcomp, ocaml-ppx-sexp-conv, ocaml-ppx-stable-witness, ocaml-ppx-variants-conv, ocaml-ppx_devtools, ocaml-ppxlib, ocaml-ppxlib-jane, ocaml-psmt2-frontend, ocaml-ptmap, ocaml-pyml, ocaml-qcheck, ocaml-qtest, ocaml-re, ocaml-react, ocaml-res, ocaml-result, ocaml-rresult, ocaml-SDL, ocaml-sedlex, ocaml-sexplib, ocaml-sexplib0, ocaml-sha, ocaml-spdx-licenses, ocaml-sqlite, ocaml-ssl, ocaml-stdcompat, ocaml-stdio, ocaml-stdlib-random, ocaml-store, ocaml-swhid-core, ocaml-tar, ocaml-testo, ocaml-time-now, ocaml-topkg, ocaml-trie, ocaml-unionfind, ocaml-uucd, ocaml-uucp, ocaml-uunf, ocaml-uuseg, ocaml-uutf, ocaml-variantslib, ocaml-version, ocaml-xml-light, ocaml-xmlm, ocaml-xmlrpc-light, ocaml-yaml, ocaml-yamlx, ocaml-yojson, ocaml-zarith, ocaml-zed, ocaml-zip, ocaml-zmq, ocamlify, ocamlmod, opam, perl-Net-SSLeay, planets, plplot, prooftree, prusa-slicer, python-aiohttp, python-configobj, rocq, rocq-stdlib, ser2net, supermin, unison, utop, virt-top, virt-v2v, why3, xen, z3, and zenon), <b>Mageia</b> (gstreamer1.0-plugins-bad, gstreamer1.0-plugins-base, and gstreamer1.0-plugins-good), <b>SUSE</b> (cockpit, cockpit-machines, cosign, distribution, dpkg, ffmpeg, freerdp, frr, glibc, google-extension-manager, google-guest-agent, json-glib, libmodulemd, librelp, libsndfile, libsoup, libssh, netpbm, open-vm-tools, openssh, perl, perl-Error, perl-File-Path, perl-Net-DNS, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, postgresql15, python-httpx, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-soupsieve, python-tornado6, python3, python311, python36, quagga, rsyslog, samba, shadow, strongswan, t1utils, tomcat, tomcat10, xdg-desktop-portal, and xen), and <b>Ubuntu</b> (libcaca, linux-nvidia-bos, and php5, php7.0, php7.2, php7.4).
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1115828/"></a></td></tr>
+<tr><td><div class="date"><tt>Wed, 23 Dec 2026 14:01:53 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115828/" title="https://lwn.net/Articles/1115828/">Two stable kernels to spread holiday cheer</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Greg Kroah-Hartman has announced the release of the <a
+href="https://lwn.net/Articles/1115829/">7.3.11</a> and <a
+href="https://lwn.net/Articles/1115833/">6.18.71</a> stable kernels. Each contains a number of
+important fixes throughout the tree. Users are encouraged to upgrade.</p>
+
+<p></p></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1115798/"></a></td></tr>
 <tr><td><div class="date"><tt>Tue, 22 Dec 2026 21:55:36 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -252,106 +315,6 @@ protocol</a>. See the release notes for a full list of changes.</p>
 </div></td></tr>
 <tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (php, php:7.4, and php:8.3), <b>Debian</b> (bubblewrap, chromium, davical, expat, fastnetmon, flatpak, ruby-graphql, symfony, and wordpress), <b>Fedora</b> (antiword, chromium, composer, dropbear, goaccess, golang, gosec, grub2, httpd, id3lib, kernel, knot, libcdio, mingw-djvulibre, moby-engine, NetworkManager, nextcloud, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, nodejs-cssnano, nodejs-cssnano-preset-advanced, perl-CPAN-Meta-YAML, perl-File-Path, perl-YAML-Tiny, pie, postgresql-odbc, python-urllib3, python-zstandard, python3.14, rclone, shadow-utils, staticcheck, and valgrind), <b>Mageia</b> (cups, libass, nginx, packages, perl-Email-Address-XS, php8.5, php8.4, postgis, re2c, samba, shadow-utils, smb4k, suricata, tomcat, and unbound), <b>Oracle</b> (evince, freerdp, glibc, go-toolset:ol8, grafana, kernel, kernel-uek, libreswan, libxml2, mod_security, postgresql-odbc, thunderbird, and tigervnc), <b>Red Hat</b> (kernel, kernel-rt, and samba), <b>Slackware</b> (kernel, krb5, and proftpd), <b>SUSE</b> (apache2, apache2-mod_auth_mellon, appstream, aws-nitro-enclaves-binaryblobs-upstream, c-ares, ccache, chromium, chromium-builddeps-crubit-20261030,, clamav, cockpit, coredns, criu, cups-filters, dhcp, dnsdist, dnsmasq, dpkg, emacs, erlang26, expat, ffmpeg-7, firefox, fltk, fluidsynth, frr, gcc15, gdm, gh, git-annex, glib-networking, glibc, gnome-podcasts, go-containerregistry, go1.26, go1.27, google-extension-manager, google-guest-agent, google-guest-agent, govulncheck-vulndb, gpgme, grub2, hashcat, helm, hivex, ImageMagick, imagemagick, iperf, json-glib, jupyter-nbconvert, kernel, keylime, krb5, libblockdev, libgpg-error, libheif, libical, libimobiledevice, libjxl, libmediainfo, librelp, libreoffice, libselinux, libsemanage, libsoup, libsoup2, libssh, libtirpc, libvirt, libvisio, libxfont2, libxls, libyang, mbedtls, minisat, ModemManager, net-snmp, netpbm, nginx, nm-configurator, ntfs-3g_ntfsprogs, nvidia-open-driver-g06-signed, openCryptoki, opencryptoki, openexr, openssh, openssl-3, openvpn, p11-kit, PackageKit, perl-convert-asn1, perl-cpanel-json-xs, perl-mime-tools, perl-spreadsheet-xlsx, perl-xml-libxml, php7, php8, policycoreutils, poppler, poppler, poppler-qt, poppler-qt5, postgresql-jdbc, postgresql16, postgresql17, protoc-gen-go-grpc, psqlodbc, putty, python-aiohttp, python-asyncssh, python-Authlib, python-authlib, python-configobj, python-django, python-feedparser, python-fsspec, python-graphql-core, python-httpx, python-Markdown, python-mistune, python-orjson, python-Pillow, python-pillow, python-pymongo, python-pypdf, python-reportlab, python-ruff, python-scp, python-tornado6, python-vobject, python-weasyprint, python310, python313-asyncssh, python313-nibabel, python313-PyMuPDF, python313-social-auth-core, raptor, re2c, rpm, rsyslog, rubygem-rails-html-sanitizer, samba, selinux-sandbox, shadow, shadowsocks-rust, shadowsocks-libev, spice, sqlmap, sssd, stgit, strongswan, sudo, thrift, tomcat, tomcat10, tomcat11, tree-sitter, trento and related packages, trivy, util-linux, vlc, xen, xmlgraphics-fop, xmlgraphics-batik,, xrdp, and zstd), and <b>Ubuntu</b> (krb5).
 </blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1115143/"></a></td></tr>
-<tr><td><div class="date"><tt>Sun, 20 Dec 2026 21:16:49 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115143/" title="https://lwn.net/Articles/1115143/">The 7.4 kernel has been released</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Linus has <a href="https://lwn.net/Articles/1115195/">released the 7.4 kernel</a>.
-"<q>Ok, a pretty big final week to cap off a big release</q>".  This
-release was a record breaker on many fronts; it brought in nearly 24,000
-non-merge changesets from nearly 3,500 contributors, over 1,000 of whom
-were first-time contributors.
-<p>
-Significant changes in this release include:
-a couple of new <a
-href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c73c0e243836d5dfd1c617f73b6003b1ad40b2d1"><tt>close_range()</tt>
-options</a>,
-support for <a href="https://lwn.net/Articles/994322/">lazy preemption</a> and <a
-href="https://lwn.net/Articles/953438/">proxy execution</a> in sched-ext
-schedulers,
-the <a href="https://lwn.net/Articles/1090381/">steal-time-based governor</a> for
-virtual-machine scheduling,
-<a href="https://lwn.net/Articles/1076121/">improved loop verification</a> for BPF
-programs,
-the <a
-href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=819d5963879630cde5811b14f29514e7ea457229">TCP
-ROCCET</a> congestion-control algorithm,
-and a vast number of fixes.  See the LWN merge-window summaries 
-(<a href="https://lwn.net/Articles/1101211/">part&#160;1</a>, <a
-href="https://lwn.net/Articles/1102739/">part&#160;2</a>) and <a
-href="https://kernelnewbies.org/Linux_7.4">the KernelNewbies 7.4 page</a>
-for details.</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1115194/"></a></td></tr>
-<tr><td><div class="date"><tt>Sun, 20 Dec 2026 17:40:20 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115194/" title="https://lwn.net/Articles/1115194/">Stable kernel for Sunday with one fix</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>Greg Kroah-Hartman has announced the release of the <a
-href="https://lwn.net/Articles/1115192/">6.18.70</a> stable kernel update. This update <a
-href="https://lwn.net/ml/all/2026122017-jackal-earwig-87f1@gregkh/">reverts two
-commits</a> that were found to <a
-href="https://lwn.net/ml/all/ayfMlkuF8_AEwBTu@fysh.org/">cause problems with
-ping</a>. Affected users should upgrade.</p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1115166/"></a></td></tr>
-<tr><td><div class="date"><tt>Sat, 19 Dec 2026 20:00:46 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115166/" title="https://lwn.net/Articles/1115166/">Stable kernels for Saturday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>The
-<a href="https://lwn.net/Articles/1115167/">7.3.10</a>,
-<a href="https://lwn.net/Articles/1115168/">6.18.69</a>,
-<a href="https://lwn.net/Articles/1115169/">6.12.123</a>,
-<a href="https://lwn.net/Articles/1115170/">6.6.166</a>, and
-<a href="https://lwn.net/Articles/1115171/">6.1.196</a>
-stable kernel updates have been released; each contains another set of
-important fixes.</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1115151/"></a></td></tr>
-<tr><td><div class="date"><tt>Fri, 18 Dec 2026 19:36:24 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115151/" title="https://lwn.net/Articles/1115151/">Nocera: BlueZ news 2026</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>Bastien Nocera has written a <a
-href="https://www.hadess.net/2026/11/bluez-news-2026.html">blog post</a> about
-some of the things he's been working on for the <a
-href="https://bluez.github.io/">BlueZ</a> Linux Bluetooth stack, as well as
-what's next. He notes the trouble the project has had with the old .org domain
-for the BlueZ project, working to move to the <a
-href="https://mesonbuild.com/">Meson build system</a>, documentation
-improvements, and looking to integrate Rust code. He also hopes to expand the
-"<q>inner maintainer circle</q>" of the project:</p>
-
-<blockquote class="bq">
-<p>If your company is a member of the Bluetooth SIG and you have a vested
-interest in bluez, make yourself known on the <a
-href="https://join.slack.com/t/bluezorg/shared_invite/zt-opurnyz7-QbHRp5mxxezDcQSQrHFybw">BlueZ
-Slack</a>. We're also looking to start a separate meeting and discussion channel
-on that same Slack space for core contributors from the community regardless of
-company affiliation or employment status.</p>
-
-<p>The second one would be to try and modernise our development practices. We've
-had a lot of problems either getting contributions in the first place (setting
-up git-send-email is a bit of a chore, especially if you thought the project's
-presence on GitHub meant you could contribute there) or following-up past the
-first patch submission. It's not uncommon for maintainers to clean up
-contributions before integrating them, but the e-mail review queue makes it more
-difficult to resurface interesting contributions that just need a tiny push
-versus patchsets that require extensive work.</p>
-
-<p>It's not impossible that we switch bluez (just the user-space side) to a
-forge, likely GitHub because of our use of its security advisory handling. We
-might be able to switch to <a
-href="https://gitlab.freedesktop.org/">Freedesktop.org's gitlab instance</a>,
-bringing us closer to related projects like PipeWire, but we would need a
-long-term sponsor for the CI pipeline machines, so don't hesitate to reach out
-if it's something your company would be interested in providing.</p>
-</blockquote>
-
-<p></p></blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
