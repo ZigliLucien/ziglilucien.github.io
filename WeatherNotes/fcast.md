@@ -3,7 +3,7 @@
    <p>
       <div style="font-size:120%">
          <h3>Tonight</h3>Rain showers likely before 8pm, then showers and thunderstorms likely between 8pm and 3am, then rain showers likely and patchy
-         fog. Mostly cloudy. Low around 51, with temperatures rising to around 57 overnight. South southeast wind around 14 mph, with
+         fog. Mostly cloudy. Low around 51, with temperatures rising to around 57 overnight. South southeast wind 9 to 14 mph, with
          gusts as high as 24 mph. Chance of precipitation is 70%.<br></div>
    </p>
    <p>
