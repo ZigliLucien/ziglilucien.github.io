@@ -25,7 +25,7 @@ black;width:35%;margin-left:auto;margin-right:auto;margin-bottom:5em
 <p/><br/><p/>
 
 ## Current
-<div id='c'><strong>Temp</strong> 30.0 F. <strong>Dew Point</strong> 17.1 F.</div>
+<div id='c'><strong>Temp</strong> 30.0 F. <strong>Dew Point</strong> 18.0 F.</div>
 
 <p/><br/><p/>
 
@@ -2850,3 +2850,4 @@ black;width:35%;margin-left:auto;margin-right:auto;margin-bottom:5em
 | Thu Dec 24 02:08:05 2026 | 30.0 F. | 18.0 F.|
 | Thu Dec 24 03:08:05 2026 | 30.0 F. | 18.0 F.|
 | Thu Dec 24 04:08:04 2026 | 30.0 F. | 17.1 F.|
+| Thu Dec 24 05:08:05 2026 | 30.0 F. | 18.0 F.|
