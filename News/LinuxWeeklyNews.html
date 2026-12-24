@@ -38,6 +38,7 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1116414/" title="See Description">Rust version 1.101.0 released</a></li>
 <li><a href="#https://lwn.net/Articles/1115624/" title="See Description">[$] The beginning of the 7.5 merge window</a></li>
 <li><a href="#https://lwn.net/Articles/1116407/" title="See Description">GNU coreutils 9.13 released</a></li>
 <li><a href="#https://lwn.net/Articles/1116405/" title="See Description">Security updates for Thursday</a></li>
@@ -52,10 +53,20 @@
 <li><a href="#https://lwn.net/Articles/1114205/" title="See Description">[$] Finding human contributors in the age of LLMs</a></li>
 <li><a href="#https://lwn.net/Articles/1115784/" title="See Description">openSUSE governance referendum 2026 results</a></li>
 <li><a href="#https://lwn.net/Articles/1115783/" title="See Description">Stenberg: curl 2026 unwrapped with graphs</a></li>
-<li><a href="#https://lwn.net/Articles/1115782/" title="See Description">Security updates for Tuesday</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1116414/"></a></td></tr>
+<tr><td><div class="date"><tt>Thu, 24 Dec 2026 16:03:22 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1116414/" title="https://lwn.net/Articles/1116414/">Rust version 1.101.0 released</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>
+The Rust project has <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">announced</a> version 1.101.0 of the language. Notable changes include 
+<a href="https://rust-lang.github.io/rfcs//2412-optimize-attr.html">
+new annotations</a> to change the compiler's optimization settings on a per-function basis and a new <a href="https://doc.rust-lang.org/std/sync/struct.SyncView.html"><tt>SyncView</tt></a> wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the <tt>cargo</tt> build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.
+</p></blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1115624/"></a></td></tr>
 <tr><td><div class="date"><tt>Thu, 24 Dec 2026 14:26:02 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -297,14 +308,6 @@ for this.</p>
 
 <p>Stenberg's chart suggests that curl <em>may</em> be on the downward slope,
 but time will tell.</p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1115782/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 22 Dec 2026 14:06:39 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115782/" title="https://lwn.net/Articles/1115782/">Security updates for Tuesday</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (buildah, cockpit, container-tools:rhel8, criu, crun, evince, glibc, gstreamer1, httpd, httpd:2.4, kernel, libxml2, net-snmp, NetworkManager, nodejs26, nodejs:24, php, php8.4, php:8.2, php:8.4, podman, python3.12-urllib3, redis, samba, shadow-utils, speech-tools, sqlite, thunderbird, and tuned), <b>Debian</b> (libwebsockets, mediawiki, sudo, and webkit2gtk), <b>Fedora</b> (kernel, perl-Cpanel-JSON-XS, and schismtracker), <b>Mageia</b> (pango and weechat), <b>Oracle</b> (buildah, cockpit, crun, evince, glibc, gnutls, gstreamer1, hplip, httpd, kernel, net-snmp, nodejs22, nodejs:26, osbuild-composer, php, php:8.4, podman, python3.12-urllib3, redis:7, samba, shadow-utils, sqlite, and thunderbird), <b>Slackware</b> (seamonkey), <b>SUSE</b> (c-ares, cockpit, cups, curl, dhcp, dnsmasq, expat, glib-networking, glibc, google-guest-agent, google-extension-manager, protoc-gen- go-grpc, protoc-gen-go, gpgme, helm, krb5, libblockdev, libgpg-error, libselinux, libsemanage, libsoup, libtirpc, libvirt, net-snmp, openCryptoki, php8, policycoreutils, python-anyio, python-configobj, python-httpx, python-tornado6, sssd, Trento and related packages, util-linux, and zstd), and <b>Ubuntu</b> (jq, liberror-perl, linux-raspi, linux-raspi-5.4, and php8.1, php8.3, php8.5).
-</blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
