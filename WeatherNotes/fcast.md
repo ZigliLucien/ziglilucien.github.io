@@ -2,11 +2,11 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Clear. Low around 25, with temperatures rising to around 28 overnight. Southwest wind 5 to 8 mph.<br></div>
+         <h3>Overnight</h3>Clear. Low around 25, with temperatures rising to around 27 overnight. Southwest wind around 5 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Christmas Day</h3>Sunny. High near 44, with temperatures falling to around 42 in the afternoon. South southwest wind 8 to 14 mph, with gusts
+         <h3>Christmas Day</h3>Sunny. High near 44, with temperatures falling to around 42 in the afternoon. South southwest wind 7 to 14 mph, with gusts
          as high as 24 mph.<br></div>
    </p>
    <p>
