@@ -2,23 +2,18 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Partly cloudy. Low around 34, with temperatures rising to around 39 overnight. South southwest wind around 8 mph, with gusts
-         as high as 20 mph.<br></div>
-   </p>
-   <p>
-      <div style="font-size:120%">
-         <h3>Saturday</h3>Partly sunny. High near 50, with temperatures falling to around 48 in the afternoon. South wind 7 to 13 mph, with gusts as
+         <h3>Today</h3>Partly sunny. High near 50, with temperatures falling to around 48 in the afternoon. South wind 7 to 13 mph, with gusts as
          high as 23 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday Night</h3>Rain showers after 8pm. Mostly cloudy. Low around 37, with temperatures rising to around 41 overnight. South southwest wind
+         <h3>Tonight</h3>Rain showers after 8pm. Mostly cloudy. Low around 37, with temperatures rising to around 41 overnight. South southwest wind
          1 to 5 mph. Chance of precipitation is 90%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>A chance of rain showers before 8am. Partly sunny, with a high near 47. North northwest wind 6 to 12 mph, with gusts as high
-         as 20 mph. Chance of precipitation is 30%.<br></div>
+         <h3>Sunday</h3>A chance of rain showers before 8am. Partly sunny. High near 47, with temperatures falling to around 44 in the afternoon.
+         North northwest wind 6 to 12 mph, with gusts as high as 20 mph. Chance of precipitation is 30%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -59,5 +54,9 @@
    <p>
       <div style="font-size:120%">
          <h3>New Year's Day</h3>Partly sunny, with a high near 54. South southeast wind 2 to 7 mph.<br></div>
+   </p>
+   <p>
+      <div style="font-size:120%">
+         <h3>Friday Night</h3>Mostly cloudy, with a low around 39. Southeast wind around 5 mph.<br></div>
    </p>
 </div>
