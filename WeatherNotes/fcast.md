@@ -3,7 +3,7 @@
    <p>
       <div style="font-size:120%">
          <h3>Tonight</h3>A chance of rain before 11pm, then rain and patchy fog. Cloudy. Low around 37, with temperatures rising to around 40 overnight.
-         Southeast wind 1 to 5 mph. Chance of precipitation is 90%.<br></div>
+         East southeast wind 1 to 5 mph. Chance of precipitation is 90%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
