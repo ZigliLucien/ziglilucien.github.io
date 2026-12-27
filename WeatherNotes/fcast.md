@@ -2,61 +2,60 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>A chance of rain before 11pm, then rain and patchy fog. Cloudy. Low around 37, with temperatures rising to around 40 overnight.
-         East southeast wind 1 to 5 mph. Chance of precipitation is 90%.<br></div>
+         <h3>Tonight</h3>Rain showers. Cloudy. Low around 37, with temperatures rising to around 40 overnight. Southeast wind around 2 mph. Chance
+         of precipitation is 100%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>Rain likely and patchy fog before 10am, then patchy fog and a slight chance of rain between 10am and noon. Mostly cloudy.
-         High near 49, with temperatures falling to around 44 in the afternoon. North wind 2 to 12 mph, with gusts as high as 18 mph.
-         Chance of precipitation is 70%.<br></div>
+         <h3>Sunday</h3>Rain showers likely before 10am. Partly sunny. High near 50, with temperatures falling to around 46 in the afternoon. North
+         wind 1 to 12 mph, with gusts as high as 18 mph. Chance of precipitation is 70%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday Night</h3>Partly cloudy. Low around 29, with temperatures rising to around 31 overnight. North wind 1 to 5 mph.<br></div>
+         <h3>Sunday Night</h3>Partly cloudy, with a low around 30. North wind 0 to 5 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Monday</h3>Partly sunny, with a high near 48. East northeast wind around 2 mph.<br></div>
+         <h3>Monday</h3>Partly sunny, with a high near 49. East wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Monday Night</h3>Mostly cloudy, with a low around 30. Wind around 0 mph.<br></div>
+         <h3>Monday Night</h3>Partly cloudy, with a low around 32. South southwest wind around 1 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday</h3>Mostly sunny, with a high near 49. North northwest wind 0 to 5 mph.<br></div>
+         <h3>Tuesday</h3>Mostly sunny, with a high near 49. Northwest wind 1 to 5 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday Night</h3>Mostly clear, with a low around 29. South wind around 1 mph.<br></div>
+         <h3>Tuesday Night</h3>Mostly clear, with a low around 29. Wind around 0 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday</h3>Mostly sunny, with a high near 49. South wind 1 to 8 mph.<br></div>
+         <h3>Wednesday</h3>Mostly sunny, with a high near 49. South southeast wind 0 to 6 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday Night</h3>Partly cloudy, with a low around 33. South wind around 5 mph.<br></div>
+         <h3>Wednesday Night</h3>Partly cloudy, with a low around 34. South southeast wind around 3 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>Mostly sunny, with a high near 53. South wind around 6 mph.<br></div>
+         <h3>Thursday</h3>Mostly sunny, with a high near 53. South wind 2 to 6 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday Night</h3>Mostly cloudy, with a low around 38. South wind around 2 mph.<br></div>
+         <h3>Thursday Night</h3>Partly cloudy, with a low around 37. South wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>New Year's Day</h3>Mostly cloudy, with a high near 56. South southeast wind 1 to 6 mph.<br></div>
+         <h3>New Year's Day</h3>Partly sunny, with a high near 54. Southeast wind 1 to 6 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Friday Night</h3>Mostly cloudy, with a low around 40. Southeast wind around 5 mph.<br></div>
+         <h3>Friday Night</h3>Partly cloudy, with a low around 39. East southeast wind around 5 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday</h3>Partly sunny, with a high near 56. Southeast wind 5 to 9 mph.<br></div>
+         <h3>Saturday</h3>Partly sunny, with a high near 55. East southeast wind 5 to 9 mph.<br></div>
    </p>
 </div>
