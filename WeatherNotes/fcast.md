@@ -6,15 +6,16 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. Wind around 0 mph.<br></div>
+         <h3>Tonight</h3>Patchy fog after midnight. Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. Wind around 0 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday</h3>Mostly sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind 1 to 7 mph.<br></div>
+         <h3>Tuesday</h3>Patchy fog before 9am. Sunny. High near 46, with temperatures falling to around 42 in the afternoon. North northwest wind
+         0 to 7 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday Night</h3>Clear, with a low around 27. North northwest wind around 1 mph.<br></div>
+         <h3>Tuesday Night</h3>Mostly clear, with a low around 27. Northwest wind around 1 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
