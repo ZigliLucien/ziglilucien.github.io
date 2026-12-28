@@ -38,6 +38,8 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1114754/" title="See Description">[$] File descriptors with strings attached</a></li>
+<li><a href="#https://lwn.net/Articles/1116736/" title="See Description">OpenSSH 10.7 released</a></li>
 <li><a href="#https://lwn.net/Articles/1116733/" title="See Description">Security updates for Monday</a></li>
 <li><a href="#https://lwn.net/Articles/1116502/" title="See Description">Ruby 4.1 released</a></li>
 <li><a href="#https://lwn.net/Articles/1116500/" title="See Description">Anacron backdoor discovered in Debian</a></li>
@@ -51,11 +53,52 @@
 <li><a href="#https://lwn.net/Articles/1115141/" title="See Description">[$] 25 years of iterables and iterators in Python</a></li>
 <li><a href="#https://lwn.net/Articles/1116171/" title="See Description">Larson: How does your timezone affect CVE dwell times?</a></li>
 <li><a href="#https://lwn.net/Articles/1116170/" title="See Description">Security updates for Wednesday</a></li>
-<li><a href="#https://lwn.net/Articles/1115828/" title="See Description">Two stable kernels to spread holiday cheer</a></li>
-<li><a href="#https://lwn.net/Articles/1115798/" title="See Description">Unpatched vulnerability affecting Forgejo instances</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1114754/"></a></td></tr>
+<tr><td><div class="date"><tt>Mon, 28 Dec 2026 16:15:06 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1114754/" title="https://lwn.net/Articles/1114754/">[$] File descriptors with strings attached</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>A process that possesses a file descriptor can normally read from or write
+to it, depending on how the file was opened.  But holding a file descriptor
+also enables a wide range of other actions, including reopening it with
+different access modes, <a
+href="https://www.man7.org/linux/man-pages/man2/ioctl.2.html"><tt>ioctl()</tt></a>
+calls, rebinding sockets, and more.  When file descriptors are passed from
+one process to another, the process that creates the descriptor may not
+trust the recipient with all of those capabilities.  Josef Bacik has put
+together <a
+href="https://lwn.net/ml/all/20261218-b4-ofd-seals-v3-0-93593b025d9b@bacik.io">a proposed
+mechanism</a> that allows the holder of a file descriptor to attach "seals"
+that restrict the actions that can be performed on that descriptor.
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1116736/"></a></td></tr>
+<tr><td><div class="date"><tt>Mon, 28 Dec 2026 15:12:20 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1116736/" title="https://lwn.net/Articles/1116736/">OpenSSH 10.7 released</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><a href="https://lwn.net/ml/all/616bb0c7ae99fba7@cvs.openbsd.org">OpenSSH
+10.7</a> has been released with "<q>an unprecedented number of bug
+fixes</q>".
+<p>
+<blockquote class="bq">
+	This release also constitutes the OpenSSH project's initial
+	response to the growing uncertainty about classical cryptography,
+	especially Finite Field cryptography and Elliptic Curve
+	cryptography in 256-bit prime fields. Our focus is to facilitate
+	the move to post-quantum cryptography as quickly as possible, to
+	prefer interim classical algorithms with increased security margin
+	for cases where this is not immediately practical and to accelerate
+	deprecation of classical algorithms, starting with those with the
+	least security margin.
+</blockquote>
+<p>
+The list of changes is long and includes some new cryptographic algorithms,
+along with lots of fixes and general tightening of security.</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1116733/"></a></td></tr>
 <tr><td><div class="date"><tt>Mon, 28 Dec 2026 14:12:43 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -239,34 +282,6 @@ world.</p>
 </div></td></tr>
 <tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>AlmaLinux</b> (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd), <b>Debian</b> (crash, djangorestframework, lemonldap-ng, linux-6.12, network-manager-sstp, and python-eventlet), <b>Fedora</b> (0install, alt-ergo, apron, brltty, coccinelle, dotnet10.0, dotnet11.0, firefox, flocq, frama-c, freetennis, gappalib-coq, guestfs-tools, haxe, hevea, hivex, kalzium, kf5-sonnet, lem, libguestfs, libnbd, libopenmpt, linux-sgx, nbdkit, not-ocamlfind, ocaml, ocaml-afl-persistent, ocaml-alcotest, ocaml-astring, ocaml-atd, ocaml-augeas, ocaml-b0, ocaml-base, ocaml-base64, ocaml-benchmark, ocaml-bin-prot, ocaml-biniou, ocaml-bisect-ppx, ocaml-bos, ocaml-bstr, ocaml-bytesrw, ocaml-cairo, ocaml-calendar, ocaml-camlbz2, ocaml-camlidl, ocaml-camlimages, ocaml-camlp-streams, ocaml-camlp5, ocaml-camlp5-buildscripts, ocaml-camlpdf, ocaml-camomile, ocaml-capitalization, ocaml-checkseum, ocaml-cinaps, ocaml-cmdliner, ocaml-compiler-libs-janestreet, ocaml-cpdf, ocaml-cppo, ocaml-crowbar, ocaml-cryptokit, ocaml-csexp, ocaml-csv, ocaml-ctypes, ocaml-cudf, ocaml-curl, ocaml-curses, ocaml-dbus, ocaml-decompress, ocaml-domain-name, ocaml-dose3, ocaml-dune, ocaml-easy-format, ocaml-expat, ocaml-extlib, ocaml-facile, ocaml-fieldslib, ocaml-fileutils, ocaml-findlib, ocaml-fmt, ocaml-fpath, ocaml-gen, ocaml-gettext, ocaml-graphics, ocaml-gsl, ocaml-integers, ocaml-intrinsics-kernel, ocaml-jane-street-headers, ocaml-jsonm, ocaml-jst-config, ocaml-lablgl, ocaml-lablgtk, ocaml-lablgtk3, ocaml-labltk, ocaml-lacaml, ocaml-lambda-term, ocaml-libvirt, ocaml-linenoise, ocaml-logs, ocaml-luv, ocaml-lwt, ocaml-mccs, ocaml-mdx, ocaml-menhir, ocaml-merlin, ocaml-mew, ocaml-mew-vi, ocaml-mlgmpidl, ocaml-mlmpfr, ocaml-monolith, ocaml-mtime, ocaml-mysql, ocaml-num, ocaml-obuild, ocaml-ocamlbuild, ocaml-ocamlgraph, ocaml-ocamlnet, ocaml-ocp-indent, ocaml-ocplib-endian, ocaml-ocplib-simplex, ocaml-omake, ocaml-omd, ocaml-opam-0install-cudf, ocaml-opam-file-format, ocaml-optint, ocaml-ounit, ocaml-out-channel-redirect, ocaml-parmap, ocaml-parsexp, ocaml-patch, ocaml-pcre2, ocaml-perl4caml, ocaml-postgresql, ocaml-pp, ocaml-pprint, ocaml-ppx-assert, ocaml-ppx-base, ocaml-ppx-bench, ocaml-ppx-bin-prot, ocaml-ppx-cold, ocaml-ppx-compare, ocaml-ppx-custom-printf, ocaml-ppx-derivers, ocaml-ppx-deriving, ocaml-ppx-deriving-yaml, ocaml-ppx-deriving-yojson, ocaml-ppx-enumerate, ocaml-ppx-expect, ocaml-ppx-fields-conv, ocaml-ppx-globalize, ocaml-ppx-hash, ocaml-ppx-here, ocaml-ppx-inline-test, ocaml-ppx-let, ocaml-ppx-optcomp, ocaml-ppx-sexp-conv, ocaml-ppx-stable-witness, ocaml-ppx-variants-conv, ocaml-ppx_devtools, ocaml-ppxlib, ocaml-ppxlib-jane, ocaml-psmt2-frontend, ocaml-ptmap, ocaml-pyml, ocaml-qcheck, ocaml-qtest, ocaml-re, ocaml-react, ocaml-res, ocaml-result, ocaml-rresult, ocaml-SDL, ocaml-sedlex, ocaml-sexplib, ocaml-sexplib0, ocaml-sha, ocaml-spdx-licenses, ocaml-sqlite, ocaml-ssl, ocaml-stdcompat, ocaml-stdio, ocaml-stdlib-random, ocaml-store, ocaml-swhid-core, ocaml-tar, ocaml-testo, ocaml-time-now, ocaml-topkg, ocaml-trie, ocaml-unionfind, ocaml-uucd, ocaml-uucp, ocaml-uunf, ocaml-uuseg, ocaml-uutf, ocaml-variantslib, ocaml-version, ocaml-xml-light, ocaml-xmlm, ocaml-xmlrpc-light, ocaml-yaml, ocaml-yamlx, ocaml-yojson, ocaml-zarith, ocaml-zed, ocaml-zip, ocaml-zmq, ocamlify, ocamlmod, opam, perl-Net-SSLeay, planets, plplot, prooftree, prusa-slicer, python-aiohttp, python-configobj, rocq, rocq-stdlib, ser2net, supermin, unison, utop, virt-top, virt-v2v, why3, xen, z3, and zenon), <b>Mageia</b> (gstreamer1.0-plugins-bad, gstreamer1.0-plugins-base, and gstreamer1.0-plugins-good), <b>SUSE</b> (cockpit, cockpit-machines, cosign, distribution, dpkg, ffmpeg, freerdp, frr, glibc, google-extension-manager, google-guest-agent, json-glib, libmodulemd, librelp, libsndfile, libsoup, libssh, netpbm, open-vm-tools, openssh, perl, perl-Error, perl-File-Path, perl-Net-DNS, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, postgresql15, python-httpx, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-soupsieve, python-tornado6, python3, python311, python36, quagga, rsyslog, samba, shadow, strongswan, t1utils, tomcat, tomcat10, xdg-desktop-portal, and xen), and <b>Ubuntu</b> (libcaca, linux-nvidia-bos, and php5, php7.0, php7.2, php7.4).
 </blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1115828/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 23 Dec 2026 14:01:53 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115828/" title="https://lwn.net/Articles/1115828/">Two stable kernels to spread holiday cheer</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>Greg Kroah-Hartman has announced the release of the <a
-href="https://lwn.net/Articles/1115829/">7.3.11</a> and <a
-href="https://lwn.net/Articles/1115833/">6.18.71</a> stable kernels. Each contains a number of
-important fixes throughout the tree. Users are encouraged to upgrade.</p>
-
-<p></p></blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1115798/"></a></td></tr>
-<tr><td><div class="date"><tt>Tue, 22 Dec 2026 21:55:36 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115798/" title="https://lwn.net/Articles/1115798/">Unpatched vulnerability affecting Forgejo instances</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>The <a href="https://forgejo.org/">Forgejo</a> code-collaboration project has
-<a href="https://floss.social/@forgejo/117831604053194879">reported</a> that
-there is an unpatched vulnerability that can be exploited by logged-in users
-through its <a
-href="https://forgejo.org/docs/latest/user/actions/overview/">Forgejo
-Actions</a> continuous-integration system. There are not many details as of yet,
-but the project recommends disabling Forgejo Actions until a fix is
-available&mdash;it is unclear, however, when that will be.</p>
-
-<p></p></blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
