@@ -2,8 +2,8 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Today</h3>Patchy fog between 7am and 8am. Mostly sunny. High near 46, with temperatures falling to around 42 in the afternoon. North
-         northwest wind 1 to 7 mph.<br></div>
+         <h3>Today</h3>Patchy fog before 8am. Mostly sunny. High near 46, with temperatures falling to around 42 in the afternoon. North wind 2 to
+         7 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
