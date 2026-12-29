@@ -38,6 +38,8 @@
         listing all articles which are posted to the site front page.
 </h2>
 <br><ul>
+<li><a href="#https://lwn.net/Articles/1113887/" title="See Description">[$] In-place memory conversion for confidential VMs</a></li>
+<li><a href="#https://lwn.net/Articles/1116900/" title="See Description">Security updates for Tuesday</a></li>
 <li><a href="#https://lwn.net/Articles/1116771/" title="See Description">A pause for man-pages maintenance</a></li>
 <li><a href="#https://lwn.net/Articles/1114754/" title="See Description">[$] File descriptors with strings attached</a></li>
 <li><a href="#https://lwn.net/Articles/1116736/" title="See Description">OpenSSH 10.7 released</a></li>
@@ -51,11 +53,31 @@
 <li><a href="#https://lwn.net/Articles/1116405/" title="See Description">Security updates for Thursday</a></li>
 <li><a href="#https://lwn.net/Articles/1114481/" title="See Description">[$] LWN.net Weekly Edition for December 24, 2026</a></li>
 <li><a href="#https://lwn.net/Articles/1113188/" title="See Description">[$] LWN's 2026 retrospective</a></li>
-<li><a href="#https://lwn.net/Articles/1115141/" title="See Description">[$] 25 years of iterables and iterators in Python</a></li>
-<li><a href="#https://lwn.net/Articles/1116171/" title="See Description">Larson: How does your timezone affect CVE dwell times?</a></li>
 </ul>
 <p></p>
 <br><table align="center">
+<tr><td><a name="https://lwn.net/Articles/1113887/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 29 Dec 2026 14:20:37 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1113887/" title="https://lwn.net/Articles/1113887/">[$] In-place memory conversion for confidential VMs</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote><p>Confidential computing&mdash;the use of hardware to keep virtual-machine (VM)
+memory private from the host&mdash;was a popular topic at <a
+href="https://kvm-forum.qemu.org/">KVM Forum</a> 2026, accounting for about a
+fifth of the talks. This article covers two back-to-back presentations on
+in-place conversion of memory pages (between private and shared) for
+confidential VMs, the mechanisms for tracking this state, and the kernel and
+<a href="https://www.qemu.org/">QEMU</a> work that remains.</p>
+</blockquote></blockquote></div></td></tr>
+<tr><td><a name="https://lwn.net/Articles/1116900/"></a></td></tr>
+<tr><td><div class="date"><tt>Tue, 29 Dec 2026 14:10:09 +0000</tt></div></td></tr>
+<tr><td><div>
+<div style="float:left" class="link"><a href="https://lwn.net/Articles/1116900/" title="https://lwn.net/Articles/1116900/">Security updates for Tuesday</a></div>
+<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
+</div></td></tr>
+<tr><td><div class="item"><blockquote><blockquote>Security updates have been issued by <b>Debian</b> (condor, imagemagick, mariadb, pound, and xen), <b>Fedora</b> (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-oauth, grype, librabbitmq, mingw-glib2, mingw-LibRaw, mingw-qt5-qtbase, mingw-qt6-qtbase, prometheus-podman-exporter, SimGear, and wide-dhcpv6), <b>Mageia</b> (libnfs and sudo), <b>Red Hat</b> (container-tools:rhel8 and gvisor-tap-vsock), <b>SUSE</b> (cockpit, cockpit-machines, cosign, distribution, freerdp, frr, google-extension-manager, google-guest-agent, json-glib, kernel, libmodulemd, librelp, libsndfile, libssh, netpbm, openssh, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-tornado6, samba, strongswan, tomcat10, Trento and related packages, and xdg-desktop-portal), and <b>Ubuntu</b> (charls, curl, jpeg-xl, and rsyslog).
+</blockquote></blockquote></div></td></tr>
 <tr><td><a name="https://lwn.net/Articles/1116771/"></a></td></tr>
 <tr><td><div class="date"><tt>Mon, 28 Dec 2026 20:09:02 +0000</tt></div></td></tr>
 <tr><td><div>
@@ -249,49 +271,6 @@ href="https://lwn.net/Articles/1052269/">the predictions we made</a> at the begi
 the year and laugh at just how bad they were.  It has been an interesting
 year in general, with a number of significant developments to look back on.
 </blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1115141/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 23 Dec 2026 14:38:37 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1115141/" title="https://lwn.net/Articles/1115141/">[$] 25 years of iterables and iterators in Python</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote>In Python, <tt>for</tt> loops, list comprehensions, tuple unpacking, and <a href="https://docs.python.org/3/reference/expressions.html#iterable-unpacking">iterable unpacking with <tt>*</tt></a> all rely on the iterator protocol.
-And yet, introductory Python courses rarely teach it.
-This is a testament to the iterator protocol's success: for the most part, Python users can happily use <tt>for</tt> loops without needing to understand the iterators that power them.
-The protocol shipped with <a href="https://lwn.net/2002/0103/a/python-2.2.php3">Python
-2.2</a> in December 2001, and its design helps explain the prevalence of looping helpers, such as <a href="https://docs.python.org/3/library/functions.html#enumerate"><tt>enumerate()</tt></a> and <a href="https://docs.python.org/3/library/functions.html#reversed"><tt>reversed()</tt></a>, in Python.
-The iterator protocol's design also involved tradeoffs, some of which still surprise Python programmers today.
-</blockquote></blockquote></div></td></tr>
-<tr><td><a name="https://lwn.net/Articles/1116171/"></a></td></tr>
-<tr><td><div class="date"><tt>Wed, 23 Dec 2026 14:37:56 +0000</tt></div></td></tr>
-<tr><td><div>
-<div style="float:left" class="link"><a href="https://lwn.net/Articles/1116171/" title="https://lwn.net/Articles/1116171/">Larson: How does your timezone affect CVE dwell times?</a></div>
-<div id="linkback" onclick="history.back()" onmouseout="this.className='off'" onmouseover="this.className='active'">back</div>
-</div></td></tr>
-<tr><td><div class="item"><blockquote><blockquote><p>Seth Larson, security developer-in-residence for the Python Software
-Foundation, has written an <a
-href="https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times">interesting
-blog post</a> looking at the "dwell times" for vulnerabilities&mdash;the time
-between the publication of a CVE and the start of the next work period in a time
-zone.</p>
-
-<blockquote class="bq">
-<p><strong>Don't publish vulnerabilities on Friday or Saturday</strong>, they represent
-the highest discrepancy between timezones. Especially not Friday: some regions
-will get time to work before the weekend, and other timezones will have already
-started their weekend.</p>
-
-<p><strong>Do publish vulnerabilities on Monday, Tuesday, Wednesday, and
-Thursday</strong>. "<a href="https://en.wikipedia.org/wiki/Patch_Tuesday">Patch
-Tuesday</a>" is optimal for a reason, these days have lower discrepancies
-between timezones.</p>
-</blockquote>
-
-<p>It may or may not be possible to follow Larson's advice for any given
-vulnerability, but it may be helpful to consider the timing for users around the
-world.</p>
-
-<p></p></blockquote></blockquote></div></td></tr>
 </table>
 </body>
 </html>
