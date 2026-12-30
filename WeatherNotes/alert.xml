@@ -11,13 +11,13 @@
 	<type type="str">FeatureCollection</type>
 	<features type="list">
 		<item type="dict">
-			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a3832bf6d3dd5548aabdcdbb4cc54f5008f61a3.001.1</id>
+			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2e80f37ebc1af3e842c8643f12acde516de5f49d.001.1</id>
 			<type type="str">Feature</type>
 			<geometry type="null"/>
 			<properties type="dict">
-				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a3832bf6d3dd5548aabdcdbb4cc54f5008f61a3.001.1</key>
+				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2e80f37ebc1af3e842c8643f12acde516de5f49d.001.1</key>
 				<key name="@type" type="str">wx:Alert</key>
-				<id type="str">urn:oid:2.49.0.1.840.0.5a3832bf6d3dd5548aabdcdbb4cc54f5008f61a3.001.1</id>
+				<id type="str">urn:oid:2.49.0.1.840.0.2e80f37ebc1af3e842c8643f12acde516de5f49d.001.1</id>
 				<areaDesc type="str">Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Johnson; Pope; Hardin; Pulaski; Massac; Gibson; Posey; Vanderburgh; Ballard; McCracken; Graves; Livingston; Marshall; Calloway; Crittenden; Lyon; Caldwell; Union; Webster; Hopkins; Henderson; Daviess; McLean</areaDesc>
 				<geocode type="dict">
 					<SAME type="list">
@@ -134,23 +134,17 @@
 				</affectedZones>
 				<references type="list">
 					<item type="dict">
-						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73b4cdf627726949d30ed329582ff9d4b5c12c0e.001.1</key>
-						<identifier type="str">urn:oid:2.49.0.1.840.0.73b4cdf627726949d30ed329582ff9d4b5c12c0e.001.1</identifier>
+						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a3832bf6d3dd5548aabdcdbb4cc54f5008f61a3.001.1</key>
+						<identifier type="str">urn:oid:2.49.0.1.840.0.5a3832bf6d3dd5548aabdcdbb4cc54f5008f61a3.001.1</identifier>
 						<sender type="str">w-nws.webmaster@noaa.gov</sender>
-						<sent type="str">2026-12-30T06:40:00-06:00</sent>
-					</item>
-					<item type="dict">
-						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73b4cdf627726949d30ed329582ff9d4b5c12c0e.002.1</key>
-						<identifier type="str">urn:oid:2.49.0.1.840.0.73b4cdf627726949d30ed329582ff9d4b5c12c0e.002.1</identifier>
-						<sender type="str">w-nws.webmaster@noaa.gov</sender>
-						<sent type="str">2026-12-30T06:40:00-06:00</sent>
+						<sent type="str">2026-12-30T08:28:00-06:00</sent>
 					</item>
 				</references>
-				<sent type="str">2026-12-30T08:28:00-06:00</sent>
-				<effective type="str">2026-12-30T08:28:00-06:00</effective>
-				<onset type="str">2026-12-30T08:28:00-06:00</onset>
-				<expires type="str">2026-12-30T11:00:00-06:00</expires>
-				<ends type="str">2026-12-30T11:00:00-06:00</ends>
+				<sent type="str">2026-12-30T10:38:00-06:00</sent>
+				<effective type="str">2026-12-30T10:38:00-06:00</effective>
+				<onset type="str">2026-12-30T10:38:00-06:00</onset>
+				<expires type="str">2026-12-30T12:00:00-06:00</expires>
+				<ends type="str">2026-12-30T12:00:00-06:00</ends>
 				<status type="str">Actual</status>
 				<messageType type="str">Update</messageType>
 				<category type="str">Met</category>
@@ -160,14 +154,14 @@
 				<event type="str">Dense Fog Advisory</event>
 				<sender type="str">w-nws.webmaster@noaa.gov</sender>
 				<senderName type="str">NWS Paducah KY</senderName>
-				<headline type="str">Dense Fog Advisory issued December 30 at 8:28AM CST until December 30 at 11:00AM CST by NWS Paducah KY</headline>
-				<description type="str">* WHAT...Visibility less than one-quarter mile in dense freezing fog.
-Patchy slick spots on elevated roadways.
+				<headline type="str">Dense Fog Advisory issued December 30 at 10:38AM CST until December 30 at 12:00PM CST by NWS Paducah KY</headline>
+				<description type="str">* WHAT...Visibility less than one-quarter mile in dense fog. Patchy
+slick spots on elevated roadways.
 
 * WHERE...Portions of southern Illinois, southwest Indiana, and
 western Kentucky.
 
-* WHEN...Until 11 AM CST this morning.
+* WHEN...Until noon CST today.
 
 * IMPACTS...Low visibility could make driving conditions hazardous.
 
@@ -182,10 +176,10 @@ distance ahead of you.</instruction>
 						<item type="str">NPWPAH</item>
 					</AWIPSidentifier>
 					<WMOidentifier type="list">
-						<item type="str">WWUS73 KPAH 301428</item>
+						<item type="str">WWUS73 KPAH 301638</item>
 					</WMOidentifier>
 					<NWSheadline type="list">
-						<item type="str">DENSE FOG ADVISORY NOW IN EFFECT UNTIL 11 AM CST THIS MORNING</item>
+						<item type="str">DENSE FOG ADVISORY NOW IN EFFECT UNTIL NOON CST TODAY</item>
 					</NWSheadline>
 					<BLOCKCHANNEL type="list">
 						<item type="str">EAS</item>
@@ -193,13 +187,13 @@ distance ahead of you.</instruction>
 						<item type="str">CMAS</item>
 					</BLOCKCHANNEL>
 					<VTEC type="list">
-						<item type="str">/O.EXT.KPAH.FG.Y.0010.000000T0000Z-261230T1700Z/</item>
+						<item type="str">/O.EXT.KPAH.FG.Y.0010.000000T0000Z-261230T1800Z/</item>
 					</VTEC>
 					<eventEndingTime type="list">
-						<item type="str">2026-12-30T11:00:00-06:00</item>
+						<item type="str">2026-12-30T12:00:00-06:00</item>
 					</eventEndingTime>
 					<expiredReferences type="list">
-						<item type="str">w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.5038b4f42b84fb3fea64d3a122763c0b71e50c28.002.1,2026-12-30T06:09:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.002.1,2026-12-30T03:59:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.001.1,2026-12-30T03:59:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.fe8c3929227016066ef65d481c165e6401d4d5b9.002.1,2026-12-30T03:01:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.fe8c3929227016066ef65d481c165e6401d4d5b9.001.1,2026-12-30T03:01:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b022394a2d39183a5440a1626a09acd96078647b.001.1,2026-12-30T02:50:00-06:00</item>
+						<item type="str">w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.73b4cdf627726949d30ed329582ff9d4b5c12c0e.002.1,2026-12-30T06:40:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.73b4cdf627726949d30ed329582ff9d4b5c12c0e.001.1,2026-12-30T06:40:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.5038b4f42b84fb3fea64d3a122763c0b71e50c28.002.1,2026-12-30T06:09:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.002.1,2026-12-30T03:59:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.001.1,2026-12-30T03:59:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.fe8c3929227016066ef65d481c165e6401d4d5b9.002.1,2026-12-30T03:01:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.fe8c3929227016066ef65d481c165e6401d4d5b9.001.1,2026-12-30T03:01:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b022394a2d39183a5440a1626a09acd96078647b.001.1,2026-12-30T02:50:00-06:00</item>
 					</expiredReferences>
 				</parameters>
 				<scope type="str">Public</scope>
@@ -218,5 +212,5 @@ distance ahead of you.</instruction>
 		</item>
 	</features>
 	<title type="str">Current watches, warnings, and advisories for Jackson (ILZ084) IL</title>
-	<updated type="str">2026-12-30T16:35:50+00:00</updated>
+	<updated type="str">2026-12-30T17:36:02+00:00</updated>
 </all>

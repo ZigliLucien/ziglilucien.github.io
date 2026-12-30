@@ -1,12 +1,12 @@
 <p>
-   <h2>Dense Fog Advisory issued December 30 at 8:28AM CST until December 30 at 11:00AM CST by NWS Paducah KY</h2>
-   <div style="font-size:120%">* WHAT...Visibility less than one-quarter mile in dense freezing fog.
-      Patchy slick spots on elevated roadways.
+   <h2>Dense Fog Advisory issued December 30 at 10:38AM CST until December 30 at 12:00PM CST by NWS Paducah KY</h2>
+   <div style="font-size:120%">* WHAT...Visibility less than one-quarter mile in dense fog. Patchy
+      slick spots on elevated roadways.
       
       * WHERE...Portions of southern Illinois, southwest Indiana, and
       western Kentucky.
       
-      * WHEN...Until 11 AM CST this morning.
+      * WHEN...Until noon CST today.
       
       * IMPACTS...Low visibility could make driving conditions hazardous.
       
