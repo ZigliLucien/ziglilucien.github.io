@@ -11,14 +11,14 @@
 	<type type="str">FeatureCollection</type>
 	<features type="list">
 		<item type="dict">
-			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.002.1</id>
+			<id type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5038b4f42b84fb3fea64d3a122763c0b71e50c28.002.1</id>
 			<type type="str">Feature</type>
 			<geometry type="null"/>
 			<properties type="dict">
-				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.002.1</key>
+				<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5038b4f42b84fb3fea64d3a122763c0b71e50c28.002.1</key>
 				<key name="@type" type="str">wx:Alert</key>
-				<id type="str">urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.002.1</id>
-				<areaDesc type="str">Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Gibson; Posey; Vanderburgh; Union; Henderson; Daviess</areaDesc>
+				<id type="str">urn:oid:2.49.0.1.840.0.5038b4f42b84fb3fea64d3a122763c0b71e50c28.002.1</id>
+				<areaDesc type="str">Jefferson; Wayne; Edwards; Wabash; Perry; Franklin; Hamilton; White; Jackson; Williamson; Saline; Gallatin; Johnson; Pope; Hardin; Pulaski; Massac; Gibson; Posey; Vanderburgh; Ballard; McCracken; Livingston; Marshall; Crittenden; Lyon; Caldwell; Union; Webster; Hopkins; Henderson; Daviess; McLean</areaDesc>
 				<geocode type="dict">
 					<SAME type="list">
 						<item type="str">017081</item>
@@ -33,12 +33,27 @@
 						<item type="str">017199</item>
 						<item type="str">017165</item>
 						<item type="str">017059</item>
+						<item type="str">017087</item>
+						<item type="str">017151</item>
+						<item type="str">017069</item>
+						<item type="str">017153</item>
+						<item type="str">017127</item>
 						<item type="str">018051</item>
 						<item type="str">018129</item>
 						<item type="str">018163</item>
+						<item type="str">021007</item>
+						<item type="str">021145</item>
+						<item type="str">021139</item>
+						<item type="str">021157</item>
+						<item type="str">021055</item>
+						<item type="str">021143</item>
+						<item type="str">021033</item>
 						<item type="str">021225</item>
+						<item type="str">021233</item>
+						<item type="str">021107</item>
 						<item type="str">021101</item>
 						<item type="str">021059</item>
+						<item type="str">021149</item>
 					</SAME>
 					<UGC type="list">
 						<item type="str">ILZ075</item>
@@ -53,12 +68,27 @@
 						<item type="str">ILZ085</item>
 						<item type="str">ILZ086</item>
 						<item type="str">ILZ087</item>
+						<item type="str">ILZ089</item>
+						<item type="str">ILZ090</item>
+						<item type="str">ILZ091</item>
+						<item type="str">ILZ093</item>
+						<item type="str">ILZ094</item>
 						<item type="str">INZ081</item>
 						<item type="str">INZ085</item>
 						<item type="str">INZ086</item>
+						<item type="str">KYZ004</item>
+						<item type="str">KYZ005</item>
+						<item type="str">KYZ007</item>
+						<item type="str">KYZ008</item>
+						<item type="str">KYZ010</item>
+						<item type="str">KYZ011</item>
+						<item type="str">KYZ013</item>
 						<item type="str">KYZ014</item>
+						<item type="str">KYZ015</item>
+						<item type="str">KYZ016</item>
 						<item type="str">KYZ018</item>
 						<item type="str">KYZ019</item>
+						<item type="str">KYZ020</item>
 					</UGC>
 				</geocode>
 				<affectedZones type="list">
@@ -74,38 +104,65 @@
 					<item type="str">https://api.weather.gov/zones/forecast/ILZ085</item>
 					<item type="str">https://api.weather.gov/zones/forecast/ILZ086</item>
 					<item type="str">https://api.weather.gov/zones/forecast/ILZ087</item>
+					<item type="str">https://api.weather.gov/zones/forecast/ILZ089</item>
+					<item type="str">https://api.weather.gov/zones/forecast/ILZ090</item>
+					<item type="str">https://api.weather.gov/zones/forecast/ILZ091</item>
+					<item type="str">https://api.weather.gov/zones/forecast/ILZ093</item>
+					<item type="str">https://api.weather.gov/zones/forecast/ILZ094</item>
 					<item type="str">https://api.weather.gov/zones/forecast/INZ081</item>
 					<item type="str">https://api.weather.gov/zones/forecast/INZ085</item>
 					<item type="str">https://api.weather.gov/zones/forecast/INZ086</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ004</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ005</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ007</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ008</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ010</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ011</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ013</item>
 					<item type="str">https://api.weather.gov/zones/forecast/KYZ014</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ015</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ016</item>
 					<item type="str">https://api.weather.gov/zones/forecast/KYZ018</item>
 					<item type="str">https://api.weather.gov/zones/forecast/KYZ019</item>
+					<item type="str">https://api.weather.gov/zones/forecast/KYZ020</item>
 				</affectedZones>
 				<references type="list">
 					<item type="dict">
 						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b022394a2d39183a5440a1626a09acd96078647b.001.1</key>
 						<identifier type="str">urn:oid:2.49.0.1.840.0.b022394a2d39183a5440a1626a09acd96078647b.001.1</identifier>
 						<sender type="str">w-nws.webmaster@noaa.gov</sender>
-						<sent type="str">2026-12-30T02:50:00-06:00</sent>
+						<sent type="str">2026-12-30T03:50:00-05:00</sent>
 					</item>
 					<item type="dict">
 						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe8c3929227016066ef65d481c165e6401d4d5b9.001.1</key>
 						<identifier type="str">urn:oid:2.49.0.1.840.0.fe8c3929227016066ef65d481c165e6401d4d5b9.001.1</identifier>
 						<sender type="str">w-nws.webmaster@noaa.gov</sender>
-						<sent type="str">2026-12-30T03:01:00-06:00</sent>
+						<sent type="str">2026-12-30T04:01:00-05:00</sent>
 					</item>
 					<item type="dict">
 						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe8c3929227016066ef65d481c165e6401d4d5b9.002.1</key>
 						<identifier type="str">urn:oid:2.49.0.1.840.0.fe8c3929227016066ef65d481c165e6401d4d5b9.002.1</identifier>
 						<sender type="str">w-nws.webmaster@noaa.gov</sender>
-						<sent type="str">2026-12-30T03:01:00-06:00</sent>
+						<sent type="str">2026-12-30T04:01:00-05:00</sent>
+					</item>
+					<item type="dict">
+						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.001.1</key>
+						<identifier type="str">urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.001.1</identifier>
+						<sender type="str">w-nws.webmaster@noaa.gov</sender>
+						<sent type="str">2026-12-30T04:59:00-05:00</sent>
+					</item>
+					<item type="dict">
+						<key name="@id" type="str">https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.002.1</key>
+						<identifier type="str">urn:oid:2.49.0.1.840.0.e936c4d33051b65caf82bb498fa8d8dd333f8902.002.1</identifier>
+						<sender type="str">w-nws.webmaster@noaa.gov</sender>
+						<sent type="str">2026-12-30T04:59:00-05:00</sent>
 					</item>
 				</references>
-				<sent type="str">2026-12-30T03:59:00-06:00</sent>
-				<effective type="str">2026-12-30T03:59:00-06:00</effective>
-				<onset type="str">2026-12-30T03:59:00-06:00</onset>
-				<expires type="str">2026-12-30T08:00:00-06:00</expires>
-				<ends type="str">2026-12-30T08:00:00-06:00</ends>
+				<sent type="str">2026-12-30T06:09:00-05:00</sent>
+				<effective type="str">2026-12-30T06:09:00-05:00</effective>
+				<onset type="str">2026-12-30T06:09:00-05:00</onset>
+				<expires type="str">2026-12-30T09:00:00-05:00</expires>
+				<ends type="str">2026-12-30T09:00:00-05:00</ends>
 				<status type="str">Actual</status>
 				<messageType type="str">Update</messageType>
 				<category type="str">Met</category>
@@ -115,7 +172,7 @@
 				<event type="str">Dense Fog Advisory</event>
 				<sender type="str">w-nws.webmaster@noaa.gov</sender>
 				<senderName type="str">NWS Paducah KY</senderName>
-				<headline type="str">Dense Fog Advisory issued December 30 at 3:59AM CST until December 30 at 8:00AM CST by NWS Paducah KY</headline>
+				<headline type="str">Dense Fog Advisory issued December 30 at 6:09AM EST until December 30 at 9:00AM EST by NWS Paducah KY</headline>
 				<description type="str">* WHAT...Visibility less than one-quarter mile in dense fog. Patchy
 slick spots on elevated roadways.
 
@@ -134,7 +191,7 @@ distance ahead of you.</instruction>
 						<item type="str">NPWPAH</item>
 					</AWIPSidentifier>
 					<WMOidentifier type="list">
-						<item type="str">WWUS73 KPAH 300959</item>
+						<item type="str">WWUS73 KPAH 301109</item>
 					</WMOidentifier>
 					<NWSheadline type="list">
 						<item type="str">DENSE FOG ADVISORY REMAINS IN EFFECT UNTIL 8 AM CST THIS MORNING</item>
@@ -148,7 +205,7 @@ distance ahead of you.</instruction>
 						<item type="str">/O.CON.KPAH.FG.Y.0010.000000T0000Z-261230T1400Z/</item>
 					</VTEC>
 					<eventEndingTime type="list">
-						<item type="str">2026-12-30T08:00:00-06:00</item>
+						<item type="str">2026-12-30T09:00:00-05:00</item>
 					</eventEndingTime>
 				</parameters>
 				<scope type="str">Public</scope>
@@ -420,5 +477,5 @@ exercise caution and be ready for sudden drops in visibility.</description>
 		</item>
 	</features>
 	<title type="str">Current watches, warnings, and advisories for Jackson (ILZ084) IL</title>
-	<updated type="str">2026-12-30T10:35:50+00:00</updated>
+	<updated type="str">2026-12-30T11:35:56+00:00</updated>
 </all>

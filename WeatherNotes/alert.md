@@ -1,5 +1,5 @@
 <p>
-   <h2>Dense Fog Advisory issued December 30 at 3:59AM CST until December 30 at 8:00AM CST by NWS Paducah KY</h2>
+   <h2>Dense Fog Advisory issued December 30 at 6:09AM EST until December 30 at 9:00AM EST by NWS Paducah KY</h2>
    <div style="font-size:120%">* WHAT...Visibility less than one-quarter mile in dense fog. Patchy
       slick spots on elevated roadways.
       

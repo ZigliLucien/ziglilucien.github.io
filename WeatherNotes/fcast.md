@@ -2,7 +2,7 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Areas of fog and areas of freezing fog. Mostly clear. Low around 24, with temperatures rising to around 27 overnight. Wind
+         <h3>Overnight</h3>Areas of fog and areas of freezing fog. Partly cloudy. Low around 24, with temperatures rising to around 27 overnight. Wind
          around 0 mph.<br></div>
    </p>
    <p>
