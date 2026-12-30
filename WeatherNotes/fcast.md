@@ -6,12 +6,12 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday</h3>Areas of fog before 9am. Mostly sunny. High near 48, with temperatures falling to around 43 in the afternoon. South wind around
-         2 mph.<br></div>
+         <h3>Wednesday</h3>Areas of fog before 9am. Sunny. High near 48, with temperatures falling to around 43 in the afternoon. South wind around 2
+         mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday Night</h3>Mostly clear. Low around 28, with temperatures rising to around 30 overnight. South wind around 3 mph.<br></div>
+         <h3>Wednesday Night</h3>Partly cloudy. Low around 28, with temperatures rising to around 30 overnight. South southeast wind around 3 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
