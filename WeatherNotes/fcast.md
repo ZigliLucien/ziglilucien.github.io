@@ -6,7 +6,8 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Thursday</h3>Patchy fog before 8am. Sunny. High near 48, with temperatures falling to around 43 in the afternoon. South wind 3 to 9 mph.<br></div>
+         <h3>Thursday</h3>Areas of freezing fog before 7am. Sunny. High near 48, with temperatures falling to around 43 in the afternoon. South wind
+         3 to 9 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
