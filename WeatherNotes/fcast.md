@@ -2,7 +2,7 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Mostly cloudy. Low around 37, with temperatures rising to around 39 overnight. South southwest wind around 6 mph.<br></div>
+         <h3>Overnight</h3>Mostly cloudy. Low around 37, with temperatures rising to around 39 overnight. South southwest wind around 6 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -38,7 +38,7 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Monday Night</h3>A slight chance of rain showers before midnight. Mostly cloudy, with a low around 45. South southeast wind 3 to 12 mph.<br></div>
+         <h3>Monday Night</h3>A slight chance of rain showers. Mostly cloudy, with a low around 45. South southeast wind 3 to 10 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
@@ -46,11 +46,11 @@
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Tuesday Night</h3>A chance of rain showers before midnight. Mostly cloudy, with a low around 42. South wind around 2 mph.<br></div>
+         <h3>Tuesday Night</h3>A chance of rain showers. Mostly cloudy, with a low around 42. South wind around 2 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Wednesday</h3>A slight chance of rain showers after noon. Partly sunny, with a high near 57. South southwest wind 1 to 5 mph.<br></div>
+         <h3>Wednesday</h3>Partly sunny, with a high near 57. South southwest wind 1 to 5 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
