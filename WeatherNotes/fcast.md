@@ -2,7 +2,7 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Overnight</h3>Patchy fog after 4am. Mostly cloudy, with a low around 42. East wind 0 to 3 mph.<br></div>
+         <h3>Overnight</h3>Patchy fog. Mostly cloudy, with a low around 42. East wind around 3 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
