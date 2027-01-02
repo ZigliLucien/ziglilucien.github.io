@@ -2,22 +2,22 @@
    <h2>Forecast for Jackson County</h2>
    <p>
       <div style="font-size:120%">
-         <h3>Tonight</h3>Patchy fog after 4am. Mostly cloudy. Low around 42, with temperatures rising to around 44 overnight. East wind around 2 mph.<br></div>
+         <h3>Tonight</h3>Patchy fog after 4am. Mostly cloudy. Low around 42, with temperatures rising to around 44 overnight. East northeast wind 0
+         to 3 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday</h3>Patchy fog before 9am. Mostly cloudy. High near 53, with temperatures falling to around 51 in the afternoon. East northeast
-         wind 3 to 7 mph.<br></div>
+         <h3>Saturday</h3>Patchy fog before 9am. Partly sunny. High near 53, with temperatures falling to around 51 in the afternoon. East northeast
+         wind 5 to 8 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Saturday Night</h3>A chance of rain showers after 5am. Mostly cloudy, with a low around 41. East wind 6 to 9 mph. Chance of precipitation is
-         30%.<br></div>
+         <h3>Saturday Night</h3>Mostly cloudy, with a low around 41. East southeast wind 6 to 9 mph.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
-         <h3>Sunday</h3>Rain showers likely. Cloudy, with a high near 56. East southeast wind 9 to 15 mph, with gusts as high as 24 mph. Chance of
-         precipitation is 60%.<br></div>
+         <h3>Sunday</h3>Rain showers likely. Mostly cloudy, with a high near 56. East southeast wind 10 to 15 mph, with gusts as high as 24 mph. Chance
+         of precipitation is 60%.<br></div>
    </p>
    <p>
       <div style="font-size:120%">
