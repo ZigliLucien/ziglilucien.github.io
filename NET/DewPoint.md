@@ -25,7 +25,7 @@ black;width:35%;margin-left:auto;margin-right:auto;margin-bottom:5em
 <p/><br/><p/>
 
 ## Current
-<div id='c'><strong>Temp</strong> 46.9 F. <strong>Dew Point</strong> 37.9 F.</div>
+<div id='c'><strong>Temp</strong> 45.0 F. <strong>Dew Point</strong> 37.9 F.</div>
 
 <p/><br/><p/>
 
@@ -3056,3 +3056,4 @@ black;width:35%;margin-left:auto;margin-right:auto;margin-bottom:5em
 | Fri Jan  1 16:08:04 2027 | 55.0 F. | 39.9 F.|
 | Fri Jan  1 17:08:05 2027 | 50.0 F. | 37.9 F.|
 | Fri Jan  1 18:08:04 2027 | 46.9 F. | 37.9 F.|
+| Fri Jan  1 19:08:05 2027 | 45.0 F. | 37.9 F.|
